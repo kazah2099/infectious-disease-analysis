@@ -1,0 +1,816 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<rdf:RDF xmlns:admin="http://webns.net/mvcb/" xmlns="http://purl.org/rss/1.0/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:prism="http://purl.org/rss/1.0/modules/prism/" xmlns:taxo="http://purl.org/rss/1.0/modules/taxonomy/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:syn="http://purl.org/rss/1.0/modules/syndication/">
+<channel rdf:about="http://medrxiv.org">
+<admin:errorReportsTo rdf:resource="mailto:medrxiv@cshlpress.edu"/>
+<title>medrxiv Subject Collection: Infectious Diseases</title>
+<link>http://medrxiv.org</link>
+<description>
+This feed contains articles for medRxiv Subject Collection "Infectious Diseases"
+</description>
+
+<items>
+<rdf:Seq>
+<rdf:li rdf:resource="https://www.medrxiv.org/content/10.64898/2026.10.15.26365672v1?rss=1"/>
+<rdf:li rdf:resource="https://www.medrxiv.org/content/10.64898/2026.10.14.26365597v1?rss=1"/>
+<rdf:li rdf:resource="https://www.medrxiv.org/content/10.64898/2026.10.14.26365510v1?rss=1"/>
+<rdf:li rdf:resource="https://www.medrxiv.org/content/10.64898/2026.10.14.26365521v1?rss=1"/>
+<rdf:li rdf:resource="https://www.medrxiv.org/content/10.64898/2026.10.13.26364774v1?rss=1"/>
+<rdf:li rdf:resource="https://www.medrxiv.org/content/10.64898/2026.10.13.26365279v1?rss=1"/>
+<rdf:li rdf:resource="https://www.medrxiv.org/content/10.64898/2026.10.13.26365415v1?rss=1"/>
+<rdf:li rdf:resource="https://www.medrxiv.org/content/10.64898/2026.10.12.26365315v1?rss=1"/>
+<rdf:li rdf:resource="https://www.medrxiv.org/content/10.64898/2026.10.12.26365331v1?rss=1"/>
+<rdf:li rdf:resource="https://www.medrxiv.org/content/10.64898/2026.10.10.26365227v1?rss=1"/>
+<rdf:li rdf:resource="https://www.medrxiv.org/content/10.64898/2026.10.11.26364704v1?rss=1"/>
+<rdf:li rdf:resource="https://www.medrxiv.org/content/10.64898/2026.10.09.26365131v1?rss=1"/>
+<rdf:li rdf:resource="https://www.medrxiv.org/content/10.64898/2026.10.12.26365288v1?rss=1"/>
+<rdf:li rdf:resource="https://www.medrxiv.org/content/10.64898/2026.10.09.26365132v1?rss=1"/>
+<rdf:li rdf:resource="https://www.medrxiv.org/content/10.64898/2026.10.08.26365024v1?rss=1"/>
+<rdf:li rdf:resource="https://www.medrxiv.org/content/10.64898/2026.10.08.26365044v1?rss=1"/>
+<rdf:li rdf:resource="https://www.medrxiv.org/content/10.64898/2026.10.08.26365081v1?rss=1"/>
+<rdf:li rdf:resource="https://www.medrxiv.org/content/10.64898/2026.10.09.26365013v1?rss=1"/>
+<rdf:li rdf:resource="https://www.medrxiv.org/content/10.64898/2026.10.08.26365093v1?rss=1"/>
+<rdf:li rdf:resource="https://www.medrxiv.org/content/10.64898/2026.10.07.26364969v1?rss=1"/>
+<rdf:li rdf:resource="https://www.medrxiv.org/content/10.64898/2026.10.07.26364534v1?rss=1"/>
+<rdf:li rdf:resource="https://www.medrxiv.org/content/10.64898/2026.10.07.26365001v1?rss=1"/>
+<rdf:li rdf:resource="https://www.medrxiv.org/content/10.64898/2026.10.07.26364978v1?rss=1"/>
+<rdf:li rdf:resource="https://www.medrxiv.org/content/10.64898/2026.10.06.26364927v1?rss=1"/>
+<rdf:li rdf:resource="https://www.medrxiv.org/content/10.64898/2026.10.06.26364924v1?rss=1"/>
+<rdf:li rdf:resource="https://www.medrxiv.org/content/10.64898/2026.10.06.26364614v1?rss=1"/>
+<rdf:li rdf:resource="https://www.medrxiv.org/content/10.64898/2026.10.07.26364850v1?rss=1"/>
+<rdf:li rdf:resource="https://www.medrxiv.org/content/10.64898/2026.10.06.26364443v1?rss=1"/>
+<rdf:li rdf:resource="https://www.medrxiv.org/content/10.64898/2026.10.05.26363801v1?rss=1"/>
+<rdf:li rdf:resource="https://www.medrxiv.org/content/10.64898/2026.10.06.26364910v1?rss=1"/>
+</rdf:Seq>
+</items>
+<prism:eIssn/>
+<prism:publicationName>medrxiv</prism:publicationName>
+<prism:issn/>
+
+<image rdf:resource=""/>
+</channel>
+<image rdf:about="">
+<title>medrxiv</title>
+<url>https://www.medrxiv.org/sites/default/files/medrxiv_internal_logo.png</url>
+<link>http://medrxiv.org</link>
+</image>
+<item rdf:about="https://www.medrxiv.org/content/10.64898/2026.10.15.26365672v1?rss=1">
+<title>
+<![CDATA[
+Interactions between respiratory viruses in US adults and children: a prospective cohort study 
+]]>
+</title>
+<link>
+https://www.medrxiv.org/content/10.64898/2026.10.15.26365672v1?rss=1
+</link>
+<description><![CDATA[
+Background: The relationship between recent viral infection and subsequent susceptibility to, or protection against, other viruses remains unclear, particularly across ages and symptom status. Methods: A prospective cohort study enrolled participants aged 6 months to 49 years in Washington and Oregon, USA, 2022-2024. Weekly nasal swabs were tested for SARS-CoV-2, respiratory syncytial virus (RSV), and influenza A/B; additional swabs were collected during symptomatic illness and were also tested for parainfluenza (PIV) 1-4, endemic human coronaviruses (hCOV), adenovirus, human metapneumovirus, human rhinovirus (hRV), and enteroviruses. Proportional hazards regression models were used to characterize associations between incident symptomatic infection (illness) and history of recent illness due to other viruses (within 1-7, 8-14, 15-30, 31-60, 61-90, 91-180 days), adjusted for geographic region, age, sex, daycare/school/work attendance, household size, and number of children in the household. For SARS-CoV-2, influenza, and RSV, these analyses were repeated to study incidence of infection (including asymptomatic cases). Findings: Of 3,560 participants, 2,969 (83%) had [&ge;]1 illness over 4,299 person-years. Adjusted hazard ratios (aHRs) in the short term ([&le;]2 weeks) after an illness were predominantly below 1, indicating that recent viral illness was often associated with lower risk of subsequent illness with other viruses. Across age groups, recent hRV illness was associated with lower risk of hCOV, PIV, and RSV illness (aHRs 0.07-0.27). SARS-CoV-2 illness was associated with a higher short-term risk of adenovirus and PIV illness (aHRs 3.20-3.33). In children aged 6 months-4 years, recent influenza illness was associated with higher short-term risk of SARS-CoV-2 illness. Including asymptomatic infections generally attenuated these associations. Interpretation: Some viral illnesses may alter short-term susceptibility to subsequent viral illnesses. Interactions may differ by age and symptom status. Funding: US Centers for Disease Control and Prevention; Washington State Department of Health.
+]]></description>
+<dc:creator><![CDATA[ Hoffman, K. L., Weil, A. A., Wetzler, E. A., Akinola, B. O., Beauge, A., Andy, C., Adams, A., Frivold, C., Cox, S. N., Ehmen, B., Hatchie, T., Clark, E. L., Drummond, M., Englund, J., Han, P. D., Kuntz, J. L., Lo, N. C., Lockwood, C., Starita, L., Mularski, R. A., Naleway, A. L., Carone, M., Chu, H. Y. ]]></dc:creator>
+<dc:date>2026-10-19</dc:date>
+<dc:identifier>doi:10.64898/2026.10.15.26365672</dc:identifier>
+<dc:title><![CDATA[Interactions between respiratory viruses in US adults and children: a prospective cohort study]]></dc:title>
+<dc:publisher>Cold Spring Harbor Laboratory</dc:publisher>
+<prism:publicationDate>2026-10-19</prism:publicationDate>
+<prism:section></prism:section>
+</item>
+<item rdf:about="https://www.medrxiv.org/content/10.64898/2026.10.14.26365597v1?rss=1">
+<title>
+<![CDATA[
+Impact of anemia on length of hospital stay among patients hospitalized for severe malaria in Brazzaville, Republic of the Congo 
+]]>
+</title>
+<link>
+https://www.medrxiv.org/content/10.64898/2026.10.14.26365597v1?rss=1
+</link>
+<description><![CDATA[
+Background: Severe malaria remains a major cause of hospitalization in malaria-endemic sub-Saharan Africa, and anemia is among its most frequent severity criteria. Data on the impact of anemia on hospital length of stay (LOS) among adults with severe malaria remain limited in Central Africa. We assessed the impact of anemia on LOS among adults hospitalized for severe malaria in Brazzaville, Republic of Congo. Methods: We conducted a cross-sectional, descriptive, and analytic study of medical records from adult patients ([&ge;]18 years) diagnosed with severe malaria (WHO criteria) and admitted to four hospitals in Brazzaville between January 2020 and December 2024. We dichotomized LOS as short (<5 days) or prolonged ([&ge;]5 days). Multivariable logistic regression, using a backward stepwise procedure, identified factors independently associated with prolonged LOS; isolated hemoglobinuria served as the reference severity category. Results: Among 523 patients hospitalized for severe malaria, 296 met the inclusion criteria. Median age was 25.5 years (IQR 20-40); 51.7% were female, and 82.1% had a low socioeconomic status. Median hemoglobin was 10.55 g/dL, and median LOS was 4 days (IQR 3-5). In multivariable analysis, prolonged LOS was independently associated with delay to consultation (aOR 1.25/day, 95% CI 1.09-1.44), isolated anemia (aOR 7.07, 1.23-40.55), convulsions (aOR 5.86, 1.81-18.97), prostration (aOR 4.42, 1.21-16.2), and impaired consciousness (aOR 4.29, 1.17-15.7). The strongest associations involved combined severity criteria: anemia with prostration (aOR 8.58), anemia with jaundice or hemoglobinuria (aOR 16.21), and impaired consciousness with anemia (aOR 33.31). Conclusions: Anemia is a major, potentially modifiable determinant of prolonged hospitalization in adults with severe malaria, with a markedly amplified effect when combined with neurologic impairment. Early anemia screening, improved access to safe blood transfusion, and reduced delays to care could shorten hospital stays and ease the burden on health systems in this setting.
+]]></description>
+<dc:creator><![CDATA[ Ekat, M. H., Amona, M., Andzi Barre, M., Bendett Lebaho, P., Aloumba, G. A., Adoua Doukaga, T. ]]></dc:creator>
+<dc:date>2026-10-16</dc:date>
+<dc:identifier>doi:10.64898/2026.10.14.26365597</dc:identifier>
+<dc:title><![CDATA[Impact of anemia on length of hospital stay among patients hospitalized for severe malaria in Brazzaville, Republic of the Congo]]></dc:title>
+<dc:publisher>Cold Spring Harbor Laboratory</dc:publisher>
+<prism:publicationDate>2026-10-16</prism:publicationDate>
+<prism:section></prism:section>
+</item>
+<item rdf:about="https://www.medrxiv.org/content/10.64898/2026.10.14.26365510v1?rss=1">
+<title>
+<![CDATA[
+Interpreting changes in reported case fatality in endemic zoonoses: an analytical framework and ecological analysis of Lassa fever surveillance in Nigeria, 2017-26 
+]]>
+</title>
+<link>
+https://www.medrxiv.org/content/10.64898/2026.10.14.26365510v1?rss=1
+</link>
+<description><![CDATA[
+BackgroundNigerias reported Lassa fever case fatality ratio (CFR) rose from 18.9% at week 23 of 2025 to 25.0% in 2026, prompting concerns over failing clinical care. Because surveillance artefacts can also alter CFRs, candidate mechanisms that published data can resolve were identified and evaluated.
+
+MethodsThis ecological study extracted weekly state-level counts from 474 Nigeria Centre for Disease Control and Prevention situation reports (2017-2026). Per a pre-specified plan, years were compared at phase-matched points, year-on-year CFR changes were decomposed into within-state and between-state components, and tipping-point ascertainment shifts calculated. Weekly incident and cumulative published totals were compared post hoc.
+
+FindingsOf 11 candidate mechanisms, 2 could be evaluated fully and 5 in part. On weekly incident counts, 2026 did not differ from 2025 at the phase-matched midpoint (+0.3 percentage points, 95% CI -5.0 to 7.6); within-state (-1.1, 95% CI -4.7 to 3.0) and between-state (+0.5, -2.0 to 2.9) components spanned zero. Conversely, the published cumulative CFR was 5.4 to 6.2 percentage points higher because 70 deaths were added retrospectively by week 36 outside weekly reports. Reconciling cumulative figures would require 279 missed survivors (6% of suspected cases not confirmed).
+
+InterpretationThe 2026 CFR rise came from deaths added to cumulative totals outside the weekly counts, and published data cannot attribute it to care. Endemic zoonotic CFRs cannot serve as clinical outcome measures unless testing volumes, deaths added late, and post-mortem sampling are published alongside case counts.
+
+FundingUS NSF-NIH-NIFA EEID; UK BBSRC; Birgitta Sintring Fellowship (Uppsala University).
+
+Research in contextO_ST_ABSEvidence before this studyC_ST_ABSPubMed and Europe PMC, including preprints, were searched on 13 October 2026, with no date or language restriction, for studies separating changes in a reported case fatality ratio (CFR) from changes in ascertainment or reporting (strategy in the appendix). Such methods exist mainly for diseases spread in chains of human transmission, such as COVID-19. Detection that depends on the outcome has been described for Nipah virus and plague, and analyses of Nigerias Lassa fever surveillance take the reported CFR as the outcome. No framework was found for interpreting year-on-year or seasonal changes in the reported CFR of a zoonosis with recurrent spillover, or for evaluating whether public surveillance data can show that such a change reflects outcome.
+
+Added value of this studyOf 11 mechanisms identified that can move a reported CFR, published NCDC situation reports allow 2 to be evaluated fully and 5 in part. Years were compared at matched points in their transmission seasons, each year-on-year change since 2018 was split into within-state and between-state change, and the change in ascertainment needed to explain the 2026 figure was estimated. On the weekly figures, 2026 did not differ from 2025, and neither the within-state nor the between-state change differed from zero. The published rise came from deaths added to the printed cumulative totals outside any weeks figures, in amounts that vary widely between years.
+
+Implications of all the available evidenceA reported CFR moves with who is tested, how and when deaths are counted and where cases occur, as well as with care, so a change in it cannot on its own be read as a change in outcome, in Lassa fever or in other endemic zoonoses compared year on year. The data that would separate these explanations (specimens tested, the share of cases sampled at or after death, the share with a known outcome, and deaths added late by week of confirmation) are collected but not published. Publishing them would let progress towards national CFR targets be tracked and would support planning of Lassa fever vaccine trials.
+]]></description>
+<dc:creator><![CDATA[ Simons, D. ]]></dc:creator>
+<dc:date>2026-10-15</dc:date>
+<dc:identifier>doi:10.64898/2026.10.14.26365510</dc:identifier>
+<dc:title><![CDATA[Interpreting changes in reported case fatality in endemic zoonoses: an analytical framework and ecological analysis of Lassa fever surveillance in Nigeria, 2017-26]]></dc:title>
+<dc:publisher>Cold Spring Harbor Laboratory</dc:publisher>
+<prism:publicationDate>2026-10-15</prism:publicationDate>
+<prism:section></prism:section>
+</item>
+<item rdf:about="https://www.medrxiv.org/content/10.64898/2026.10.14.26365521v1?rss=1">
+<title>
+<![CDATA[
+Stage-Specific Associations of Automated RPR With Treponema pallidum qPCR Positivity and Cycle Threshold in Early Symptomatic Syphilis: A Multicenter Study Using Specimens Collected During Routine Care 
+]]>
+</title>
+<link>
+https://www.medrxiv.org/content/10.64898/2026.10.14.26365521v1?rss=1
+</link>
+<description><![CDATA[
+BackgroundTreponema pallidum quantitative polymerase chain reaction (qPCR) positivity and cycle threshold (Ct) by rapid plasma reagin (RPR), disease stage, and other characteristics are poorly characterized in routine-care specimens, leaving it unclear when qPCR of such specimens is informative for diagnosis.
+
+MethodsThis Japanese multicenter cross-sectional study explored qPCR positivity and Ct by these characteristics. Nonblood specimens collected during routine care underwent qPCR at a central laboratory for this study. Bayesian logistic and normal regressions modeled positivity and mean Ct of TP0574 and polA with stage-specific continuous automated RPR terms, patient characteristics, collection site, and facility random intercepts. Estimates were standardized over the analyzed specimens. Population-group predictions were instead averaged within each group.
+
+ResultsAmong 154 nonblood specimens from 145 patients (71.7% non-MSM men and women) at 14 facilities, 109 (70.8%) were qPCR positive. At RPR 1, adjusted positivity was 72.2% (95% credible interval, 60.9%-82.9%) in primary and 43.8% (16.7%-69.9%) in secondary syphilis. Positivity showed a modest downward trend with RPR in primary but increased in secondary syphilis, reflecting a stage-by-RPR interaction (secondary-to-primary ratio of odds ratios, 1.78; 1.25-2.65). Predicted positivity showed an upward trend with RPR values among MSM; adjusted positivity was relatively high for genital/urethral/urinary and anal/perianal/rectal specimens. Adjusted mean Ct increased with RPR in primary and followed an inverted-U pattern in secondary syphilis.
+
+ConclusionsIn primary syphilis, nonblood qPCR positivity was high even at low RPR. When serologic findings remain inconclusive in this stage, qPCR is highly recommended for securing an early diagnosis.
+
+SummaryIn nonblood specimens collected during routine care, Treponema pallidum qPCR positivity was high even at low automated RPR values in primary syphilis, potentially supporting earlier diagnostic confirmation when serology is inconclusive. In secondary syphilis, positivity increased with RPR.
+]]></description>
+<dc:creator><![CDATA[ Kasamatsu, A., Ohama, Y., Tomo, Y., Imai, K., Nakayama, S.-i., Omori, R., Yamagishi, T., Yasuda, M., Akeda, Y. ]]></dc:creator>
+<dc:date>2026-10-15</dc:date>
+<dc:identifier>doi:10.64898/2026.10.14.26365521</dc:identifier>
+<dc:title><![CDATA[Stage-Specific Associations of Automated RPR With Treponema pallidum qPCR Positivity and Cycle Threshold in Early Symptomatic Syphilis: A Multicenter Study Using Specimens Collected During Routine Care]]></dc:title>
+<dc:publisher>Cold Spring Harbor Laboratory</dc:publisher>
+<prism:publicationDate>2026-10-15</prism:publicationDate>
+<prism:section></prism:section>
+</item>
+<item rdf:about="https://www.medrxiv.org/content/10.64898/2026.10.13.26364774v1?rss=1">
+<title>
+<![CDATA[
+Four Years of Continuous Weekly Wastewater Analysis Reveals Sequencing as a Robust Alternative to PCR for Respiratory Virome Surveillance. 
+]]>
+</title>
+<link>
+https://www.medrxiv.org/content/10.64898/2026.10.13.26364774v1?rss=1
+</link>
+<description><![CDATA[
+Wastewater-based epidemiology uses both targeted and non-targeted bioanalytical approaches to detect and track disease-causing microbes in wastewater. Targeted approaches such as quantitative polymerase chain reaction (qPCR) remain widely used while sequencing-based approaches have slowly gained popularity. However, concordance between established targeted molecular assays and sequencing approaches remains incompletely characterized. To assess the validity of sequencing as an alternative to qPCR, we compared outcomes of both methods targeting five respiratory viruses in wastewater samples collected across 16 Texas cities over 4 years (May 2022-July 2026) of continuous sampling. We found positive correlations between qPCR and sequencing measurements, with both methods independently correlating with statewide clinical emergency department visits. qPCR positivity also increased with genomic sequencing coverage, and sequencing demonstrated greater potential than qPCR as an early respiratory virus outbreak detection method. Our findings support metagenomic sequencing as a sensitive and highly specific alternative to targeted qPCR for wastewater surveillance, and reinforce its utility towards long-term longitudinal monitoring of respiratory viruses.
+]]></description>
+<dc:creator><![CDATA[ Prakash, H., Avadhanula, V., Tisza, M. J., Cormier, J., Ross, M. C., Perez, R. K., Chang, J. D., Mazurek, C. R., Deegan, J., Petrosino, J. F., Piedra, P., Clark, J. R., Boerwinkle, E., Maresso, A. W. ]]></dc:creator>
+<dc:date>2026-10-15</dc:date>
+<dc:identifier>doi:10.64898/2026.10.13.26364774</dc:identifier>
+<dc:title><![CDATA[Four Years of Continuous Weekly Wastewater Analysis Reveals Sequencing as a Robust Alternative to PCR for Respiratory Virome Surveillance.]]></dc:title>
+<dc:publisher>Cold Spring Harbor Laboratory</dc:publisher>
+<prism:publicationDate>2026-10-15</prism:publicationDate>
+<prism:section></prism:section>
+</item>
+<item rdf:about="https://www.medrxiv.org/content/10.64898/2026.10.13.26365279v1?rss=1">
+<title>
+<![CDATA[
+IMPACT OF CENTRALIZED NIKSHAY ON TB NOTIFICATION AND DATA COMPLETENESS IN INDIGENOUS TRIBES: A 21-YEAR STUDY 
+]]>
+</title>
+<link>
+https://www.medrxiv.org/content/10.64898/2026.10.13.26365279v1?rss=1
+</link>
+<description><![CDATA[
+BACKGROUNDIndigenous tribes face a disproportionately high tuberculosis (TB) burden due to deep-rooted socioeconomic disadvantage, highlighting the need for strengthened surveillance and control strategies.
+
+METHODSWe conducted a 21-year retrospective study (2005-2025) among tribal and neighboring non-tribal populations attending a tribal-serving hospital in Karnataka. Pre-Nikshay data were transcribed from paper registers, and post-Nikshay data were obtained from the digital system. We assessed negative binomial interrupted time-series regression model, data completeness, TB risk factors, and used multivariable logistic regression to identify determinants of poor treatment outcomes and household contact screening yield.
+
+RESULTSWe analyzed 1,512 TB cases (tribal = 1,021; non-tribal = 491). TB detection increased significantly over time, with a steeper rise among tribal populations (p<0.001). Nikshay implementation significantly improved data completeness (Wilcoxon W = 9900, p<0.001). Among tribal patients, males had higher odds of poor treatment outcome (aOR 2.81, 95% CI 1.70-4.85; p<0.001). Diabetes (aOR 2.10, 95% CI 1.05-4.03; p=0.029) was independently associated with poor treatment outcome. Among 503 index cases, 1,535 household contacts were identified and 1,161 (75.6%) screened; coverage was lower among tribal contacts (69.8% vs 87.2%; p<0.001).
+
+CONCLUSIONSNikshay strengthened TB surveillance and improved assessment of TB burden and risk factors in tribal communities.
+]]></description>
+<dc:creator><![CDATA[ Rastogi, M., Babu, A. S., R, A., Vasanthaiah, S., Ponnusamy, P., N, N., M, R., Murthy, D., Pandey, A., Suryanarayana, K. G., Verma, R. ]]></dc:creator>
+<dc:date>2026-10-15</dc:date>
+<dc:identifier>doi:10.64898/2026.10.13.26365279</dc:identifier>
+<dc:title><![CDATA[IMPACT OF CENTRALIZED NIKSHAY ON TB NOTIFICATION AND DATA COMPLETENESS IN INDIGENOUS TRIBES: A 21-YEAR STUDY]]></dc:title>
+<dc:publisher>Cold Spring Harbor Laboratory</dc:publisher>
+<prism:publicationDate>2026-10-15</prism:publicationDate>
+<prism:section></prism:section>
+</item>
+<item rdf:about="https://www.medrxiv.org/content/10.64898/2026.10.13.26365415v1?rss=1">
+<title>
+<![CDATA[
+Phase 1 durability study of a single dose of the live-attenuated cholera vaccine PanChol and the safety and immunogenicity of a second dose 
+]]>
+</title>
+<link>
+https://www.medrxiv.org/content/10.64898/2026.10.13.26365415v1?rss=1
+</link>
+<description><![CDATA[
+BackgroundKilled whole-cell oral cholera vaccines require multiple doses and have reduced efficacy in young children, limiting their utility. PanChol is a single-dose, oral live-attenuated cholera vaccine engineered from a current seventh pandemic El Tor O1 Vibrio cholerae strain. PanChol was shown to be safe and immunogenic in a previous phase 1a trial. In participants from this first-in-human trial, we aimed to assess the durability of the initial PanChol dose and the safety and immunogenicity of a second dose.
+
+MethodsThis open-label phase 1a booster study was conducted at Brigham and Womens Hospital (Boston, MA). Eligible participants were healthy adults aged 18-55 years without a history of cholera or gastrointestinal disorders and had received a PanChol dose ranging from 105-1010 colony-forming units (CFU) within the previous 322-1111 days. All participants received a booster dose of 2x107 CFU. The primary outcome was safety, including solicited, unsolicited, and serious adverse events following the second dose of PanChol. Secondary endpoints were the magnitude of pre- and post-vaccination serum vibriocidal titers to both Inaba and Ogawa V. cholerae, including seroconversion (4-fold rise in titers over baseline), and stool shedding of PanChol organisms using quantitative and qualitative stool cultures. Comparisons of the amount of vaccine shedding in stool following primary and secondary immunization were used to assess the intestinal mucosal immunity elicited by the initial PanChol dose. All outcomes were assessed in all participants. This trial is registered with ClinicalTrials.gov, NCT05657782, and is complete.
+
+FindingsBetween Aug 25, 2025, and Feb 20, 2026, 20 healthy adults who previously received a single oral dose of PanChol were enrolled to receive a booster dose of 2x107 CFU. Eleven (55%) of 20 participants were male and the median age was 43{middle dot}6 (IQR 30{middle dot}2-49{middle dot}5). Ten (50%) were White and 17 (85%) were not Hispanic or Latino. Nine (45%) of 20 boost recipients reported at least one solicited adverse event; 13 (93%) of 14 events were mild, and all were transient. The most common solicited adverse event was nausea, reported by 4 (20%) participants; all cases were mild. Most unsolicited adverse events were mild; one was grade 3 and was deemed unrelated to vaccination. Two unsolicited adverse events were deemed related to vaccination (mild gassy sensation and heartburn, both of which occurred on day 1 and resolved the same day). In most participants, vibriocidal antibody titers measured on the day of boosting exceeded baseline titers prior to the initial dose (17 (85%) for Inaba and 14 (70%) for Ogawa). Fifteen (75%) of 20 boost recipients seroconverted vibriocidal antibody titers to both serotypes. After the boost, 17 (85%) participants had no or self-limited vaccine shedding, compared with 10% after the first PanChol dose.
+
+InterpretationA second oral dose of PanChol had a favorable safety profile and induced vibriocidal seroconversion to both serotypes in 75% of boost recipients. Intestinal colonization of PanChol following the boost serves as a proxy for measuring mucosal immunity targeting V. cholerae. The decrease in in the abundance of PanChol fecal shedding following the second dose, compared with the first, suggests that a single dose of PanChol is sufficient to confer durable protective immunity against a cholera challenge. These observations underscore the need for further clinical development of PanChol.
+
+Research in contextO_ST_ABSEvidence before this studyC_ST_ABSVaccines are important tools for cholera control but current killed oral cholera vaccines (OCVs) require multiple doses for maximum efficacy and have limited efficacy in young children. In adults, protection mediated by killed OCVs is [~]55% 1 year after vaccination and lower in children. While estimates of the duration of protection afforded by natural infection vary, it is generally thought that immunity following infection is more durable across all age groups. PanChol is a live-attenuated cholera vaccine derived from a contemporary El Tor V. cholerae strain expressing both Inaba and Ogawa serotype antigens that was recently found to be safe and immunogenic in a first-in-human trial. We searched PubMed from database inception to September 1, 2026, for studies evaluating the durability of immunity to cholera following vaccination using the terms "duration of immunity to cholera vaccines", yielding 11 non-review clinical trial articles. The search was limited to the English language. Previous challenge studies have not investigated the durability of protection from intestinal colonization and shedding beyond 6 months post-vaccination.
+
+Added value of this studyA second dose of PanChol was administered 322-1111 days after participants had received an initial oral dose. The second dose of the vaccine was safe and well-tolerated, and 15 (75%) of 20 boost recipients seroconverted vibriocidal titers to both Inaba and Ogawa serotypes. Vaccine shedding was monitored to gauge PanChol intestinal replication. In striking contrast to primary vaccination, where 95% of participants shed the vaccine, only 30% of booster recipients shed PanChol and half of these individuals had self-limited shedding.
+
+Implications of all the available evidenceA single dose of PanChol elicited mucosal immune responses that prevented V. cholerae intestinal colonization for up to 3 years post-vaccination. These observations suggest that a single dose of PanChol could limit V. cholerae transmission within communities by blocking V. cholerae intestinal colonization. PanChols favorable safety profile and stimulation of long-lived mucosal immunity support its continued development as a new single-dose agent for cholera control. Given these positive findings in adults in a non-endemic setting, future studies of the vaccines performance in cholera-endemic regions and in a variety of age groups are warranted. Further advancement of PanChol will require the development of a scalable manufacturing process to produce a heat-stable product that can be easily deployed in cholera-endemic areas.
+]]></description>
+<dc:creator><![CDATA[ Leitner, D. R., Walsh, S. R., Sherman, A. C., Hannaford, A., Doranga, S., Suzuki, M., Balazs, G. I., Hammerness, E., Nguyen, K. T., Izaguirre, N. E., Sinha, A. R., Haugh-Klockner, M. I., Tong, A., Li, X., Slater, D. M., Puri, N., Harris, J. B., Piantadosi, S., Baden, L. R., Waldor, M. K. ]]></dc:creator>
+<dc:date>2026-10-14</dc:date>
+<dc:identifier>doi:10.64898/2026.10.13.26365415</dc:identifier>
+<dc:title><![CDATA[Phase 1 durability study of a single dose of the live-attenuated cholera vaccine PanChol and the safety and immunogenicity of a second dose]]></dc:title>
+<dc:publisher>Cold Spring Harbor Laboratory</dc:publisher>
+<prism:publicationDate>2026-10-14</prism:publicationDate>
+<prism:section></prism:section>
+</item>
+<item rdf:about="https://www.medrxiv.org/content/10.64898/2026.10.12.26365315v1?rss=1">
+<title>
+<![CDATA[
+Informing risk stratification and vaccine policy via a predictive mathematical model of SARS-COV-2 infection 
+]]>
+</title>
+<link>
+https://www.medrxiv.org/content/10.64898/2026.10.12.26365315v1?rss=1
+</link>
+<description><![CDATA[
+SARS-CoV-2 human challenge studies enabled unprecedented high frequency temporal measurements of immune determinants of viral control. We integrated prior knowledge of SARS-CoV-2 replication, innate, cytotoxic T cell and antibody responses into a dynamic model which captured viral-load kinetics in seronegative volunteers challenged with wildtype virus. The model predicted measured innate and adaptive immune dynamics. Perturbation analyses indicated that innate immunity limits peak viral load, whereas antibodies principally mediate clearance while cytotoxic T cells become critical in antibody deficiency. Pre-existing antibodies suppressed both viral replication and subsequent immune activation- a prediction validated in a second challenge study of seropositive participants infected with the SARS-CoV-2 Delta variant. The model explains how specific immunodeficiencies may increase susceptibility to severe or persistent infection, supporting clinical risk stratification. It suggests that T cell-targeted vaccination strategies may provide limited protection without effective neutralising antibodies, and that attenuated boosting after low-dose exposure requires repeated vaccination to reduce breakthrough infections, informing public health policy.
+
+One Sentence SummaryA mathematical model of SARS-COV-2 infection predicts innate and adaptive immunity, and informs risk stratification and vaccine policy.
+]]></description>
+<dc:creator><![CDATA[ Chain, B., Callan, C., Scobie, D., Cowley, M., Jang, J., Gupta, R., Turner, C., Rosenheim, J., Thakker, C., Bell, L., Nageswaran, G., Byrne, S., Killingley, B., Boyers, A., Kalinova, M., Catchpole, a., Mann, A., Lindeboom, R., Nikolic, M., Teichmann, S., Wagstaffe, H., Tiffeau-Mayer, A., Chiu, C., Nousadeghi, M. ]]></dc:creator>
+<dc:date>2026-10-14</dc:date>
+<dc:identifier>doi:10.64898/2026.10.12.26365315</dc:identifier>
+<dc:title><![CDATA[Informing risk stratification and vaccine policy via a predictive mathematical model of SARS-COV-2 infection]]></dc:title>
+<dc:publisher>Cold Spring Harbor Laboratory</dc:publisher>
+<prism:publicationDate>2026-10-14</prism:publicationDate>
+<prism:section></prism:section>
+</item>
+<item rdf:about="https://www.medrxiv.org/content/10.64898/2026.10.12.26365331v1?rss=1">
+<title>
+<![CDATA[
+Cefazolin versus Antistaphylococcal Penicillins for Methicillin-Susceptible Staphylococcus aureus Bacteremia: A Systematic Review and Meta-Analysis of Randomized Controlled Trials 
+]]>
+</title>
+<link>
+https://www.medrxiv.org/content/10.64898/2026.10.12.26365331v1?rss=1
+</link>
+<description><![CDATA[
+PurposeTo compare the efficacy and safety of intravenous cefazolin versus antistaphylococcal penicillins for the treatment of MSSA bacteremia in adults using evidence exclusively from randomized controlled trials.
+
+MethodsWe searched 5 databases for RCTs comparing definitive intravenous cefazolin with ASPs (oxacillin, cloxacillin, flucloxacillin, nafcillin) in adults with MSSA bacteremia. Primary outcomes were 90-day all-cause mortality and acute kidney injury (AKI). Secondary outcomes included adverse event-related treatment discontinuation and persistent bacteremia ([&ge;]72h). Dichotomous outcomes were synthesized as risk ratios (RRs) with 95% confidence intervals (CIs) using random-effects models with Paule-Mandel estimation and Hartung-Knapp-Sidik-Jonkman inference. Fixed-effect Mantel-Haenszel models were performed as sensitivity analyses.
+
+ResultsTwo RCTs randomized 1,656 participants (SNAP, n = 1,341; CloCeBa, n = 315), of whom 1,579 contributed to the 90-day mortality analysis. There was no statistically significant difference in 90-day mortality (RR 0.90, 95% CI 0.57-1.41; I2 = 0%). Both trials favoured cefazolin for acute kidney injury, but the random-effects estimate was highly imprecise (RR 0.26, 95% CI 0.00-939,970.59; I2 = 81.7%). Treatment discontinuation also favoured cefazolin directionally, although the random-effects estimate was imprecise (RR 0.24, 95% CI 0.00-24.41; I2 = 36.2%). Microbiological outcomes were synthesized narratively because definitions and assessment time points differed between trials.
+
+ConclusionRandomized evidence supports cefazolin as a potential definitive treatment option when adequate source control, appropriate antimicrobial dosing, and clinical monitoring can be achieved. However, the limited number of trials and imprecision in pooled estimates warrant cautious interpretation.
+]]></description>
+<dc:creator><![CDATA[ Pozzebon, F., Pacheco, G., Cabral, G., Dias, B., Macedo, R., Assis, A. ]]></dc:creator>
+<dc:date>2026-10-13</dc:date>
+<dc:identifier>doi:10.64898/2026.10.12.26365331</dc:identifier>
+<dc:title><![CDATA[Cefazolin versus Antistaphylococcal Penicillins for Methicillin-Susceptible Staphylococcus aureus Bacteremia: A Systematic Review and Meta-Analysis of Randomized Controlled Trials]]></dc:title>
+<dc:publisher>Cold Spring Harbor Laboratory</dc:publisher>
+<prism:publicationDate>2026-10-13</prism:publicationDate>
+<prism:section></prism:section>
+</item>
+<item rdf:about="https://www.medrxiv.org/content/10.64898/2026.10.10.26365227v1?rss=1">
+<title>
+<![CDATA[
+Transmission timing and containment risk in human Andes virus outbreaks 
+]]>
+</title>
+<link>
+https://www.medrxiv.org/content/10.64898/2026.10.10.26365227v1?rss=1
+</link>
+<description><![CDATA[
+The 2026 multinational Andes virus (ANDV) outbreak linked to cruise-ship travel from Argentina triggered extensive contact tracing and quarantine. Whether intervention on this scale was necessary or sufficient depends on the risk of onward transmission, which can be difficult to estimate early in an outbreak. Using transmission-pair data from the 2018-2019 outbreak in Epuyen, Argentina, and a mechanistic model linking viral growth, symptom onset, and transmission, we estimated that 42.4% (95% CrI: 18.2-69.7%) of transmission occurs before symptom onset and that the median incubation period is 18.5 days (95% CrI: 16.5-19.5). We simulated outbreaks under an Epuyen-calibrated estimate (R = 2.12, k = 0.316) and a pooled estimate from 15 prior ANDV investigations (R = 0.24, k = 0.39), with intervention beginning after two generations, as in the cruise-associated event. Under the higher-transmission scenario, missing 10% of exposed individuals or downstream contacts resulted in a 29.9% probability of continued spread and a 20.6% probability that at least 5,000 ultimately uninfected people would be quarantined. Under lower transmission, continued spread stayed below 8%. However, the risk of onward transmission could not be estimated precisely from the first several detected cases. These findings therefore support rapid, comprehensive contact tracing and quarantine after large international exposure events despite substantial costs.
+]]></description>
+<dc:creator><![CDATA[ Jamieson, N., Pasco, R., Abbott, S., Lessler, J., Meyers, L. A. ]]></dc:creator>
+<dc:date>2026-10-13</dc:date>
+<dc:identifier>doi:10.64898/2026.10.10.26365227</dc:identifier>
+<dc:title><![CDATA[Transmission timing and containment risk in human Andes virus outbreaks]]></dc:title>
+<dc:publisher>Cold Spring Harbor Laboratory</dc:publisher>
+<prism:publicationDate>2026-10-13</prism:publicationDate>
+<prism:section></prism:section>
+</item>
+<item rdf:about="https://www.medrxiv.org/content/10.64898/2026.10.11.26364704v1?rss=1">
+<title>
+<![CDATA[
+Enhancing molecular and genomic approaches for Bordetella pertussis investigation and public health surveillance in Victoria, Australia 
+]]>
+</title>
+<link>
+https://www.medrxiv.org/content/10.64898/2026.10.11.26364704v1?rss=1
+</link>
+<description><![CDATA[
+Bordetella pertussis is the main aetiological agent of pertussis (whooping cough), with a global resurgence of cases reported in 2024. As current pertussis diagnostics are predominantly based on molecular methods, cultured isolates are increasingly scarce, limiting traditional culture-based surveillance. To address these challenges, this study evaluated culture-independent approaches for B. pertussis surveillance and their feasibility for implementation in public health laboratory settings in Victoria, Australia. The Microbiological Diagnostic Unit Public Health Laboratory received 356 nasopharyngeal clinical specimens that were PCR-positive for Bordetella spp. from diagnostic laboratories for further characterisation during the 2024-2025 epidemic period. Culture-based approaches yielded only five B. pertussis isolates, largely due to limitations associated with specimen transport media. Four culture-independent approaches were evaluated for B. pertussis characterisation: real-time PCR assay for high-resolution Bordetella spp. differentiation (n=356), multiplex PCR amplicon sequencing assay for lineage typing (n=38), in-house laboratory developed test implemented on Panther Fusion(R) System for macrolide resistance screening (n=92) and shotgun metagenomic sequencing (n=5). The dataset was dominated by B. pertussis (330/356; 92.7%) with most strains harbouring ptxP3 (35/38; 92.1%) allele and the macrolide resistance rate was reported as 4.3% (4/92). Shotgun metagenomics was able to detect B. pertussis directly from clinical samples, but the genomic recovery was limited. Evaluation of operational performance and workflow integration highlighted method-specific strengths and limitations, informing suitability for implementation in public health laboratories. This study demonstrates the potential to integrate culture-independent approaches into public health laboratory settings to strengthen B. pertussis surveillance and inform feasible workflow design amid limited culture availability.
+
+Importance statementCulture-independent approaches are increasingly valuable for Bordetella pertussis investigations and surveillance, particularly as declining culture recovery limits the availability of isolates for downstream characterisation. The emergence and dissemination of vaccine-evading and macrolide-resistant B. pertussis strains highlight the need for robust laboratory strategies to support continuous surveillance and enhance preparedness for future pertussis epidemics. This study evaluates four culture- independent molecular and genomic approaches for B. pertussis, including species detection and differentiation, macrolide resistance screening and lineage typing while assessing their operational characteristics and feasibility for implementation in public health laboratory settings. These findings provide insights into the potential role of integrated workflows in strengthening B. pertussis surveillance and public health investigations.
+
+Data summaryGenome sequences of Bordetella pertussis isolates are deposited in GenBank under BioProject PRJNA870170. Sample data and accession numbers are included in the Supplementary Table S1. The authors confirm all supporting data, code and protocols have been provided within the article or through supplementary data files.
+]]></description>
+<dc:creator><![CDATA[ Sadeesh Kumar, L., Sait, M., Fachrul, M., Judd, L. M., Lacey, J. A., Strachan, J., Baines, S. L., Howden, B. P., Sherry, N. L. ]]></dc:creator>
+<dc:date>2026-10-13</dc:date>
+<dc:identifier>doi:10.64898/2026.10.11.26364704</dc:identifier>
+<dc:title><![CDATA[Enhancing molecular and genomic approaches for Bordetella pertussis investigation and public health surveillance in Victoria, Australia]]></dc:title>
+<dc:publisher>Cold Spring Harbor Laboratory</dc:publisher>
+<prism:publicationDate>2026-10-13</prism:publicationDate>
+<prism:section></prism:section>
+</item>
+<item rdf:about="https://www.medrxiv.org/content/10.64898/2026.10.09.26365131v1?rss=1">
+<title>
+<![CDATA[
+Same-day hybrid capture workflow for diagnosis and surveillance of respiratory pathogens 
+]]>
+</title>
+<link>
+https://www.medrxiv.org/content/10.64898/2026.10.09.26365131v1?rss=1
+</link>
+<description><![CDATA[
+Hybrid capture approaches can detect a broad range of pathogens directly from clinical samples with greater sensitivity than untargeted approaches. Clinical adoption has been limited by long turnaround times, complex workflows, and perceived high costs. We iteratively developed and validated a rapid hybrid capture workflow based on Illuminas RPIP protocol (standard workflow). Rapid-RPIP v1 reduced wet-lab time from [~]11.4 to [~]7.3 h, for a turnaround time (TAT) of <15 h. Rapid-RPIP v2 further reduced wet-lab time by [~]0.7 h and used Illumina Turbo Sequencing shortening the sequencing time from [~]5.5 to [~]2.5 h thus achieving a TAT of <10 h without compromising sensitivity and yielding higher RPKMs for RNA viruses than the standard workflow. This approach could be readily adapted to a broad range of clinical and public health applications.
+]]></description>
+<dc:creator><![CDATA[ Buggiotti, L., Busam, A., Martin Bernal, L. M., Brooks, T., Buddle, S., Kopec, A., Ahmed, L., Kuczmar, G., Lennon, A., Castellano, S., Simmonds, P., Harvala, H., Golubchik, T., Brown, J. R., Williams, R., Breuer, J., Morfopoulou, S., Torres Monteguth, O. E. ]]></dc:creator>
+<dc:date>2026-10-13</dc:date>
+<dc:identifier>doi:10.64898/2026.10.09.26365131</dc:identifier>
+<dc:title><![CDATA[Same-day hybrid capture workflow for diagnosis and surveillance of respiratory pathogens]]></dc:title>
+<dc:publisher>Cold Spring Harbor Laboratory</dc:publisher>
+<prism:publicationDate>2026-10-13</prism:publicationDate>
+<prism:section></prism:section>
+</item>
+<item rdf:about="https://www.medrxiv.org/content/10.64898/2026.10.12.26365288v1?rss=1">
+<title>
+<![CDATA[
+The impact of COVID-19 vaccination on long COVID prevention in the Omicron era: An updated systematic review and meta-analysis 
+]]>
+</title>
+<link>
+https://www.medrxiv.org/content/10.64898/2026.10.12.26365288v1?rss=1
+</link>
+<description><![CDATA[
+ObjectivesTo evaluate the impact of COVID-19 vaccination on the prevention of long COVID (LC) in the Omicron era through an updated systematic review and meta-analysis.
+
+MethodsWe performed an update of our previously published systematic review and meta-analysis of vaccination and LC risk (searches between 1 January 2022 and 1 March 2024). Databases (Embase, MEDLINE, PubMed, Europe PMC, LILACS, Cochrane COVID-19 Study Register) were searched for studies published between 1 March 2024 and 13 July 2026.
+
+Observational studies assessing the impact of vaccination on the risk of LC four or more weeks after SARS-CoV-2 infection were included. Vaccines were restricted to those centrally authorised in the European Union. Random-effects meta-analyses, restricted to adults, were performed to calculate pooled odds ratios (OR) of LC in three comparisons: vaccinated (any dose) versus unvaccinated; booster vaccination versus unvaccinated; and booster vaccination versus primary course vaccination only.
+
+ResultsNineteen new studies were identified, of which ten were included in the updated meta-analyses alongside eight studies from the original review. The pooled OR of LC in vaccinated adults (any dose) versus unvaccinated was 0.75 (95% confidence interval [CI] 0.67-0.84; 13 studies). ORs were also lower for booster vaccination versus unvaccinated (0.73; 95% CI 0.65-0.82; 6 studies), and booster vaccination versus primary course vaccination (0.63; 95% CI 0.53-0.75; 6 studies). Significant associations between vaccination and lower LC odds were observed in subgroup analyses of mRNA-only vaccination and LC outcomes three or more months after infection.
+
+ConclusionsThis updated review and meta-analysis reinforces our previous finding that vaccination may reduce the burden of LC in the Omicron era, with booster doses potentially providing additional protection. Although evidence in high-risk groups now prioritised for vaccination in most countries remains limited, these findings clearly demonstrate the benefits of vaccination and support current seasonal vaccination strategies.
+]]></description>
+<dc:creator><![CDATA[ Marjenberg, Z., Peluso, M. J., Wynberg, E., Abduljawad, S. ]]></dc:creator>
+<dc:date>2026-10-13</dc:date>
+<dc:identifier>doi:10.64898/2026.10.12.26365288</dc:identifier>
+<dc:title><![CDATA[The impact of COVID-19 vaccination on long COVID prevention in the Omicron era: An updated systematic review and meta-analysis]]></dc:title>
+<dc:publisher>Cold Spring Harbor Laboratory</dc:publisher>
+<prism:publicationDate>2026-10-13</prism:publicationDate>
+<prism:section></prism:section>
+</item>
+<item rdf:about="https://www.medrxiv.org/content/10.64898/2026.10.09.26365132v1?rss=1">
+<title>
+<![CDATA[
+Real-time wearable detection of respiratory infections in pediatric transplant households 
+]]>
+</title>
+<link>
+https://www.medrxiv.org/content/10.64898/2026.10.09.26365132v1?rss=1
+</link>
+<description><![CDATA[
+Consumer-grade wearables can continuously and longitudinally measure health signals such as heart rate (HR), activity, and sleep. While changes in these signals have been implicated in the early detection of infection (e.g., influenza, SARS-CoV-2) and real-time alerting systems have been developed, evidence from prospective deployment in pediatric transplant households remains limited. Here, we study the application of a resting heart rate (RHR)-based real-time alerting algorithm to detect respiratory virus infection in a cohort of solid organ transplant recipients and their household members (n=146) in a Phase IV clinical trial (NCT06161454). Reliable and efficient alerting for infection events may be particularly relevant for this population, enabling isolation, clinical management, and/or treatment. Of 31 antigen-test outcomes, nearly all (29/31, 93.5%) correspond to either influenza, COVID, or other patient-reported symptoms. We describe RHR, HR, activity, and sleep/circadian rhythm features around clinical alarm events, identifying candidate features for further investigation and algorithm improvement.
+]]></description>
+<dc:creator><![CDATA[ Mayer, C., Hurwitz, E., Bhatia, T., Chung, A., Gandla, D., Domenick, B., Rasanen, E., Nair, N., Rangan, E. S., Ahmed, H., Brathwaite, C., Arcila-Meso, M., Gao, H., Verrou, K.-M., Mauduit, V., Parenti, M. B., Rand, E., Shah, A. A., Myhrvold, C., Wang, C., Amaral, S., O'Connor, M. J., Snyder, M. P., Keating, B. ]]></dc:creator>
+<dc:date>2026-10-12</dc:date>
+<dc:identifier>doi:10.64898/2026.10.09.26365132</dc:identifier>
+<dc:title><![CDATA[Real-time wearable detection of respiratory infections in pediatric transplant households]]></dc:title>
+<dc:publisher>Cold Spring Harbor Laboratory</dc:publisher>
+<prism:publicationDate>2026-10-12</prism:publicationDate>
+<prism:section></prism:section>
+</item>
+<item rdf:about="https://www.medrxiv.org/content/10.64898/2026.10.08.26365024v1?rss=1">
+<title>
+<![CDATA[
+Walking the Tuberculosis Journey: Aboriginal Lived Experience shaping TB care in Northern Australia 
+]]>
+</title>
+<link>
+https://www.medrxiv.org/content/10.64898/2026.10.08.26365024v1?rss=1
+</link>
+<description><![CDATA[
+IntroductionTuberculosis (TB) care is typically organised around biomedical and public health priorities, including diagnosis, infection control, treatment adherence, and prevention of transmission. Although qualitative research has described the burden of TB, lived experience is often treated as descriptive rather than as knowledge that can inform care. We examined how Aboriginal people in remote northern Australia experienced TB, and what these experiences reveal about how TB care can be strengthened in practice.
+
+MethodsWe conducted an inductive qualitative study involving in-depth interviews with Aboriginal people with lived experience of TB. Interviews were supported by Aboriginal community health workers. Data were analysed using reflexive thematic analysis, with Aboriginal contributors involved in interpretive workshops to refine themes and guide culturally safe representation.
+
+ResultsTwenty-one Aboriginal people contributed across 13 interviews. Three interrelated themes described the TB journey. Illness often challenged dominant biomedical expectations: symptoms were commonly normalised, which fear, ambivalence, and endurance were shaped by experiences of compromised health and cumulative loss. Distance from family, community, and Country was experienced as both protection and sacrifice; separation was endured to protect others but carried substantial costs, particularly when its purpose and duration were unclear. Recovery involved rebuilding strength, connection, and identity. Clear explanation, continuity, and opportunities for choice supported engagement in care, while survivors and community health workers provided important sources of trust, support, and shared responsibility.
+
+ConclusionLived experience is practice-relevant knowledge for TB programmes. Care should minimise avoidable harms of separation, support continuity and choice, and recognise survivors, Aboriginal health workers, and communities as partners in the design and delivery of care.
+]]></description>
+<dc:creator><![CDATA[ Smith, E. L., Lowbridge, C., Bonney, J., Joshua, N., Martin, W., Martin, A., Brian, R., Roberts, S., Gunabarra, C., Darwin, J., Bokmakarray, V., Rostron-Smith, K., Gibson, P., Gatti, J., Nguyen, T., Krause, V., Stephenson, E., Davies, J., McCarthy, L., Ralph, A., Bernays, S. ]]></dc:creator>
+<dc:date>2026-10-11</dc:date>
+<dc:identifier>doi:10.64898/2026.10.08.26365024</dc:identifier>
+<dc:title><![CDATA[Walking the Tuberculosis Journey: Aboriginal Lived Experience shaping TB care in Northern Australia]]></dc:title>
+<dc:publisher>Cold Spring Harbor Laboratory</dc:publisher>
+<prism:publicationDate>2026-10-11</prism:publicationDate>
+<prism:section></prism:section>
+</item>
+<item rdf:about="https://www.medrxiv.org/content/10.64898/2026.10.08.26365044v1?rss=1">
+<title>
+<![CDATA[
+Antibiotic prescribing and resistance beyond hospital surveillance networks in India 
+]]>
+</title>
+<link>
+https://www.medrxiv.org/content/10.64898/2026.10.08.26365044v1?rss=1
+</link>
+<description><![CDATA[
+Hospital-based surveillance captures important components of antimicrobial resistance in India, but community-facing data linking prescribing and resistance remain limited. To address this, we analysed routinely generated prescription and diagnostic data from Tata 1mg from 2023 to 2025. Among 25.7 million medicines prescribed, 10.8% were antibiotics, with Watch antibiotics exceeding Access antibiotics in every state meeting the inclusion criteria. Among 156,000 diagnostic microbiology samples, urine cultures predominated, with Escherichia coli accounting for 60.6% of culture-positive isolates. In urinary E. coli, resistance was low to the Access antibiotics nitrofurantoin and amikacin (4.9% each), but high to the Watch antibiotics ceftriaxone (53.6%) and ciprofloxacin (57.0%). Exploratory cross-correlation analyses identified lead-lag relationships in which resistance to selected Watch antibiotics preceded changes in resistance to Access antibiotics by approximately 3-6 months. Routine digital healthcare data can therefore support community-facing AMR surveillance by jointly characterising platform-recorded prescribing and susceptibility within the observed care pathway.
+]]></description>
+<dc:creator><![CDATA[ Kaur, J., Madaan, V., Sharma, R., Agarwal, Z., Gudi, N., Bisen, T., Gupte, S., Mutreja, A., Doegar, N., Singh, H., Agarwal, G., Sethi, T. ]]></dc:creator>
+<dc:date>2026-10-11</dc:date>
+<dc:identifier>doi:10.64898/2026.10.08.26365044</dc:identifier>
+<dc:title><![CDATA[Antibiotic prescribing and resistance beyond hospital surveillance networks in India]]></dc:title>
+<dc:publisher>Cold Spring Harbor Laboratory</dc:publisher>
+<prism:publicationDate>2026-10-11</prism:publicationDate>
+<prism:section></prism:section>
+</item>
+<item rdf:about="https://www.medrxiv.org/content/10.64898/2026.10.08.26365081v1?rss=1">
+<title>
+<![CDATA[
+Microbial traits have minimal power for predicting death from bloodstream infection 
+]]>
+</title>
+<link>
+https://www.medrxiv.org/content/10.64898/2026.10.08.26365081v1?rss=1
+</link>
+<description><![CDATA[
+Bloodstream infection (BSI) is a life-threatening condition where the risk of dying is affected by both patient-and pathogen-related factors. Certain microbial traits (e.g., virulence genes) are thought to affect survival rates from BSIs, but the magnitude of their impact on human mortality remains unclear. To address this, we analyzed the microbial genomes, quantitative proteomes, and electronic medical records (EMRs) from 35,746 BSIs from Calgary, Canada (2006-2022). We show that EMR-based machine learning models accurately predict 30-day mortality (AUC=0.83), but surprisingly, integrating >70,000 microbial genes/proteins does not improve this performance. We demonstrate that microbial factors co-segregate with specific patient cohorts and are therefore not independent predictors of risk. We conclude that microbial virulence factors have minimal impact on mortality rates from BSIs.
+
+One-Sentence SummaryMicrobial genes and protein abundance levels have minimal power for predicting 30-day mortality in bloodstream infections.
+]]></description>
+<dc:creator><![CDATA[ Gilliland, R., Valdes-Tresanco, M. E., Plakhotnyk, A., Westlund, A., Smith, J. T., Pham, T. M., Mortimer, T. D., Walker, B. J., Earl, A. M., Grad, Y. H., MacDonald, M. E., Lewis, I. A., PRIME Consortium ]]></dc:creator>
+<dc:date>2026-10-11</dc:date>
+<dc:identifier>doi:10.64898/2026.10.08.26365081</dc:identifier>
+<dc:title><![CDATA[Microbial traits have minimal power for predicting death from bloodstream infection]]></dc:title>
+<dc:publisher>Cold Spring Harbor Laboratory</dc:publisher>
+<prism:publicationDate>2026-10-11</prism:publicationDate>
+<prism:section></prism:section>
+</item>
+<item rdf:about="https://www.medrxiv.org/content/10.64898/2026.10.09.26365013v1?rss=1">
+<title>
+<![CDATA[
+Human Infection with Avian Influenza A(H7N7) Virus, Taiwan, 2026 
+]]>
+</title>
+<link>
+https://www.medrxiv.org/content/10.64898/2026.10.09.26365013v1?rss=1
+</link>
+<description><![CDATA[
+Low pathogenic avian influenza A(H7N7) virus detected in a poultry worker in Taiwan, 2026 was related to viruses circulating in Asian wild birds and possessed PB2 E627K, a mammalian adaptation marker. Enhanced surveillance for H7 viruses in poultry and rapid characterization of human cases are essential to assess pandemic potential.
+
+Article Summary LineIdentification of a wild bird-origin avian influenza A(H7N7) virus with a PB2 E627K substitution in a poultry worker highlights the need for enhanced surveillance.
+]]></description>
+<dc:creator><![CDATA[ Li, Y.-T., Lin, Y.-T., Chen, B.-S., Kuo, C.-Y., Huang, H.-Y., Ko, H.-Y., Huang, P.-Y., Smith, G. J., Lin, Y.-L., Liu, M.-T. ]]></dc:creator>
+<dc:date>2026-10-11</dc:date>
+<dc:identifier>doi:10.64898/2026.10.09.26365013</dc:identifier>
+<dc:title><![CDATA[Human Infection with Avian Influenza A(H7N7) Virus, Taiwan, 2026]]></dc:title>
+<dc:publisher>Cold Spring Harbor Laboratory</dc:publisher>
+<prism:publicationDate>2026-10-11</prism:publicationDate>
+<prism:section></prism:section>
+</item>
+<item rdf:about="https://www.medrxiv.org/content/10.64898/2026.10.08.26365093v1?rss=1">
+<title>
+<![CDATA[
+A Stratified Worm Burden Framework for Endemic Equilibria, Demography, and Mass Drug Administration: Linking Classical Macroparasite Models to Transmission Dynamics 
+]]>
+</title>
+<link>
+https://www.medrxiv.org/content/10.64898/2026.10.08.26365093v1?rss=1
+</link>
+<description><![CDATA[
+BackgroundClassical macroparasite models commonly represent worm burden heterogeneity through prescribed Poisson or negative-binomial (NB) distributions, while transmission dynamics are formulated in terms of aggregate quantities such as mean worm burden and prevalence. We revisit these assumptions using a stratified worm burden (SWB) framework that explicitly tracks the distribution of parasite burdens across heterogeneous host classes and allows demographic turnover, transmission, and interventions to be analyzed within a unified model.
+
+MethodsWe derive equilibrium distributions of the SWB system under homogeneous and heterogeneous infection processes and compare them with the classical Poisson and NB distributions used in macroparasite epidemiology and control policymaking. The framework is then extended to include host demography, coupled human-snail transmission dynamics, and periodic mass drug administration (MDA). Corresponding SWB and NB-type MacDonald models are calibrated to comparable endemic prevalence and mean worm burden, allowing direct comparison of potential transmission breakpoints and intervention outcomes.
+
+ResultsIn the absence of demographic turnover, the SWB framework naturally generates Poisson and NB equilibrium distributions as limiting cases of homogeneous and heterogeneous infection processes. Incorporating demographic recruitment and mortality alters these benchmark distributions, producing endemic burden structures that differ systematically from their classical counterparts. Analysis of coupled human-snail systems reveals that transmission breakpoints and bistable equilibria occur only within a relatively restricted region of SWB parameter space. In contrast, comparable NB-MacDonald formulations exhibit breakpoint behavior over substantially broader parameter ranges with the net effect of overestimating the likelihood of interruption of transmission. Although calibrated models can reproduce near identical endemic prevalence and mean worm burden, they often generate markedly different responses to MDA, including differences in rebound dynamics, persistence, and elimination thresholds.
+
+ConclusionsThe SWB framework links classical statistical descriptions of worm aggregation to mechanistic burden-resolved population dynamics, clarifying how endemic distributions emerge and how they are modified by demography and control interventions. Our results suggest that transmission breakpoints are not a universal feature of helminth systems but depend strongly on model structure, and that predictions of elimination and post-treatment recovery may be considerably more model-dependent than implied by prevalence-based calibration alone. The SWB approach therefore provides a flexible alternative framework for evaluating parasite transmission dynamics and predicting the outcomes of control strategies.
+]]></description>
+<dc:creator><![CDATA[ Gurarie, D., King, C. H. ]]></dc:creator>
+<dc:date>2026-10-11</dc:date>
+<dc:identifier>doi:10.64898/2026.10.08.26365093</dc:identifier>
+<dc:title><![CDATA[A Stratified Worm Burden Framework for Endemic Equilibria, Demography, and Mass Drug Administration: Linking Classical Macroparasite Models to Transmission Dynamics]]></dc:title>
+<dc:publisher>Cold Spring Harbor Laboratory</dc:publisher>
+<prism:publicationDate>2026-10-11</prism:publicationDate>
+<prism:section></prism:section>
+</item>
+<item rdf:about="https://www.medrxiv.org/content/10.64898/2026.10.07.26364969v1?rss=1">
+<title>
+<![CDATA[
+Efficiency of a Multi-step Screening and Enrichment Process for Prospective Sepsis Cohort Enrollment 
+]]>
+</title>
+<link>
+https://www.medrxiv.org/content/10.64898/2026.10.07.26364969v1?rss=1
+</link>
+<description><![CDATA[
+BackgroundHost response and biomarker research to advance sepsis therapeutics requires well-characterized cohorts with longitudinal biospecimens across a range of hosts and infections. Automated screening based on SIRS criteria is sensitive but nonspecific and identifies more candidates than research teams can approach, sample, and follow longitudinally. We evaluated a structured enrichment review by non-physician study staff, done after automated screening in a hospital-wide prospective sepsis cohort.
+
+MethodsThe CISID cohort is a prospective observational study of hospitalized patients with suspected sepsis, enrolling adults from the ED, inpatient wards, and ICUs at a tertiary academic medical center. Patients were identified through: (1) automated electronic health record screening for two or more SIRS criteria with a 24-hour lookback, documentation of microbiologic culture or PCR, and receipt of a new antibiotic; (2) a sepsis enrichment step of structured chart review by trained non-physician study staff; and (3) discussion with the primary clinical team. Enrolled patients underwent physician adjudication into four diagnostic categories. To evaluate the enrichment step, we analyzed all patients screened during a 9-week period, assigned a composite "sepsis-likely" variable (CDC Adult Sepsis Event criteria or ICD-10 code R65.20/R65.21 within 48 hours before or after screening), and assessed mortality across each stage of screening. We also assessed concordance of the composite with physician adjudication among enrolled patients.
+
+ResultsFrom November 2023 through February 2026, 4,318 patients screened in through EHR-based automated screening; 1,220 (28%) were flagged for enrollment, and 288 were enrolled. Physician adjudication classified 209 (73%) as sepsis, 46 (16%) as infection without sepsis, 14 (5%) were classified as undifferentiated critical illness, and 19 (6.6%) as non-infectious sepsis mimics. Patients with sepsis were severely ill (median SOFA score, 9; ICU admission, 80%; shock, 48%), and 51% were immunocompromised; mortality was 14% in hospital and 27% at 90 days. In a 9-week sample of 907 screened encounters, 21% of those deferred and 70% of those flagged for enrollment met the sepsis-likely composite, a 3.3-fold increase in prevalence after structured study team review.
+
+ConclusionsA brief structured enrichment review after automated screening tripled the prevalence of EHR-based sepsis indicators among patients selected for enrollment, while concentrating enrollment efforts on roughly one-quarter of screened-in patients in this hospital-wide, all-source suspected-sepsis cohort. This approach may help prospective cohorts direct limited biospecimen resources toward patients most informative for host-response and biomarker research.
+]]></description>
+<dc:creator><![CDATA[ Cosimi, L. A., Qi, W., Naz-McLean, S., Pan, K., Li, S., Laibinis, H. H., Rooney, A. R., Moran, C., Valentine, G. C., Hwang, S., Deguine, J., Pickard, J., Hung, D. T., Woolley, A. E. ]]></dc:creator>
+<dc:date>2026-10-09</dc:date>
+<dc:identifier>doi:10.64898/2026.10.07.26364969</dc:identifier>
+<dc:title><![CDATA[Efficiency of a Multi-step Screening and Enrichment Process for Prospective Sepsis Cohort Enrollment]]></dc:title>
+<dc:publisher>Cold Spring Harbor Laboratory</dc:publisher>
+<prism:publicationDate>2026-10-09</prism:publicationDate>
+<prism:section></prism:section>
+</item>
+<item rdf:about="https://www.medrxiv.org/content/10.64898/2026.10.07.26364534v1?rss=1">
+<title>
+<![CDATA[
+Community knowledge, chronic morbidity and microfilaraemia following mass drug administration for lymphatic filariasis in northern Ghana: a cross-sectional study 
+]]>
+</title>
+<link>
+https://www.medrxiv.org/content/10.64898/2026.10.07.26364534v1?rss=1
+</link>
+<description><![CDATA[
+ObjectivesTo assess microfilaraemia, chronic lymphatic filariasis (LF)-related morbidity, and community knowledge and self-reported preventive behaviours in a rural community in northern Ghana following prolonged mass drug administration (MDA).
+
+DesignCommunity-based cross-sectional study.
+
+SettingBirifor community, Lawra Municipality, Upper West Region, northern Ghana, from October 2024 to January 2025.
+
+ParticipantsA total of 261 community members aged 10 years and above were selected using random sampling and participated in the study.
+
+Outcome measuresOutcome measures included microfilaraemia detected by night blood microscopy, chronic LF-related morbidity identified through clinical examination, and community knowledge and self-reported preventive behaviours assessed using a structured questionnaire.
+
+ResultsNo microfilariae were detected (0/261; 0%). Chronic lymphoedema was identified in five individuals (1.9%), all aged over 40 years. Awareness of LF was high (95.8%), yet only 39.5% of participants demonstrated good community knowledge and self-reported preventive behaviours. Misconceptions regarding transmission, particularly beliefs that LF is hereditary or caused by spiritual factors, were common. MDA participation was high (93.1%). All five individuals with chronic lymphoedema reported loss of income, and three (60%) reported additional household income loss due to caregiving responsibilities.
+
+ConclusionsNo microfilaraemia was detected, suggesting very low transmission in the study area, although residual infection cannot be excluded. Chronic LF-related morbidity and gaps in community knowledge persist despite high MDA participation. Sustained surveillance using more sensitive diagnostic approaches, together with morbidity management and disability prevention, community education and support for affected households, will be important to sustain LF elimination efforts.
+
+Article SummaryThis community-based cross-sectional study assessed microfilaraemia, chronic lymphatic filariasis-related morbidity, and community knowledge and self-reported preventive behaviours in a rural community in northern Ghana following prolonged mass drug administration. No microfilariae were detected, suggesting very low transmission, although residual infection could not be excluded. Chronic lymphoedema persisted among a small number of older community members, and important misconceptions regarding disease transmission and prevention remained common despite high awareness and MDA participation. These findings highlight the need for continued surveillance, strengthened morbidity management and disability prevention services, and targeted community education to sustain lymphatic filariasis elimination efforts.
+
+Strengths and limitations of this studyO_LIThis study combined parasitological assessment, clinical evaluation of chronic lymphatic filariasis-related morbidity, and assessment of community knowledge and self-reported preventive behaviours within a single community-based survey.
+C_LIO_LIThe study was conducted in a post-mass drug administration setting, providing evidence relevant to lymphatic filariasis elimination and post-elimination surveillance programmes.
+C_LIO_LIUse of a participant flow diagram and complete-data analysis improved transparency and reporting of participant recruitment and inclusion.
+C_LIO_LIThe sample size was below the calculated minimum required for prevalence estimation, limiting the precision of prevalence estimates and the statistical power for multivariable analyses.
+C_LIO_LIParasitological assessment relied on night blood microscopy because circulating filarial antigen detection and molecular diagnostic methods were not available during fieldwork, limiting detection of low-level residual infection.
+C_LI
+]]></description>
+<dc:creator><![CDATA[ Ngmembong, C. N., Captain-Esoah, M., Lareef, S., Angyiereyiri, E. D., Donkor, M. N., Dassah, S. D., Azameti, M. K., Motey, G. A., Adetunde, L. A., Abalori, T. A., Frempong, K. K., Kubio, C., Asoala, V., Boakye, D. A., Dadzie, S. K., Antwi, F. O., Adjei, M. R., Grobusch, M. P., Bakajika, D., Lule, F. J., Juma, E., Braka, F., Achu, D. ]]></dc:creator>
+<dc:date>2026-10-09</dc:date>
+<dc:identifier>doi:10.64898/2026.10.07.26364534</dc:identifier>
+<dc:title><![CDATA[Community knowledge, chronic morbidity and microfilaraemia following mass drug administration for lymphatic filariasis in northern Ghana: a cross-sectional study]]></dc:title>
+<dc:publisher>Cold Spring Harbor Laboratory</dc:publisher>
+<prism:publicationDate>2026-10-09</prism:publicationDate>
+<prism:section></prism:section>
+</item>
+<item rdf:about="https://www.medrxiv.org/content/10.64898/2026.10.07.26365001v1?rss=1">
+<title>
+<![CDATA[
+Temporal and Phylodynamic analyses of the 2026 Bundibugyo virus disease outbreak in the Democratic Republic of the Congo 
+]]>
+</title>
+<link>
+https://www.medrxiv.org/content/10.64898/2026.10.07.26365001v1?rss=1
+</link>
+<description><![CDATA[
+The Democratic Republic of the Congo is experiencing a major outbreak of Ebola disease caused by Orthoebolavirus bundibugyoense (Bundibugyo virus), which was declared on May 15, 2026. To investigate the timing of emergence and early transmission, we generated near full-length Bundibugyo virus genomes from 686 PCR-confirmed individuals across 22 health zones. We estimated the time of emergence as late February 2026 (95% highest posterior density interval [HPDI]: January 21-March 25, 2026) and an evolutionary rate of 8.7x10-4 substitutions per site per year (95% HPDI: 7.6-9.9x10-4), with no evidence of mutations associated with rapidly growing lineages.
+]]></description>
+<dc:creator><![CDATA[ Wawina-Bokalanga, T., Akilimali, P., Pekar, J., Adroba, P., Amuri-Aziza, A., Kinganda Lusamaki, E., Jansen, D., Gutierrez, B., Judge, C., Ntumba-Tshitenge, O., Quick, J., Amadou Mouctar, D., Wilkinson, S. A., Makangara-Cigolo, J.-C., Lola-Loway, M., OTSHUDIEMA, J. O., Gumede, N., Mulangu, F., Nsio, J., Akil-Bandali, P., Yango, J., Ebengo, D. M., Tshitenge, T. B., Kacita, C., Ngalula-Mudiayi, J., Mossoko, M., Musuamba-Kayembe, P.-C., Tibasima-Dhesa, L., Paku-Tshambu, P., Mulangu, S., KABUTU, P. Z., Tshiani-Mbaya, O., Mvumbi Makaba, D., Belizaire, M.-R., Rimoin, A. W., Subissi, L., Peeters, M.,  ]]></dc:creator>
+<dc:date>2026-10-09</dc:date>
+<dc:identifier>doi:10.64898/2026.10.07.26365001</dc:identifier>
+<dc:title><![CDATA[Temporal and Phylodynamic analyses of the 2026 Bundibugyo virus disease outbreak in the Democratic Republic of the Congo]]></dc:title>
+<dc:publisher>Cold Spring Harbor Laboratory</dc:publisher>
+<prism:publicationDate>2026-10-09</prism:publicationDate>
+<prism:section></prism:section>
+</item>
+<item rdf:about="https://www.medrxiv.org/content/10.64898/2026.10.07.26364978v1?rss=1">
+<title>
+<![CDATA[
+Transitions to Comfort Measures Only Among Patients Hospitalized With Sepsis: Clinical Drivers and Implications for Mortality 
+]]>
+</title>
+<link>
+https://www.medrxiv.org/content/10.64898/2026.10.07.26364978v1?rss=1
+</link>
+<description><![CDATA[
+BackgroundMortality in sepsis is often considered a direct consequence of infection and organ dysfunction, although many deaths occur after withdrawal of life sustaining treatment. The clinical factors leading to these decisions and their implications for interpreting sepsis mortality are not well characterized.
+
+MethodsWe performed a secondary analysis of a prospective observational cohort of adults with physician adjudicated sepsis at a tertiary academic medical center. Patients who transitioned to comfort measures only (CMO) during the index hospitalization underwent structured chart review to characterize baseline health and functional status, clinical severity, care preferences, anticipated outcomes following survival, and the primary reason for CMO transition.
+
+ResultsAmong 239 patients with adjudicated sepsis, 42 (17.6%) transitioned to CMO. These patients had substantial underlying disease, including malignancy in 76% and immunocompromised status in 62%. However, 88% lived at home before hospitalization, 52% were independent in activities of daily living, an additional 26% were partially independent, and 90% were full code on admission. Progressive multi organ failure (19%), refractory septic shock (19%), and irreversible respiratory failure (12%) accounted for half of CMO transitions, while advanced frailty (5%) and poor baseline functional status (2%) were infrequent primary reasons. Median time from admission to CMO was 16 days (IQR 7 to 33), and median time from admission to death was 18 days (IQR 11 to 35). Anticipated ventilator dependence (62%), dialysis dependence (36%), and cognitive impairment frequently influenced goals of care discussions. Overall, 38 patients died during the index hospitalization, and 35 (92%) of these deaths followed transition to CMO.
+
+ConclusionsMost CMO transitions in this cohort occurred after an evolving course of severe sepsis and were driven primarily by progressive organ dysfunction and failure to recover rather than advanced frailty or poor baseline function. These findings identify failure to recover after the acute septic insult as an important clinical trajectory and highlight the need to account for treatment limitation when interpreting sepsis mortality. Understanding why some patients recover from sepsis associated organ dysfunction while others progress to irreversible organ failure may help identify patients and mechanisms for future therapeutic intervention.
+]]></description>
+<dc:creator><![CDATA[ Laibinis, H. H., Qi, W., Pan, K., Li, S., Moran, C., Connolly, E. M., Naz-McLean, S., Regan, D. J., Valentine, G. C., Woehl, E. N., Chamberlin, E., Cloonan, M. K., Hwang, S., Pickard, J., Deguine, J., Hung, D. T., Cosimi, L. A., Woolley, A. E. ]]></dc:creator>
+<dc:date>2026-10-09</dc:date>
+<dc:identifier>doi:10.64898/2026.10.07.26364978</dc:identifier>
+<dc:title><![CDATA[Transitions to Comfort Measures Only Among Patients Hospitalized With Sepsis: Clinical Drivers and Implications for Mortality]]></dc:title>
+<dc:publisher>Cold Spring Harbor Laboratory</dc:publisher>
+<prism:publicationDate>2026-10-09</prism:publicationDate>
+<prism:section></prism:section>
+</item>
+<item rdf:about="https://www.medrxiv.org/content/10.64898/2026.10.06.26364927v1?rss=1">
+<title>
+<![CDATA[
+Multimorbidity in tuberculosis and its impact on health and treatment outcomes: A prospective cohort study 
+]]>
+</title>
+<link>
+https://www.medrxiv.org/content/10.64898/2026.10.06.26364927v1?rss=1
+</link>
+<description><![CDATA[
+Multimorbidity - the co-existence of two or more long-term health conditions (LTCs) - is increasingly common in low- and middle-income countries. Yet, in the African region, its prevalence in people with tuberculosis (TB) and its impact on treatment outcomes remain poorly characterised. We sought to determine the prevalence and patterns of multimorbidity and its impact on health and treatment outcomes in people with TB in Kampala, Uganda, and to evaluate cascades of care for hypertension, diabetes mellitus, HIV and mental health conditions.
+
+This was a prospective cohort study of adults ([&ge;]18 years) commencing anti-TB treatment at four clinics in Kampala between June 2024-June 2025. LTCs were identified through self-report, validated screening tools, clinical examination and blood analysis, using definitions informed by the Ho et al. Delphi consensus. Multimorbidity was defined as TB plus two or more LTCs. Participants were followed to month six to assess health-related quality of life (HRQoL), physiological status (National Early Warning Score (NEWS)), sputum bacillary clearance (TB-Molecular Bacterial Load Assay (TB-MBLA)) and WHO-defined treatment outcomes. Descriptive statistics were used to examine the prevalence and patterns of multimorbidity and evaluate cascades of care. The effect of multimorbidity on health and treatment outcomes was assessed using regression models.
+
+Among 254 adults with TB, the prevalence of multimorbidity was 39.4% (95% CI 33.3- 45.7%); only 22.4% had TB with no co-existing condition. The most prevalent LTCs were HIV (44.1%), undernutrition (39.8%) and depression (16.1%). Care cascades revealed substantial gaps in screening and diagnosis (HIV, diabetes mellitus and mental health conditions) and treatment (hypertension). At enrolment, multimorbidity was associated with worse NEWS (adjusted mean difference 0.88, 95% CI 0.36 to 1.42) and HRQoL (adjusted mean difference in HRQoL score -10.75, 95% CI -16.77 to -4.73). Multimorbidity was associated with a higher risk of a positive sputum TB-MBLA at month 2 and a higher risk of an unsuccessful TB treatment outcome (adjusted risk difference 9.88%, 95% CI 2.59 to 17.17). All deaths occurred among participants with multimorbidity.
+
+Multimorbidity affected two in five adults with TB in this cohort and was associated with worse health at diagnosis and poorer treatment outcomes. National TB programmes are well placed to identify and manage co-existing LTCs, but care cascades show gaps at different stages for different conditions, underscoring the need for tailored, integrated approaches.
+]]></description>
+<dc:creator><![CDATA[ Hill, K., Alinaitwe, L., Aber, F., Nerima, P., Mubiri, P., Owarwo, N. C., Owori, R., Izati, R., Sabiiti, W., Walbaum, N., Naisanga, M., Mpagama, S., Ellen Mills, S. E., Stagg, H. R., Sloan, D. J., Sekaggya-Wiltshire, C. ]]></dc:creator>
+<dc:date>2026-10-08</dc:date>
+<dc:identifier>doi:10.64898/2026.10.06.26364927</dc:identifier>
+<dc:title><![CDATA[Multimorbidity in tuberculosis and its impact on health and treatment outcomes: A prospective cohort study]]></dc:title>
+<dc:publisher>Cold Spring Harbor Laboratory</dc:publisher>
+<prism:publicationDate>2026-10-08</prism:publicationDate>
+<prism:section></prism:section>
+</item>
+<item rdf:about="https://www.medrxiv.org/content/10.64898/2026.10.06.26364924v1?rss=1">
+<title>
+<![CDATA[
+Diagnostic accuracy of anti-HlyE and LPS antibodies in typhoid intestinal perforation in Niger 
+]]>
+</title>
+<link>
+https://www.medrxiv.org/content/10.64898/2026.10.06.26364924v1?rss=1
+</link>
+<description><![CDATA[
+Typhoid intestinal perforation (TIP) is a late complication of Salmonella enterica serovar Typhi infection, and blood cultures, if available, are often negative at this stage, making etiologic confirmation challenging. In areas without access to blood culture diagnostics, TIP incidence can serve as a proxy for enteric fever burden. Antibodies against hemolysin E (HlyE) and S. Typhi lipopolysaccharide (LPS) are promising serologic markers for typhoid, but their diagnostic utility for TIP remains unclear. In this study, we assessed the diagnostic accuracy of anti-HlyE and anti-LPS IgG and IgA antibodies measured by kinetic enzyme immunoassay in children undergoing emergency laparotomy for acute abdomen in Niger. Dried blood spots (DBS) were collected pre-operatively (baseline) and within 30 days post-hospital discharge (convalescence). Patients classified intraoperatively as TIP (n = 341) or as confirmed non-typhoid-related alternative etiology (i.e., controls, n = 48) were included in this serologic analysis. The primary analyses were conducted in a longitudinal sub-cohort of 122 TIP cases and 33 controls in whom all four anti-HlyE and anti-LPS IgA and IgG responses were measured at baseline and at convalescence. Anti-HlyE IgA and anti-LPS IgA were additionally measured at baseline in the full analytic cohort. In the primary analysis, all antigen-antibody isotype combinations distinguished TIP cases from controls with high accuracy: anti-HlyE IgA (AUC 0.94), anti-HlyE IgG (AUC 0.94), anti-LPS IgA (AUC 0.96), and anti-LPS IgG (AUC 0.96). Anti-HlyE IgA and anti-LPS IgA performed similarly in the full cohort (AUC 0.93 and 0.93, respectively), supporting the representativeness of the sub-cohort. Anti-LPS IgG showed the best overall performance (99% sensitivity, 94% specificity), exceeding that of all other individual markers, and combining markers did not improve diagnostic accuracy. Diagnostic performance at convalescence was similar to or lower than that observed at presentation. Overall, anti-HlyE and anti-LPS antibodies showed high diagnostic accuracy for TIP at presentation, extending the potential utility of these serologic markers for supporting the diagnosis of typhoid-associated intestinal perforation and improving surveillance of severe typhoid disease when patients present with late-stage complications. Our findings show that serologic testing could improve case detection and burden estimation of enteric fever and its complications in resource-limited settings.
+]]></description>
+<dc:creator><![CDATA[ Ackah, E. B., Nyantakyiwaa, B., Owusu, M., Kissi, I., Shafer, K., Sukri, L., Hobbs, L., Samaila, I., Datta, S., Munroe, C., Adu-Sarkodie, Y., Owusu-Dabo, E., Andrews, J. R., Neuzil, K. M., Sanoussi, Y., Laurens, M. B., Charles, R. ]]></dc:creator>
+<dc:date>2026-10-08</dc:date>
+<dc:identifier>doi:10.64898/2026.10.06.26364924</dc:identifier>
+<dc:title><![CDATA[Diagnostic accuracy of anti-HlyE and LPS antibodies in typhoid intestinal perforation in Niger]]></dc:title>
+<dc:publisher>Cold Spring Harbor Laboratory</dc:publisher>
+<prism:publicationDate>2026-10-08</prism:publicationDate>
+<prism:section></prism:section>
+</item>
+<item rdf:about="https://www.medrxiv.org/content/10.64898/2026.10.06.26364614v1?rss=1">
+<title>
+<![CDATA[
+Validation of an electronic-nose sensor array in detecting C. difficile and differentiating toxin-positive from toxin-negative stool samples 
+]]>
+</title>
+<link>
+https://www.medrxiv.org/content/10.64898/2026.10.06.26364614v1?rss=1
+</link>
+<description><![CDATA[
+ObjectiveTo evaluate the specimen-level performance of a multichannel electronic nose (e-nose) sensor array in classifying stool specimens into relevant Clostridioides difficile categories.
+
+DesignRetrospective single-center validation study with reference to polymerase chain reaction (PCR) and C. difficile toxin testing.
+
+ParticipantsA convenience sample of 31 discarded stool specimens with PCR and confirmatory toxin testing. Categorized into PCR-positive (+)/toxin+, PCR+/toxin-negative (-), and PCR-.
+
+MethodsSpecimens were sampled in controlled headspace by two e-nose sensor arrays in 10-minute sessions with 5-second sampling intervals. The primary endpoint was one-versus rest classification performance (sensitivity, specificity, positive predictive value, and accuracy) into three classes: PCR+/toxin+, PCR+/toxin-, and PCR-. Data were normalized and the region of interest was extracted for training and testing. Random forests were utilized for classification of normalized data with a test-train split at the specimen-level.
+
+ResultsThere were 457 unique 10-minute sampling events (147 PCR+/toxin+, 183 PCR+/toxin-, 127 PCR-). Sensors 1 and 2 captured 20,331 and 23,538 unique 5-second exposures within the region of interest, respectively. Testing data classification accuracy was 0.79 [0.78, 0.81] and 0.84 [0.83, 0.85] for Sensors 1 and 2. Sensitivity for PCR+/toxin+ exposures was 0.82 [0.79, 0.84] and 0.94 [0.92, 0.95], and specificity was 0.91[0.90, 0.93] and 0.93 [0.92, 0.94] for Sensors 1 and 2.
+
+ConclusionAn e-nose sensor array partially differentiated PCR-classified C. difficile specimen classes at the exposure level under headspace-controlled conditions. Performance was strongest for PCR+/toxin+ exposures. Findings support further prospective validation in the hospital room setting.
+]]></description>
+<dc:creator><![CDATA[ Balius, P. N., Campbell, C., Ikrma, M., Nguyen, H. H. ]]></dc:creator>
+<dc:date>2026-10-08</dc:date>
+<dc:identifier>doi:10.64898/2026.10.06.26364614</dc:identifier>
+<dc:title><![CDATA[Validation of an electronic-nose sensor array in detecting C. difficile and differentiating toxin-positive from toxin-negative stool samples]]></dc:title>
+<dc:publisher>Cold Spring Harbor Laboratory</dc:publisher>
+<prism:publicationDate>2026-10-08</prism:publicationDate>
+<prism:section></prism:section>
+</item>
+<item rdf:about="https://www.medrxiv.org/content/10.64898/2026.10.07.26364850v1?rss=1">
+<title>
+<![CDATA[
+Increased sensitivity of detecting variation in malaria endemicity by parasite density measurement in large surveys 
+]]>
+</title>
+<link>
+https://www.medrxiv.org/content/10.64898/2026.10.07.26364850v1?rss=1
+</link>
+<description><![CDATA[
+IntroductionThe continuing high and inequitable global malaria burden requires improved methods to understand trends and target control. Current methods often involve infection prevalence surveys, but additional parasitological measures could increase precision in estimating infection burdens of communities.
+
+MethodsFocusing on the country with most malaria globally, examinations of slides from 10,651 children under five sampled in the 2021 national Malaria Indicator Survey in Nigeria were performed to measure asexual parasite densities in infected children and discriminate sexual stages and species. Variation in these indices among the six different geopolitical zones and 37 individual states including the Federal Capital Territory were compared with the variation indicated by infection prevalence alone.
+
+ResultsAmong the six major geopolitical zones, only one had significantly higher asexual parasite prevalence than others, but parasite densities within infected children revealed more significant variation among the different zones. Comparing results for 2021 with previous data from 2018, one zone showed lower asexual parasite prevalence and two had lower sexual parasite prevalence, but three had higher asexual parasite densities in infected children. Variation in parasite densities among individual states also highlighted significant geographical and temporal differences, extending the detection of heterogeneity within each geopolitical zone. Overall trends were driven by the predominant parasite species Plasmodium falciparum as prevalence and density of the other species were much lower.
+
+ConclusionsFindings indicate that understanding complex patterns of geographical and temporal variation is enhanced by including asexual parasite density measurement, providing opportunities for more precise targeting of malaria control within high burden countries.
+
+Key Messages of ArticleO_ST_ABSWhat is already known on this topicC_ST_ABSO_LIHeterogeneity in malaria infection burden among endemic communities is commonly assessed by surveying parasite prevalence.
+C_LIO_LIPrevious analysis of blood stage malaria parasite densities suggested that incorporation of this variable might contribute to a more thorough assessment.
+C_LI
+
+What this study addsO_LIAnalysis of the 2021 national survey in Nigeria shows that incorporation of parasite density data enhances detection of heterogeneity, among major geopolitical zones and individual states.
+C_LIO_LIComparison with 2018 data identifies variation over time more sensitively, with some communities showing an increase and others a decrease in infection burden.
+C_LI
+
+How this study might affect research, practice or policyO_LIGiven only marginal extra resources needed to obtain the additional microscopy measurements, on top of scoring parasite positivity, these may be recommended to enhance monitoring and targeting of malaria control.
+C_LI
+]]></description>
+<dc:creator><![CDATA[ Oyibo, W., Blair, A. M., Oladipo, O., Ogbulafor, N., Urude, R. O., Onwuachusi, G., Anabike, C., Ntadom, G., Okoronkwo, C., Uhomoibhi, P., Eze, N., Oresanya, O., Mahmoud, A., Okoro, O., Aduagba, B., Ijezie, S., Okoh, F., Kawu, I., Ozor, L., Maikore, I., Maxwell, K., Ezeiru, S., Nwokolo, E., Amajoh, C., Audu, M., Mokuolu, O., Biyama, Z., Adeyoju, T., Obike, N., Ilelaboye, J., Lawson, A., Conway, D. J. ]]></dc:creator>
+<dc:date>2026-10-08</dc:date>
+<dc:identifier>doi:10.64898/2026.10.07.26364850</dc:identifier>
+<dc:title><![CDATA[Increased sensitivity of detecting variation in malaria endemicity by parasite density measurement in large surveys]]></dc:title>
+<dc:publisher>Cold Spring Harbor Laboratory</dc:publisher>
+<prism:publicationDate>2026-10-08</prism:publicationDate>
+<prism:section></prism:section>
+</item>
+<item rdf:about="https://www.medrxiv.org/content/10.64898/2026.10.06.26364443v1?rss=1">
+<title>
+<![CDATA[
+Evaluating Behavioral Parallelism and Cost Incentives in Voluntary Quarantine: A Randomized App-Based Epidemic Game at VinUniversity in Hanoi, Vietnam 
+]]>
+</title>
+<link>
+https://www.medrxiv.org/content/10.64898/2026.10.06.26364443v1?rss=1
+</link>
+<description><![CDATA[
+BackgroundQuantifying behavioral drivers of protective action during infectious disease outbreaks remains challenging. App-based experimental epidemic games (epigames) provide a framework for studying these decisions in naturalistic settings, but correspondence between in-game measures and real-life beliefs or behaviors requires evaluation. We examined whether an activity-based opportunity cost influenced voluntary quarantine decisions within an epigame and whether real-life health beliefs transferred into the game and predicted observed choices.
+
+MethodsWe conducted a two-week randomized controlled trial from May 4 to May 17, 2026, at VinUniversity (VinUni) in Hanoi, Vietnam. Participants using the Epigames app installed in their smartphone were randomized to a low-barrier group, earning 1 point per qualifying contact with other participant when remaining active, or a high-barrier group, earning 2 points per contact. Of 439 enrolled participants, 283 were successfully randomized to one of the two groups, made at least one valid daily quarantine decision, and their data was used in the analysis. Real-life (S1) and in-game (S2) beliefs measured susceptibility, severity, quarantine self-efficacy, and perceived benefits. Belief correspondence was assessed using Holm-adjusted Spearman correlations and prospective cumulative-logit models. Quarantine choices were analyzed using participant-day binomial generalized estimating equations (GEE) and participant-level quasi-binomial models.
+
+ResultsParticipants made 1,823 valid daily decisions and chose quarantine on 458 participant-days (25.1%). Quarantine rates were 30.1% in the low-barrier group and 20.2% in the high-barrier group. The high barrier was associated with 41% lower population-averaged odds of quarantine (GEE odds ratio [OR] 0.59, 95% confidence interval [CI] 0.40-0.86, p = 0.0059); the quasibinomial estimate was identical (OR 0.59, 95% CI 0.40-0.86, p = 0.0055). Among 251 participants with matched S1-S2 data, all four corresponding beliefs were positively associated (Spearmans{rho} = 0.259-0.418; all Holm-adjusted p < 0.001). Prospective ordinal models confirmed positive matched-domain associations (ORs 1.39-2.18 per one-point S1 increase). Beliefs showed little robust association with quarantine behavior, and neither S1 nor S2 beliefs jointly modified the randomized effect. Self-efficacy, network degree, and the preregistered gender main effect were also unsupported.
+
+ConclusionA higher activity-based opportunity cost reduced voluntary quarantine within the VinUni epigame, while participants carried relative differences in stated health beliefs from real-life to in-game framing. These beliefs did not reliably predict observed quarantine choices within the game framing. Epigames can support controlled study of incentives and belief correspondence in naturalistic settings such as college campuses, but behavioral validity or real-world generalizability requires further work.
+]]></description>
+<dc:creator><![CDATA[ Colubri, A., Le Anh, T., Le Thi Minh, N., Vu Nhat Ho, H., Dang Ngoc Minh, A., Le Huong, D., Doan Hoang, M., King, D., Panovska-Griffiths, J., Woh, P. Y. ]]></dc:creator>
+<dc:date>2026-10-08</dc:date>
+<dc:identifier>doi:10.64898/2026.10.06.26364443</dc:identifier>
+<dc:title><![CDATA[Evaluating Behavioral Parallelism and Cost Incentives in Voluntary Quarantine: A Randomized App-Based Epidemic Game at VinUniversity in Hanoi, Vietnam]]></dc:title>
+<dc:publisher>Cold Spring Harbor Laboratory</dc:publisher>
+<prism:publicationDate>2026-10-08</prism:publicationDate>
+<prism:section></prism:section>
+</item>
+<item rdf:about="https://www.medrxiv.org/content/10.64898/2026.10.05.26363801v1?rss=1">
+<title>
+<![CDATA[
+Data Reduction in SARS-CoV-2 Amplicon Sequencing: Effects of Read Subsampling and Normalization on Consensus Quality, Lineage Assignment, and Computational Burden 
+]]>
+</title>
+<link>
+https://www.medrxiv.org/content/10.64898/2026.10.05.26363801v1?rss=1
+</link>
+<description><![CDATA[
+BackgroundAmplicon-based next-generation sequencing is a cornerstone of viral genomic surveillance, but it often produces datasets with highly uneven read coverage due to PCR amplification bias. This leads to excessive data generation and substantial computational overhead for downstream bioinformatic analysis.
+
+ResultsWe evaluated the efficacy of two data reduction strategies on 220 SARS-CoV-2 clinical specimens and 12 wastewater samples: random subsampling with SeqKit and read depth normalization with BBNorm. FASTQ files were reduced to target depths from 10X to 10,000X to compare genome coverage, lineage assignment concordance, and computational resource usage. Both strategies markedly reduced total processing time. For clinical isolates, read depth normalization corrected for amplification bias resulting in highly concordant lineage assignments at a target depth of just 200X. Random subsampling preserved inherent bias but produced reliable assignments at depths over 500X. Reducing target depths below 500X in complex wastewater mixtures severely degraded variant deconvolution accuracy and heavily skewed lineage abundance profiles for both methods.
+
+ConclusionBoth random subsampling and read depth normalization successfully reduce computational overhead while preserving key clinical sequencing metrics at appropriate reduction settings. The optimal method depends on the analytical goal, ranging from computationally lightweight random subsampling for rapid lineage assignment, to read depth normalization for generating high-quality consensus sequences. However, aggressive data reduction should be avoided in environmental surveillance, where maintaining a high baseline sequencing depth is critical for accurate mixed-variant deconvolution.
+]]></description>
+<dc:creator><![CDATA[ Ortega, Y., Gupta, P., Olinares-Perdomo, O., Oakeson, K. F., Young, E. L. ]]></dc:creator>
+<dc:date>2026-10-07</dc:date>
+<dc:identifier>doi:10.64898/2026.10.05.26363801</dc:identifier>
+<dc:title><![CDATA[Data Reduction in SARS-CoV-2 Amplicon Sequencing: Effects of Read Subsampling and Normalization on Consensus Quality, Lineage Assignment, and Computational Burden]]></dc:title>
+<dc:publisher>Cold Spring Harbor Laboratory</dc:publisher>
+<prism:publicationDate>2026-10-07</prism:publicationDate>
+<prism:section></prism:section>
+</item>
+<item rdf:about="https://www.medrxiv.org/content/10.64898/2026.10.06.26364910v1?rss=1">
+<title>
+<![CDATA[
+Does gut microbial richness lost with industrialisation matter for infection? A two-direction test in Gambian toddlers 
+]]>
+</title>
+<link>
+https://www.medrxiv.org/content/10.64898/2026.10.06.26364910v1?rss=1
+</link>
+<description><![CDATA[
+Background and objectivesIndustrialisation is associated with lower gut microbial richness. The ecological insurance hypothesis proposes that richer communities buffer disturbance via overlapping functions, possibly affecting infection susceptibility. We state predictions, audit the evidence, and test the richness-infection relationship in Gambian children.
+
+MethodologyWe analysed 452 children aged 6-35 months with Day 85 stool 16S profiles and dated infections over 113 days. Diversity used Hill numbers (q = 0, 1, 2); redundancy was inferred from reference-genome gene content. We examined associations with illness during follow-up and infections after Day 85, adjusting for earlier illness.
+
+ResultsRichness was lower in children with any infection (93.9 vs 103.1; d = 0.36; adjusted odds ratio 0.989 per species, p = 0.019); abundance-weighted diversity was not. Most illness preceded sampling (295 of 315); the difference lay in common and intermediate-prevalence species. Richness was lowest around recent illness. Higher richness was associated with fewer later infections (rate ratio 0.69 per SD, 95% CI 0.51-0.93; q = 0.11). Redundancy correlated with richness at q = 0 ({rho} = 0.93); at q = 1-2 estimates indicated lower infection rates but none survived correction (smallest FDR q = 0.14).
+
+Conclusions and implicationsRichness and infection were associated in both directions: children who had been ill had lower richness, and greater Day 85 diversity preceded fewer infections. Redundancy was directionally aligned with reduced infection at higher diversity orders, but FDR control and collinearity limit inference. Cohorts sampled before illness, with shotgun data, are needed.
+
+Lay summaryGambian toddlers who had been ill had fewer kinds of gut bacteria than those who stayed well. Diversity was lowest around recent illness. Children with more diverse gut communities also experienced fewer infections afterwards. Functional redundancy generally showed the same direction of association, but its contribution beyond richness remains uncertain.
+]]></description>
+<dc:creator><![CDATA[ Ofordile, O. N. ]]></dc:creator>
+<dc:date>2026-10-07</dc:date>
+<dc:identifier>doi:10.64898/2026.10.06.26364910</dc:identifier>
+<dc:title><![CDATA[Does gut microbial richness lost with industrialisation matter for infection? A two-direction test in Gambian toddlers]]></dc:title>
+<dc:publisher>Cold Spring Harbor Laboratory</dc:publisher>
+<prism:publicationDate>2026-10-07</prism:publicationDate>
+<prism:section></prism:section>
+</item>
+</rdf:RDF>
