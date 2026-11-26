@@ -7595,7 +7595,7 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W01,BE,all,all,positive,59,5.48,1076127.0,NA
 2025-W01,BL,all,all,positive,21,6.91,303872.0,NA
 2025-W01,BS,all,all,positive,24,11.76,204157.0,NA
-2025-W01,FL,all,all,positive,0,,,stagnant
+2025-W01,FL,all,all,positive,0,0.0,40886.0,stagnant
 2025-W01,FR,all,all,positive,15,4.27,350918.0,NA
 2025-W01,GE,all,all,positive,42,7.82,537084.0,NA
 2025-W01,GL,all,all,positive,5,11.78,42451.0,NA
@@ -7618,14 +7618,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W01,ZH,all,all,positive,63,3.86,1632918.0,NA
 2025-W01,unknown,all,all,positive,0,,,NA
 2025-W01,CH,all,all,positive,489,5.36,9127125.0,falling
-2025-W01,CHFL,all,all,positive,489,5.36,9127125.0,falling
+2025-W01,CHFL,all,all,positive,489,5.33,9168011.0,falling
 2025-W02,AG,all,all,positive,27,3.63,743768.0,NA
 2025-W02,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W02,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W02,BE,all,all,positive,45,4.18,1076127.0,NA
 2025-W02,BL,all,all,positive,27,8.89,303872.0,NA
 2025-W02,BS,all,all,positive,30,14.69,204157.0,NA
-2025-W02,FL,all,all,positive,3,,,stagnant
+2025-W02,FL,all,all,positive,3,7.34,40886.0,stagnant
 2025-W02,FR,all,all,positive,7,1.99,350918.0,NA
 2025-W02,GE,all,all,positive,41,7.63,537084.0,NA
 2025-W02,GL,all,all,positive,4,9.42,42451.0,NA
@@ -7648,14 +7648,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W02,ZH,all,all,positive,54,3.31,1632918.0,NA
 2025-W02,unknown,all,all,positive,0,,,NA
 2025-W02,CH,all,all,positive,406,4.45,9127125.0,falling
-2025-W02,CHFL,all,all,positive,409,4.48,9127125.0,falling
+2025-W02,CHFL,all,all,positive,409,4.46,9168011.0,falling
 2025-W03,AG,all,all,positive,27,3.63,743768.0,NA
 2025-W03,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W03,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W03,BE,all,all,positive,28,2.6,1076127.0,NA
 2025-W03,BL,all,all,positive,10,3.29,303872.0,NA
 2025-W03,BS,all,all,positive,13,6.37,204157.0,NA
-2025-W03,FL,all,all,positive,1,,,stagnant
+2025-W03,FL,all,all,positive,1,2.45,40886.0,stagnant
 2025-W03,FR,all,all,positive,4,1.14,350918.0,NA
 2025-W03,GE,all,all,positive,33,6.14,537084.0,NA
 2025-W03,GL,all,all,positive,1,2.36,42451.0,NA
@@ -7678,14 +7678,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W03,ZH,all,all,positive,41,2.51,1632918.0,NA
 2025-W03,unknown,all,all,positive,0,,,NA
 2025-W03,CH,all,all,positive,287,3.14,9127125.0,falling
-2025-W03,CHFL,all,all,positive,288,3.16,9127125.0,falling
+2025-W03,CHFL,all,all,positive,288,3.14,9168011.0,falling
 2025-W04,AG,all,all,positive,13,1.75,743768.0,NA
 2025-W04,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W04,AR,all,all,positive,1,1.75,57221.0,NA
 2025-W04,BE,all,all,positive,26,2.42,1076127.0,NA
 2025-W04,BL,all,all,positive,14,4.61,303872.0,NA
 2025-W04,BS,all,all,positive,8,3.92,204157.0,NA
-2025-W04,FL,all,all,positive,0,,,stagnant
+2025-W04,FL,all,all,positive,0,0.0,40886.0,stagnant
 2025-W04,FR,all,all,positive,5,1.42,350918.0,NA
 2025-W04,GE,all,all,positive,20,3.72,537084.0,NA
 2025-W04,GL,all,all,positive,3,7.07,42451.0,NA
@@ -7708,14 +7708,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W04,ZH,all,all,positive,37,2.27,1632918.0,NA
 2025-W04,unknown,all,all,positive,0,,,NA
 2025-W04,CH,all,all,positive,253,2.77,9127125.0,falling
-2025-W04,CHFL,all,all,positive,253,2.77,9127125.0,falling
+2025-W04,CHFL,all,all,positive,253,2.76,9168011.0,falling
 2025-W05,AG,all,all,positive,17,2.29,743768.0,NA
 2025-W05,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W05,AR,all,all,positive,1,1.75,57221.0,NA
 2025-W05,BE,all,all,positive,20,1.86,1076127.0,NA
 2025-W05,BL,all,all,positive,6,1.97,303872.0,NA
 2025-W05,BS,all,all,positive,7,3.43,204157.0,NA
-2025-W05,FL,all,all,positive,0,,,stagnant
+2025-W05,FL,all,all,positive,0,0.0,40886.0,stagnant
 2025-W05,FR,all,all,positive,6,1.71,350918.0,NA
 2025-W05,GE,all,all,positive,20,3.72,537084.0,NA
 2025-W05,GL,all,all,positive,2,4.71,42451.0,NA
@@ -7738,14 +7738,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W05,ZH,all,all,positive,32,1.96,1632918.0,NA
 2025-W05,unknown,all,all,positive,0,,,NA
 2025-W05,CH,all,all,positive,209,2.29,9127125.0,falling
-2025-W05,CHFL,all,all,positive,209,2.29,9127125.0,falling
+2025-W05,CHFL,all,all,positive,209,2.28,9168011.0,falling
 2025-W06,AG,all,all,positive,10,1.34,743768.0,NA
 2025-W06,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W06,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W06,BE,all,all,positive,28,2.6,1076127.0,NA
 2025-W06,BL,all,all,positive,8,2.63,303872.0,NA
 2025-W06,BS,all,all,positive,12,5.88,204157.0,NA
-2025-W06,FL,all,all,positive,0,,,falling
+2025-W06,FL,all,all,positive,0,0.0,40886.0,falling
 2025-W06,FR,all,all,positive,0,0.0,350918.0,NA
 2025-W06,GE,all,all,positive,9,1.68,537084.0,NA
 2025-W06,GL,all,all,positive,0,0.0,42451.0,NA
@@ -7768,14 +7768,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W06,ZH,all,all,positive,21,1.29,1632918.0,NA
 2025-W06,unknown,all,all,positive,0,,,NA
 2025-W06,CH,all,all,positive,163,1.79,9127125.0,falling
-2025-W06,CHFL,all,all,positive,163,1.79,9127125.0,falling
+2025-W06,CHFL,all,all,positive,163,1.78,9168011.0,falling
 2025-W07,AG,all,all,positive,12,1.61,743768.0,NA
 2025-W07,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W07,AR,all,all,positive,1,1.75,57221.0,NA
 2025-W07,BE,all,all,positive,13,1.21,1076127.0,NA
 2025-W07,BL,all,all,positive,6,1.97,303872.0,NA
 2025-W07,BS,all,all,positive,7,3.43,204157.0,NA
-2025-W07,FL,all,all,positive,0,,,stagnant
+2025-W07,FL,all,all,positive,0,0.0,40886.0,stagnant
 2025-W07,FR,all,all,positive,7,1.99,350918.0,NA
 2025-W07,GE,all,all,positive,7,1.3,537084.0,NA
 2025-W07,GL,all,all,positive,0,0.0,42451.0,NA
@@ -7798,14 +7798,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W07,ZH,all,all,positive,21,1.29,1632918.0,NA
 2025-W07,unknown,all,all,positive,0,,,NA
 2025-W07,CH,all,all,positive,144,1.58,9127125.0,falling
-2025-W07,CHFL,all,all,positive,144,1.58,9127125.0,falling
+2025-W07,CHFL,all,all,positive,144,1.57,9168011.0,falling
 2025-W08,AG,all,all,positive,5,0.67,743768.0,NA
 2025-W08,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W08,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W08,BE,all,all,positive,14,1.3,1076127.0,NA
 2025-W08,BL,all,all,positive,1,0.33,303872.0,NA
 2025-W08,BS,all,all,positive,6,2.94,204157.0,NA
-2025-W08,FL,all,all,positive,0,,,stagnant
+2025-W08,FL,all,all,positive,0,0.0,40886.0,stagnant
 2025-W08,FR,all,all,positive,4,1.14,350918.0,NA
 2025-W08,GE,all,all,positive,10,1.86,537084.0,NA
 2025-W08,GL,all,all,positive,1,2.36,42451.0,NA
@@ -7828,14 +7828,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W08,ZH,all,all,positive,11,0.67,1632918.0,NA
 2025-W08,unknown,all,all,positive,0,,,NA
 2025-W08,CH,all,all,positive,116,1.27,9127125.0,falling
-2025-W08,CHFL,all,all,positive,116,1.27,9127125.0,falling
+2025-W08,CHFL,all,all,positive,116,1.27,9168011.0,falling
 2025-W09,AG,all,all,positive,7,0.94,743768.0,NA
 2025-W09,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W09,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W09,BE,all,all,positive,14,1.3,1076127.0,NA
 2025-W09,BL,all,all,positive,6,1.97,303872.0,NA
 2025-W09,BS,all,all,positive,5,2.45,204157.0,NA
-2025-W09,FL,all,all,positive,0,,,stagnant
+2025-W09,FL,all,all,positive,0,0.0,40886.0,stagnant
 2025-W09,FR,all,all,positive,2,0.57,350918.0,NA
 2025-W09,GE,all,all,positive,8,1.49,537084.0,NA
 2025-W09,GL,all,all,positive,1,2.36,42451.0,NA
@@ -7858,14 +7858,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W09,ZH,all,all,positive,21,1.29,1632918.0,NA
 2025-W09,unknown,all,all,positive,0,,,NA
 2025-W09,CH,all,all,positive,120,1.31,9127125.0,falling
-2025-W09,CHFL,all,all,positive,120,1.31,9127125.0,falling
+2025-W09,CHFL,all,all,positive,120,1.31,9168011.0,falling
 2025-W10,AG,all,all,positive,6,0.81,743768.0,NA
 2025-W10,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W10,AR,all,all,positive,1,1.75,57221.0,NA
 2025-W10,BE,all,all,positive,8,0.74,1076127.0,NA
 2025-W10,BL,all,all,positive,4,1.32,303872.0,NA
 2025-W10,BS,all,all,positive,1,0.49,204157.0,NA
-2025-W10,FL,all,all,positive,1,,,stagnant
+2025-W10,FL,all,all,positive,1,2.45,40886.0,stagnant
 2025-W10,FR,all,all,positive,3,0.85,350918.0,NA
 2025-W10,GE,all,all,positive,8,1.49,537084.0,NA
 2025-W10,GL,all,all,positive,0,0.0,42451.0,NA
@@ -7888,14 +7888,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W10,ZH,all,all,positive,15,0.92,1632918.0,NA
 2025-W10,unknown,all,all,positive,0,,,NA
 2025-W10,CH,all,all,positive,89,0.98,9127125.0,falling
-2025-W10,CHFL,all,all,positive,90,0.99,9127125.0,falling
+2025-W10,CHFL,all,all,positive,90,0.98,9168011.0,falling
 2025-W11,AG,all,all,positive,1,0.13,743768.0,NA
 2025-W11,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W11,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W11,BE,all,all,positive,13,1.21,1076127.0,NA
 2025-W11,BL,all,all,positive,6,1.97,303872.0,NA
 2025-W11,BS,all,all,positive,5,2.45,204157.0,NA
-2025-W11,FL,all,all,positive,0,,,stagnant
+2025-W11,FL,all,all,positive,0,0.0,40886.0,stagnant
 2025-W11,FR,all,all,positive,3,0.85,350918.0,NA
 2025-W11,GE,all,all,positive,7,1.3,537084.0,NA
 2025-W11,GL,all,all,positive,0,0.0,42451.0,NA
@@ -7918,14 +7918,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W11,ZH,all,all,positive,16,0.98,1632918.0,NA
 2025-W11,unknown,all,all,positive,0,,,NA
 2025-W11,CH,all,all,positive,93,1.02,9127125.0,falling
-2025-W11,CHFL,all,all,positive,93,1.02,9127125.0,falling
+2025-W11,CHFL,all,all,positive,93,1.01,9168011.0,falling
 2025-W12,AG,all,all,positive,2,0.27,743768.0,NA
 2025-W12,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W12,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W12,BE,all,all,positive,10,0.93,1076127.0,NA
 2025-W12,BL,all,all,positive,4,1.32,303872.0,NA
 2025-W12,BS,all,all,positive,2,0.98,204157.0,NA
-2025-W12,FL,all,all,positive,0,,,stagnant
+2025-W12,FL,all,all,positive,0,0.0,40886.0,stagnant
 2025-W12,FR,all,all,positive,2,0.57,350918.0,NA
 2025-W12,GE,all,all,positive,16,2.98,537084.0,NA
 2025-W12,GL,all,all,positive,0,0.0,42451.0,NA
@@ -7948,14 +7948,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W12,ZH,all,all,positive,9,0.55,1632918.0,NA
 2025-W12,unknown,all,all,positive,0,,,NA
 2025-W12,CH,all,all,positive,101,1.11,9127125.0,stagnant
-2025-W12,CHFL,all,all,positive,101,1.11,9127125.0,stagnant
+2025-W12,CHFL,all,all,positive,101,1.1,9168011.0,stagnant
 2025-W13,AG,all,all,positive,2,0.27,743768.0,NA
 2025-W13,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W13,AR,all,all,positive,1,1.75,57221.0,NA
 2025-W13,BE,all,all,positive,9,0.84,1076127.0,NA
 2025-W13,BL,all,all,positive,1,0.33,303872.0,NA
 2025-W13,BS,all,all,positive,3,1.47,204157.0,NA
-2025-W13,FL,all,all,positive,0,,,stagnant
+2025-W13,FL,all,all,positive,0,0.0,40886.0,stagnant
 2025-W13,FR,all,all,positive,3,0.85,350918.0,NA
 2025-W13,GE,all,all,positive,14,2.61,537084.0,NA
 2025-W13,GL,all,all,positive,0,0.0,42451.0,NA
@@ -7978,14 +7978,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W13,ZH,all,all,positive,11,0.67,1632918.0,NA
 2025-W13,unknown,all,all,positive,0,,,NA
 2025-W13,CH,all,all,positive,93,1.02,9127125.0,stagnant
-2025-W13,CHFL,all,all,positive,93,1.02,9127125.0,stagnant
+2025-W13,CHFL,all,all,positive,93,1.01,9168011.0,stagnant
 2025-W14,AG,all,all,positive,2,0.27,743768.0,NA
 2025-W14,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W14,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W14,BE,all,all,positive,12,1.12,1076127.0,NA
 2025-W14,BL,all,all,positive,2,0.66,303872.0,NA
 2025-W14,BS,all,all,positive,2,0.98,204157.0,NA
-2025-W14,FL,all,all,positive,0,,,stagnant
+2025-W14,FL,all,all,positive,0,0.0,40886.0,stagnant
 2025-W14,FR,all,all,positive,0,0.0,350918.0,NA
 2025-W14,GE,all,all,positive,16,2.98,537084.0,NA
 2025-W14,GL,all,all,positive,0,0.0,42451.0,NA
@@ -8008,14 +8008,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W14,ZH,all,all,positive,18,1.1,1632918.0,NA
 2025-W14,unknown,all,all,positive,0,,,NA
 2025-W14,CH,all,all,positive,77,0.84,9127125.0,stagnant
-2025-W14,CHFL,all,all,positive,77,0.84,9127125.0,stagnant
+2025-W14,CHFL,all,all,positive,77,0.84,9168011.0,stagnant
 2025-W15,AG,all,all,positive,3,0.4,743768.0,NA
 2025-W15,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W15,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W15,BE,all,all,positive,6,0.56,1076127.0,NA
 2025-W15,BL,all,all,positive,3,0.99,303872.0,NA
 2025-W15,BS,all,all,positive,1,0.49,204157.0,NA
-2025-W15,FL,all,all,positive,0,,,stagnant
+2025-W15,FL,all,all,positive,0,0.0,40886.0,stagnant
 2025-W15,FR,all,all,positive,2,0.57,350918.0,NA
 2025-W15,GE,all,all,positive,5,0.93,537084.0,NA
 2025-W15,GL,all,all,positive,1,2.36,42451.0,NA
@@ -8038,14 +8038,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W15,ZH,all,all,positive,19,1.16,1632918.0,NA
 2025-W15,unknown,all,all,positive,0,,,NA
 2025-W15,CH,all,all,positive,73,0.8,9127125.0,falling
-2025-W15,CHFL,all,all,positive,73,0.8,9127125.0,falling
+2025-W15,CHFL,all,all,positive,73,0.8,9168011.0,falling
 2025-W16,AG,all,all,positive,2,0.27,743768.0,NA
 2025-W16,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W16,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W16,BE,all,all,positive,7,0.65,1076127.0,NA
 2025-W16,BL,all,all,positive,3,0.99,303872.0,NA
 2025-W16,BS,all,all,positive,3,1.47,204157.0,NA
-2025-W16,FL,all,all,positive,0,,,stagnant
+2025-W16,FL,all,all,positive,0,0.0,40886.0,stagnant
 2025-W16,FR,all,all,positive,2,0.57,350918.0,NA
 2025-W16,GE,all,all,positive,23,4.28,537084.0,NA
 2025-W16,GL,all,all,positive,0,0.0,42451.0,NA
@@ -8068,14 +8068,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W16,ZH,all,all,positive,8,0.49,1632918.0,NA
 2025-W16,unknown,all,all,positive,0,,,NA
 2025-W16,CH,all,all,positive,91,1.0,9127125.0,stagnant
-2025-W16,CHFL,all,all,positive,91,1.0,9127125.0,stagnant
+2025-W16,CHFL,all,all,positive,91,0.99,9168011.0,stagnant
 2025-W17,AG,all,all,positive,6,0.81,743768.0,NA
 2025-W17,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W17,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W17,BE,all,all,positive,10,0.93,1076127.0,NA
 2025-W17,BL,all,all,positive,1,0.33,303872.0,NA
 2025-W17,BS,all,all,positive,1,0.49,204157.0,NA
-2025-W17,FL,all,all,positive,0,,,stagnant
+2025-W17,FL,all,all,positive,0,0.0,40886.0,stagnant
 2025-W17,FR,all,all,positive,1,0.28,350918.0,NA
 2025-W17,GE,all,all,positive,8,1.49,537084.0,NA
 2025-W17,GL,all,all,positive,1,2.36,42451.0,NA
@@ -8098,14 +8098,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W17,ZH,all,all,positive,6,0.37,1632918.0,NA
 2025-W17,unknown,all,all,positive,0,,,NA
 2025-W17,CH,all,all,positive,72,0.79,9127125.0,stagnant
-2025-W17,CHFL,all,all,positive,72,0.79,9127125.0,stagnant
+2025-W17,CHFL,all,all,positive,72,0.79,9168011.0,stagnant
 2025-W18,AG,all,all,positive,6,0.81,743768.0,NA
 2025-W18,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W18,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W18,BE,all,all,positive,7,0.65,1076127.0,NA
 2025-W18,BL,all,all,positive,3,0.99,303872.0,NA
 2025-W18,BS,all,all,positive,1,0.49,204157.0,NA
-2025-W18,FL,all,all,positive,0,,,stagnant
+2025-W18,FL,all,all,positive,0,0.0,40886.0,stagnant
 2025-W18,FR,all,all,positive,0,0.0,350918.0,NA
 2025-W18,GE,all,all,positive,13,2.42,537084.0,NA
 2025-W18,GL,all,all,positive,0,0.0,42451.0,NA
@@ -8128,14 +8128,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W18,ZH,all,all,positive,12,0.73,1632918.0,NA
 2025-W18,unknown,all,all,positive,0,,,NA
 2025-W18,CH,all,all,positive,83,0.91,9127125.0,stagnant
-2025-W18,CHFL,all,all,positive,83,0.91,9127125.0,stagnant
+2025-W18,CHFL,all,all,positive,83,0.91,9168011.0,stagnant
 2025-W19,AG,all,all,positive,1,0.13,743768.0,NA
 2025-W19,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W19,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W19,BE,all,all,positive,6,0.56,1076127.0,NA
 2025-W19,BL,all,all,positive,4,1.32,303872.0,NA
 2025-W19,BS,all,all,positive,5,2.45,204157.0,NA
-2025-W19,FL,all,all,positive,0,,,stagnant
+2025-W19,FL,all,all,positive,0,0.0,40886.0,stagnant
 2025-W19,FR,all,all,positive,2,0.57,350918.0,NA
 2025-W19,GE,all,all,positive,7,1.3,537084.0,NA
 2025-W19,GL,all,all,positive,0,0.0,42451.0,NA
@@ -8158,14 +8158,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W19,ZH,all,all,positive,10,0.61,1632918.0,NA
 2025-W19,unknown,all,all,positive,0,,,NA
 2025-W19,CH,all,all,positive,62,0.68,9127125.0,stagnant
-2025-W19,CHFL,all,all,positive,62,0.68,9127125.0,stagnant
+2025-W19,CHFL,all,all,positive,62,0.68,9168011.0,stagnant
 2025-W20,AG,all,all,positive,9,1.21,743768.0,NA
 2025-W20,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W20,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W20,BE,all,all,positive,13,1.21,1076127.0,NA
 2025-W20,BL,all,all,positive,1,0.33,303872.0,NA
 2025-W20,BS,all,all,positive,2,0.98,204157.0,NA
-2025-W20,FL,all,all,positive,0,,,stagnant
+2025-W20,FL,all,all,positive,0,0.0,40886.0,stagnant
 2025-W20,FR,all,all,positive,1,0.28,350918.0,NA
 2025-W20,GE,all,all,positive,9,1.68,537084.0,NA
 2025-W20,GL,all,all,positive,1,2.36,42451.0,NA
@@ -8188,14 +8188,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W20,ZH,all,all,positive,8,0.49,1632918.0,NA
 2025-W20,unknown,all,all,positive,0,,,NA
 2025-W20,CH,all,all,positive,81,0.89,9127125.0,stagnant
-2025-W20,CHFL,all,all,positive,81,0.89,9127125.0,stagnant
+2025-W20,CHFL,all,all,positive,81,0.88,9168011.0,stagnant
 2025-W21,AG,all,all,positive,5,0.67,743768.0,NA
 2025-W21,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W21,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W21,BE,all,all,positive,12,1.12,1076127.0,NA
 2025-W21,BL,all,all,positive,5,1.65,303872.0,NA
 2025-W21,BS,all,all,positive,4,1.96,204157.0,NA
-2025-W21,FL,all,all,positive,0,,,stagnant
+2025-W21,FL,all,all,positive,0,0.0,40886.0,stagnant
 2025-W21,FR,all,all,positive,2,0.57,350918.0,NA
 2025-W21,GE,all,all,positive,13,2.42,537084.0,NA
 2025-W21,GL,all,all,positive,0,0.0,42451.0,NA
@@ -8218,14 +8218,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W21,ZH,all,all,positive,11,0.67,1632918.0,NA
 2025-W21,unknown,all,all,positive,0,,,NA
 2025-W21,CH,all,all,positive,99,1.08,9127125.0,stagnant
-2025-W21,CHFL,all,all,positive,99,1.08,9127125.0,stagnant
+2025-W21,CHFL,all,all,positive,99,1.08,9168011.0,stagnant
 2025-W22,AG,all,all,positive,3,0.4,743768.0,NA
 2025-W22,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W22,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W22,BE,all,all,positive,18,1.67,1076127.0,NA
 2025-W22,BL,all,all,positive,6,1.97,303872.0,NA
 2025-W22,BS,all,all,positive,2,0.98,204157.0,NA
-2025-W22,FL,all,all,positive,1,,,stagnant
+2025-W22,FL,all,all,positive,1,2.45,40886.0,stagnant
 2025-W22,FR,all,all,positive,1,0.28,350918.0,NA
 2025-W22,GE,all,all,positive,12,2.23,537084.0,NA
 2025-W22,GL,all,all,positive,0,0.0,42451.0,NA
@@ -8248,14 +8248,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W22,ZH,all,all,positive,16,0.98,1632918.0,NA
 2025-W22,unknown,all,all,positive,0,,,NA
 2025-W22,CH,all,all,positive,106,1.16,9127125.0,rising
-2025-W22,CHFL,all,all,positive,107,1.17,9127125.0,rising
+2025-W22,CHFL,all,all,positive,107,1.17,9168011.0,rising
 2025-W23,AG,all,all,positive,9,1.21,743768.0,NA
 2025-W23,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W23,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W23,BE,all,all,positive,9,0.84,1076127.0,NA
 2025-W23,BL,all,all,positive,4,1.32,303872.0,NA
 2025-W23,BS,all,all,positive,6,2.94,204157.0,NA
-2025-W23,FL,all,all,positive,1,,,stagnant
+2025-W23,FL,all,all,positive,1,2.45,40886.0,stagnant
 2025-W23,FR,all,all,positive,2,0.57,350918.0,NA
 2025-W23,GE,all,all,positive,19,3.54,537084.0,NA
 2025-W23,GL,all,all,positive,0,0.0,42451.0,NA
@@ -8278,14 +8278,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W23,ZH,all,all,positive,13,0.8,1632918.0,NA
 2025-W23,unknown,all,all,positive,0,,,NA
 2025-W23,CH,all,all,positive,120,1.31,9127125.0,rising
-2025-W23,CHFL,all,all,positive,121,1.33,9127125.0,rising
+2025-W23,CHFL,all,all,positive,121,1.32,9168011.0,rising
 2025-W24,AG,all,all,positive,5,0.67,743768.0,NA
 2025-W24,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W24,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W24,BE,all,all,positive,13,1.21,1076127.0,NA
 2025-W24,BL,all,all,positive,5,1.65,303872.0,NA
 2025-W24,BS,all,all,positive,4,1.96,204157.0,NA
-2025-W24,FL,all,all,positive,2,,,stagnant
+2025-W24,FL,all,all,positive,2,4.89,40886.0,stagnant
 2025-W24,FR,all,all,positive,0,0.0,350918.0,NA
 2025-W24,GE,all,all,positive,19,3.54,537084.0,NA
 2025-W24,GL,all,all,positive,1,2.36,42451.0,NA
@@ -8308,14 +8308,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W24,ZH,all,all,positive,14,0.86,1632918.0,NA
 2025-W24,unknown,all,all,positive,0,,,NA
 2025-W24,CH,all,all,positive,104,1.14,9127125.0,rising
-2025-W24,CHFL,all,all,positive,106,1.16,9127125.0,rising
+2025-W24,CHFL,all,all,positive,106,1.16,9168011.0,rising
 2025-W25,AG,all,all,positive,10,1.34,743768.0,NA
 2025-W25,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W25,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W25,BE,all,all,positive,12,1.12,1076127.0,NA
 2025-W25,BL,all,all,positive,4,1.32,303872.0,NA
 2025-W25,BS,all,all,positive,5,2.45,204157.0,NA
-2025-W25,FL,all,all,positive,0,,,stagnant
+2025-W25,FL,all,all,positive,0,0.0,40886.0,stagnant
 2025-W25,FR,all,all,positive,0,0.0,350918.0,NA
 2025-W25,GE,all,all,positive,12,2.23,537084.0,NA
 2025-W25,GL,all,all,positive,2,4.71,42451.0,NA
@@ -8338,14 +8338,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W25,ZH,all,all,positive,18,1.1,1632918.0,NA
 2025-W25,unknown,all,all,positive,0,,,NA
 2025-W25,CH,all,all,positive,113,1.24,9127125.0,stagnant
-2025-W25,CHFL,all,all,positive,113,1.24,9127125.0,stagnant
+2025-W25,CHFL,all,all,positive,113,1.23,9168011.0,stagnant
 2025-W26,AG,all,all,positive,2,0.27,743768.0,NA
 2025-W26,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W26,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W26,BE,all,all,positive,7,0.65,1076127.0,NA
 2025-W26,BL,all,all,positive,7,2.3,303872.0,NA
 2025-W26,BS,all,all,positive,7,3.43,204157.0,NA
-2025-W26,FL,all,all,positive,0,,,stagnant
+2025-W26,FL,all,all,positive,0,0.0,40886.0,stagnant
 2025-W26,FR,all,all,positive,1,0.28,350918.0,NA
 2025-W26,GE,all,all,positive,11,2.05,537084.0,NA
 2025-W26,GL,all,all,positive,0,0.0,42451.0,NA
@@ -8368,14 +8368,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W26,ZH,all,all,positive,5,0.31,1632918.0,NA
 2025-W26,unknown,all,all,positive,0,,,NA
 2025-W26,CH,all,all,positive,77,0.84,9127125.0,falling
-2025-W26,CHFL,all,all,positive,77,0.84,9127125.0,falling
+2025-W26,CHFL,all,all,positive,77,0.84,9168011.0,falling
 2025-W27,AG,all,all,positive,5,0.67,743768.0,NA
 2025-W27,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W27,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W27,BE,all,all,positive,15,1.39,1076127.0,NA
 2025-W27,BL,all,all,positive,5,1.65,303872.0,NA
 2025-W27,BS,all,all,positive,4,1.96,204157.0,NA
-2025-W27,FL,all,all,positive,0,,,stagnant
+2025-W27,FL,all,all,positive,0,0.0,40886.0,stagnant
 2025-W27,FR,all,all,positive,2,0.57,350918.0,NA
 2025-W27,GE,all,all,positive,11,2.05,537084.0,NA
 2025-W27,GL,all,all,positive,2,4.71,42451.0,NA
@@ -8398,14 +8398,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W27,ZH,all,all,positive,13,0.8,1632918.0,NA
 2025-W27,unknown,all,all,positive,0,,,NA
 2025-W27,CH,all,all,positive,89,0.98,9127125.0,falling
-2025-W27,CHFL,all,all,positive,89,0.98,9127125.0,falling
+2025-W27,CHFL,all,all,positive,89,0.97,9168011.0,falling
 2025-W28,AG,all,all,positive,1,0.13,743768.0,NA
 2025-W28,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W28,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W28,BE,all,all,positive,3,0.28,1076127.0,NA
 2025-W28,BL,all,all,positive,4,1.32,303872.0,NA
 2025-W28,BS,all,all,positive,2,0.98,204157.0,NA
-2025-W28,FL,all,all,positive,1,,,stagnant
+2025-W28,FL,all,all,positive,1,2.45,40886.0,stagnant
 2025-W28,FR,all,all,positive,0,0.0,350918.0,NA
 2025-W28,GE,all,all,positive,10,1.86,537084.0,NA
 2025-W28,GL,all,all,positive,0,0.0,42451.0,NA
@@ -8428,14 +8428,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W28,ZH,all,all,positive,12,0.73,1632918.0,NA
 2025-W28,unknown,all,all,positive,0,,,NA
 2025-W28,CH,all,all,positive,56,0.61,9127125.0,falling
-2025-W28,CHFL,all,all,positive,57,0.62,9127125.0,falling
+2025-W28,CHFL,all,all,positive,57,0.62,9168011.0,falling
 2025-W29,AG,all,all,positive,4,0.54,743768.0,NA
 2025-W29,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W29,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W29,BE,all,all,positive,2,0.19,1076127.0,NA
 2025-W29,BL,all,all,positive,4,1.32,303872.0,NA
 2025-W29,BS,all,all,positive,9,4.41,204157.0,NA
-2025-W29,FL,all,all,positive,1,,,stagnant
+2025-W29,FL,all,all,positive,1,2.45,40886.0,stagnant
 2025-W29,FR,all,all,positive,2,0.57,350918.0,NA
 2025-W29,GE,all,all,positive,18,3.35,537084.0,NA
 2025-W29,GL,all,all,positive,0,0.0,42451.0,NA
@@ -8458,14 +8458,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W29,ZH,all,all,positive,11,0.67,1632918.0,NA
 2025-W29,unknown,all,all,positive,0,,,NA
 2025-W29,CH,all,all,positive,82,0.9,9127125.0,falling
-2025-W29,CHFL,all,all,positive,83,0.91,9127125.0,falling
+2025-W29,CHFL,all,all,positive,83,0.91,9168011.0,falling
 2025-W30,AG,all,all,positive,2,0.27,743768.0,NA
 2025-W30,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W30,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W30,BE,all,all,positive,4,0.37,1076127.0,NA
 2025-W30,BL,all,all,positive,6,1.97,303872.0,NA
 2025-W30,BS,all,all,positive,6,2.94,204157.0,NA
-2025-W30,FL,all,all,positive,0,,,stagnant
+2025-W30,FL,all,all,positive,0,0.0,40886.0,stagnant
 2025-W30,FR,all,all,positive,1,0.28,350918.0,NA
 2025-W30,GE,all,all,positive,16,2.98,537084.0,NA
 2025-W30,GL,all,all,positive,0,0.0,42451.0,NA
@@ -8488,14 +8488,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W30,ZH,all,all,positive,14,0.86,1632918.0,NA
 2025-W30,unknown,all,all,positive,0,,,NA
 2025-W30,CH,all,all,positive,91,1.0,9127125.0,stagnant
-2025-W30,CHFL,all,all,positive,91,1.0,9127125.0,stagnant
+2025-W30,CHFL,all,all,positive,91,0.99,9168011.0,stagnant
 2025-W31,AG,all,all,positive,7,0.94,743768.0,NA
 2025-W31,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W31,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W31,BE,all,all,positive,15,1.39,1076127.0,NA
 2025-W31,BL,all,all,positive,8,2.63,303872.0,NA
 2025-W31,BS,all,all,positive,8,3.92,204157.0,NA
-2025-W31,FL,all,all,positive,0,,,stagnant
+2025-W31,FL,all,all,positive,0,0.0,40886.0,stagnant
 2025-W31,FR,all,all,positive,1,0.28,350918.0,NA
 2025-W31,GE,all,all,positive,22,4.1,537084.0,NA
 2025-W31,GL,all,all,positive,0,0.0,42451.0,NA
@@ -8518,14 +8518,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W31,ZH,all,all,positive,20,1.22,1632918.0,NA
 2025-W31,unknown,all,all,positive,0,,,NA
 2025-W31,CH,all,all,positive,135,1.48,9127125.0,rising
-2025-W31,CHFL,all,all,positive,135,1.48,9127125.0,rising
+2025-W31,CHFL,all,all,positive,135,1.47,9168011.0,rising
 2025-W32,AG,all,all,positive,12,1.61,743768.0,NA
 2025-W32,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W32,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W32,BE,all,all,positive,20,1.86,1076127.0,NA
 2025-W32,BL,all,all,positive,4,1.32,303872.0,NA
 2025-W32,BS,all,all,positive,10,4.9,204157.0,NA
-2025-W32,FL,all,all,positive,0,,,stagnant
+2025-W32,FL,all,all,positive,0,0.0,40886.0,stagnant
 2025-W32,FR,all,all,positive,0,0.0,350918.0,NA
 2025-W32,GE,all,all,positive,17,3.17,537084.0,NA
 2025-W32,GL,all,all,positive,0,0.0,42451.0,NA
@@ -8548,14 +8548,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W32,ZH,all,all,positive,35,2.14,1632918.0,NA
 2025-W32,unknown,all,all,positive,0,,,NA
 2025-W32,CH,all,all,positive,173,1.9,9127125.0,rising
-2025-W32,CHFL,all,all,positive,173,1.9,9127125.0,rising
+2025-W32,CHFL,all,all,positive,173,1.89,9168011.0,rising
 2025-W33,AG,all,all,positive,20,2.69,743768.0,NA
 2025-W33,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W33,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W33,BE,all,all,positive,28,2.6,1076127.0,NA
 2025-W33,BL,all,all,positive,3,0.99,303872.0,NA
 2025-W33,BS,all,all,positive,10,4.9,204157.0,NA
-2025-W33,FL,all,all,positive,1,,,stagnant
+2025-W33,FL,all,all,positive,1,2.45,40886.0,stagnant
 2025-W33,FR,all,all,positive,2,0.57,350918.0,NA
 2025-W33,GE,all,all,positive,38,7.08,537084.0,NA
 2025-W33,GL,all,all,positive,1,2.36,42451.0,NA
@@ -8578,14 +8578,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W33,ZH,all,all,positive,38,2.33,1632918.0,NA
 2025-W33,unknown,all,all,positive,0,,,NA
 2025-W33,CH,all,all,positive,238,2.61,9127125.0,rising
-2025-W33,CHFL,all,all,positive,239,2.62,9127125.0,rising
+2025-W33,CHFL,all,all,positive,239,2.61,9168011.0,rising
 2025-W34,AG,all,all,positive,11,1.48,743768.0,NA
 2025-W34,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W34,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W34,BE,all,all,positive,22,2.04,1076127.0,NA
 2025-W34,BL,all,all,positive,17,5.59,303872.0,NA
 2025-W34,BS,all,all,positive,11,5.39,204157.0,NA
-2025-W34,FL,all,all,positive,0,,,stagnant
+2025-W34,FL,all,all,positive,0,0.0,40886.0,stagnant
 2025-W34,FR,all,all,positive,4,1.14,350918.0,NA
 2025-W34,GE,all,all,positive,36,6.7,537084.0,NA
 2025-W34,GL,all,all,positive,1,2.36,42451.0,NA
@@ -8608,14 +8608,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W34,ZH,all,all,positive,31,1.9,1632918.0,NA
 2025-W34,unknown,all,all,positive,0,,,NA
 2025-W34,CH,all,all,positive,227,2.49,9127125.0,rising
-2025-W34,CHFL,all,all,positive,227,2.49,9127125.0,rising
+2025-W34,CHFL,all,all,positive,227,2.48,9168011.0,rising
 2025-W35,AG,all,all,positive,17,2.29,743768.0,NA
 2025-W35,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W35,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W35,BE,all,all,positive,19,1.77,1076127.0,NA
 2025-W35,BL,all,all,positive,11,3.62,303872.0,NA
 2025-W35,BS,all,all,positive,12,5.88,204157.0,NA
-2025-W35,FL,all,all,positive,2,,,stagnant
+2025-W35,FL,all,all,positive,2,4.89,40886.0,stagnant
 2025-W35,FR,all,all,positive,2,0.57,350918.0,NA
 2025-W35,GE,all,all,positive,36,6.7,537084.0,NA
 2025-W35,GL,all,all,positive,0,0.0,42451.0,NA
@@ -8638,14 +8638,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W35,ZH,all,all,positive,37,2.27,1632918.0,NA
 2025-W35,unknown,all,all,positive,0,,,NA
 2025-W35,CH,all,all,positive,248,2.72,9127125.0,rising
-2025-W35,CHFL,all,all,positive,250,2.74,9127125.0,rising
+2025-W35,CHFL,all,all,positive,250,2.73,9168011.0,rising
 2025-W36,AG,all,all,positive,16,2.15,743768.0,NA
 2025-W36,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W36,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W36,BE,all,all,positive,27,2.51,1076127.0,NA
 2025-W36,BL,all,all,positive,7,2.3,303872.0,NA
 2025-W36,BS,all,all,positive,20,9.8,204157.0,NA
-2025-W36,FL,all,all,positive,0,,,stagnant
+2025-W36,FL,all,all,positive,0,0.0,40886.0,stagnant
 2025-W36,FR,all,all,positive,2,0.57,350918.0,NA
 2025-W36,GE,all,all,positive,50,9.31,537084.0,NA
 2025-W36,GL,all,all,positive,1,2.36,42451.0,NA
@@ -8668,14 +8668,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W36,ZH,all,all,positive,52,3.18,1632918.0,NA
 2025-W36,unknown,all,all,positive,0,,,NA
 2025-W36,CH,all,all,positive,290,3.18,9127125.0,rising
-2025-W36,CHFL,all,all,positive,290,3.18,9127125.0,rising
+2025-W36,CHFL,all,all,positive,290,3.16,9168011.0,rising
 2025-W37,AG,all,all,positive,20,2.69,743768.0,NA
 2025-W37,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W37,AR,all,all,positive,1,1.75,57221.0,NA
 2025-W37,BE,all,all,positive,29,2.69,1076127.0,NA
 2025-W37,BL,all,all,positive,16,5.27,303872.0,NA
 2025-W37,BS,all,all,positive,13,6.37,204157.0,NA
-2025-W37,FL,all,all,positive,1,,,stagnant
+2025-W37,FL,all,all,positive,1,2.45,40886.0,stagnant
 2025-W37,FR,all,all,positive,7,1.99,350918.0,NA
 2025-W37,GE,all,all,positive,54,10.05,537084.0,NA
 2025-W37,GL,all,all,positive,0,0.0,42451.0,NA
@@ -8698,14 +8698,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W37,ZH,all,all,positive,40,2.45,1632918.0,NA
 2025-W37,unknown,all,all,positive,0,,,NA
 2025-W37,CH,all,all,positive,333,3.65,9127125.0,rising
-2025-W37,CHFL,all,all,positive,334,3.66,9127125.0,rising
+2025-W37,CHFL,all,all,positive,334,3.64,9168011.0,rising
 2025-W38,AG,all,all,positive,18,2.42,743768.0,NA
 2025-W38,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W38,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W38,BE,all,all,positive,35,3.25,1076127.0,NA
 2025-W38,BL,all,all,positive,11,3.62,303872.0,NA
 2025-W38,BS,all,all,positive,14,6.86,204157.0,NA
-2025-W38,FL,all,all,positive,0,,,stagnant
+2025-W38,FL,all,all,positive,0,0.0,40886.0,stagnant
 2025-W38,FR,all,all,positive,9,2.56,350918.0,NA
 2025-W38,GE,all,all,positive,60,11.17,537084.0,NA
 2025-W38,GL,all,all,positive,0,0.0,42451.0,NA
@@ -8728,14 +8728,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W38,ZH,all,all,positive,46,2.82,1632918.0,NA
 2025-W38,unknown,all,all,positive,0,,,NA
 2025-W38,CH,all,all,positive,365,4.0,9127125.0,rising
-2025-W38,CHFL,all,all,positive,365,4.0,9127125.0,rising
+2025-W38,CHFL,all,all,positive,365,3.98,9168011.0,rising
 2025-W39,AG,all,all,positive,23,3.09,743768.0,NA
 2025-W39,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W39,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W39,BE,all,all,positive,27,2.51,1076127.0,NA
 2025-W39,BL,all,all,positive,15,4.94,303872.0,NA
 2025-W39,BS,all,all,positive,12,5.88,204157.0,NA
-2025-W39,FL,all,all,positive,0,,,stagnant
+2025-W39,FL,all,all,positive,0,0.0,40886.0,stagnant
 2025-W39,FR,all,all,positive,9,2.56,350918.0,NA
 2025-W39,GE,all,all,positive,50,9.31,537084.0,NA
 2025-W39,GL,all,all,positive,0,0.0,42451.0,NA
@@ -8758,14 +8758,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W39,ZH,all,all,positive,68,4.16,1632918.0,NA
 2025-W39,unknown,all,all,positive,0,,,NA
 2025-W39,CH,all,all,positive,371,4.06,9127125.0,rising
-2025-W39,CHFL,all,all,positive,371,4.06,9127125.0,rising
+2025-W39,CHFL,all,all,positive,371,4.05,9168011.0,rising
 2025-W40,AG,all,all,positive,26,3.5,743768.0,NA
 2025-W40,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W40,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W40,BE,all,all,positive,54,5.02,1076127.0,NA
 2025-W40,BL,all,all,positive,29,9.54,303872.0,NA
 2025-W40,BS,all,all,positive,17,8.33,204157.0,NA
-2025-W40,FL,all,all,positive,2,,,stagnant
+2025-W40,FL,all,all,positive,2,4.89,40886.0,stagnant
 2025-W40,FR,all,all,positive,18,5.13,350918.0,NA
 2025-W40,GE,all,all,positive,75,13.96,537084.0,NA
 2025-W40,GL,all,all,positive,0,0.0,42451.0,NA
@@ -8788,14 +8788,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W40,ZH,all,all,positive,92,5.63,1632918.0,NA
 2025-W40,unknown,all,all,positive,0,,,NA
 2025-W40,CH,all,all,positive,540,5.92,9127125.0,rising
-2025-W40,CHFL,all,all,positive,542,5.94,9127125.0,rising
+2025-W40,CHFL,all,all,positive,542,5.91,9168011.0,rising
 2025-W41,AG,all,all,positive,27,3.63,743768.0,NA
 2025-W41,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W41,AR,all,all,positive,1,1.75,57221.0,NA
 2025-W41,BE,all,all,positive,46,4.27,1076127.0,NA
 2025-W41,BL,all,all,positive,23,7.57,303872.0,NA
 2025-W41,BS,all,all,positive,15,7.35,204157.0,NA
-2025-W41,FL,all,all,positive,3,,,stagnant
+2025-W41,FL,all,all,positive,3,7.34,40886.0,stagnant
 2025-W41,FR,all,all,positive,21,5.98,350918.0,NA
 2025-W41,GE,all,all,positive,65,12.1,537084.0,NA
 2025-W41,GL,all,all,positive,1,2.36,42451.0,NA
@@ -8818,14 +8818,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W41,ZH,all,all,positive,129,7.9,1632918.0,NA
 2025-W41,unknown,all,all,positive,0,,,NA
 2025-W41,CH,all,all,positive,618,6.77,9127125.0,rising
-2025-W41,CHFL,all,all,positive,621,6.8,9127125.0,rising
+2025-W41,CHFL,all,all,positive,621,6.77,9168011.0,rising
 2025-W42,AG,all,all,positive,31,4.17,743768.0,NA
 2025-W42,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W42,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W42,BE,all,all,positive,59,5.48,1076127.0,NA
 2025-W42,BL,all,all,positive,11,3.62,303872.0,NA
 2025-W42,BS,all,all,positive,18,8.82,204157.0,NA
-2025-W42,FL,all,all,positive,4,,,rising
+2025-W42,FL,all,all,positive,4,9.78,40886.0,rising
 2025-W42,FR,all,all,positive,17,4.84,350918.0,NA
 2025-W42,GE,all,all,positive,50,9.31,537084.0,NA
 2025-W42,GL,all,all,positive,0,0.0,42451.0,NA
@@ -8848,14 +8848,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W42,ZH,all,all,positive,88,5.39,1632918.0,NA
 2025-W42,unknown,all,all,positive,0,,,NA
 2025-W42,CH,all,all,positive,539,5.91,9127125.0,rising
-2025-W42,CHFL,all,all,positive,543,5.95,9127125.0,rising
+2025-W42,CHFL,all,all,positive,543,5.92,9168011.0,rising
 2025-W43,AG,all,all,positive,34,4.57,743768.0,NA
 2025-W43,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W43,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W43,BE,all,all,positive,78,7.25,1076127.0,NA
 2025-W43,BL,all,all,positive,26,8.56,303872.0,NA
 2025-W43,BS,all,all,positive,15,7.35,204157.0,NA
-2025-W43,FL,all,all,positive,0,,,stagnant
+2025-W43,FL,all,all,positive,0,0.0,40886.0,stagnant
 2025-W43,FR,all,all,positive,11,3.13,350918.0,NA
 2025-W43,GE,all,all,positive,63,11.73,537084.0,NA
 2025-W43,GL,all,all,positive,1,2.36,42451.0,NA
@@ -8878,14 +8878,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W43,ZH,all,all,positive,101,6.19,1632918.0,NA
 2025-W43,unknown,all,all,positive,0,,,NA
 2025-W43,CH,all,all,positive,612,6.71,9127125.0,rising
-2025-W43,CHFL,all,all,positive,612,6.71,9127125.0,rising
+2025-W43,CHFL,all,all,positive,612,6.68,9168011.0,rising
 2025-W44,AG,all,all,positive,37,4.97,743768.0,NA
 2025-W44,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W44,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W44,BE,all,all,positive,68,6.32,1076127.0,NA
 2025-W44,BL,all,all,positive,20,6.58,303872.0,NA
 2025-W44,BS,all,all,positive,23,11.27,204157.0,NA
-2025-W44,FL,all,all,positive,1,,,stagnant
+2025-W44,FL,all,all,positive,1,2.45,40886.0,stagnant
 2025-W44,FR,all,all,positive,14,3.99,350918.0,NA
 2025-W44,GE,all,all,positive,46,8.56,537084.0,NA
 2025-W44,GL,all,all,positive,2,4.71,42451.0,NA
@@ -8908,14 +8908,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W44,ZH,all,all,positive,77,4.72,1632918.0,NA
 2025-W44,unknown,all,all,positive,0,,,NA
 2025-W44,CH,all,all,positive,517,5.66,9127125.0,stagnant
-2025-W44,CHFL,all,all,positive,518,5.68,9127125.0,stagnant
+2025-W44,CHFL,all,all,positive,518,5.65,9168011.0,stagnant
 2025-W45,AG,all,all,positive,39,5.24,743768.0,NA
 2025-W45,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W45,AR,all,all,positive,1,1.75,57221.0,NA
 2025-W45,BE,all,all,positive,62,5.76,1076127.0,NA
 2025-W45,BL,all,all,positive,22,7.24,303872.0,NA
 2025-W45,BS,all,all,positive,24,11.76,204157.0,NA
-2025-W45,FL,all,all,positive,0,,,falling
+2025-W45,FL,all,all,positive,0,0.0,40886.0,falling
 2025-W45,FR,all,all,positive,11,3.13,350918.0,NA
 2025-W45,GE,all,all,positive,52,9.68,537084.0,NA
 2025-W45,GL,all,all,positive,0,0.0,42451.0,NA
@@ -8938,14 +8938,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W45,ZH,all,all,positive,82,5.02,1632918.0,NA
 2025-W45,unknown,all,all,positive,0,,,NA
 2025-W45,CH,all,all,positive,489,5.36,9127125.0,falling
-2025-W45,CHFL,all,all,positive,489,5.36,9127125.0,falling
+2025-W45,CHFL,all,all,positive,489,5.33,9168011.0,falling
 2025-W46,AG,all,all,positive,44,5.92,743768.0,NA
 2025-W46,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W46,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W46,BE,all,all,positive,63,5.85,1076127.0,NA
 2025-W46,BL,all,all,positive,13,4.28,303872.0,NA
 2025-W46,BS,all,all,positive,12,5.88,204157.0,NA
-2025-W46,FL,all,all,positive,1,,,stagnant
+2025-W46,FL,all,all,positive,1,2.45,40886.0,stagnant
 2025-W46,FR,all,all,positive,13,3.7,350918.0,NA
 2025-W46,GE,all,all,positive,48,8.94,537084.0,NA
 2025-W46,GL,all,all,positive,0,0.0,42451.0,NA
@@ -8968,20 +8968,20 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W46,ZH,all,all,positive,61,3.74,1632918.0,NA
 2025-W46,unknown,all,all,positive,0,,,NA
 2025-W46,CH,all,all,positive,453,4.96,9127125.0,falling
-2025-W46,CHFL,all,all,positive,454,4.97,9127125.0,falling
+2025-W46,CHFL,all,all,positive,454,4.95,9168011.0,falling
 2025-W47,AG,all,all,positive,51,6.86,743768.0,NA
 2025-W47,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W47,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W47,BE,all,all,positive,79,7.34,1076127.0,NA
 2025-W47,BL,all,all,positive,22,7.24,303872.0,NA
 2025-W47,BS,all,all,positive,19,9.31,204157.0,NA
-2025-W47,FL,all,all,positive,4,,,rising
+2025-W47,FL,all,all,positive,4,9.78,40886.0,rising
 2025-W47,FR,all,all,positive,17,4.84,350918.0,NA
 2025-W47,GE,all,all,positive,39,7.26,537084.0,NA
 2025-W47,GL,all,all,positive,1,2.36,42451.0,NA
 2025-W47,GR,all,all,positive,13,6.27,207400.0,NA
 2025-W47,JU,all,all,positive,4,5.32,75178.0,NA
-2025-W47,LU,all,all,positive,28,6.34,441500.0,NA
+2025-W47,LU,all,all,positive,25,5.66,441500.0,NA
 2025-W47,NE,all,all,positive,14,7.76,180365.0,NA
 2025-W47,NW,all,all,positive,3,6.57,45664.0,NA
 2025-W47,OW,all,all,positive,3,7.52,39879.0,NA
@@ -8997,15 +8997,15 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W47,ZG,all,all,positive,6,4.44,135018.0,NA
 2025-W47,ZH,all,all,positive,82,5.02,1632918.0,NA
 2025-W47,unknown,all,all,positive,0,,,NA
-2025-W47,CH,all,all,positive,527,5.77,9127125.0,falling
-2025-W47,CHFL,all,all,positive,531,5.82,9127125.0,falling
+2025-W47,CH,all,all,positive,524,5.74,9127125.0,falling
+2025-W47,CHFL,all,all,positive,528,5.76,9168011.0,falling
 2025-W48,AG,all,all,positive,43,5.78,743768.0,NA
 2025-W48,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W48,AR,all,all,positive,2,3.5,57221.0,NA
 2025-W48,BE,all,all,positive,67,6.23,1076127.0,NA
 2025-W48,BL,all,all,positive,28,9.21,303872.0,NA
 2025-W48,BS,all,all,positive,19,9.31,204157.0,NA
-2025-W48,FL,all,all,positive,1,,,stagnant
+2025-W48,FL,all,all,positive,1,2.45,40886.0,stagnant
 2025-W48,FR,all,all,positive,17,4.84,350918.0,NA
 2025-W48,GE,all,all,positive,54,10.05,537084.0,NA
 2025-W48,GL,all,all,positive,0,0.0,42451.0,NA
@@ -9027,15 +9027,15 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W48,ZG,all,all,positive,3,2.22,135018.0,NA
 2025-W48,ZH,all,all,positive,80,4.9,1632918.0,NA
 2025-W48,unknown,all,all,positive,0,,,NA
-2025-W48,CH,all,all,positive,569,6.23,9127125.0,rising
-2025-W48,CHFL,all,all,positive,570,6.25,9127125.0,rising
+2025-W48,CH,all,all,positive,569,6.23,9127125.0,stagnant
+2025-W48,CHFL,all,all,positive,570,6.22,9168011.0,rising
 2025-W49,AG,all,all,positive,44,5.92,743768.0,NA
 2025-W49,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W49,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W49,BE,all,all,positive,77,7.16,1076127.0,NA
 2025-W49,BL,all,all,positive,18,5.92,303872.0,NA
 2025-W49,BS,all,all,positive,24,11.76,204157.0,NA
-2025-W49,FL,all,all,positive,0,,,stagnant
+2025-W49,FL,all,all,positive,0,0.0,40886.0,stagnant
 2025-W49,FR,all,all,positive,18,5.13,350918.0,NA
 2025-W49,GE,all,all,positive,54,10.05,537084.0,NA
 2025-W49,GL,all,all,positive,0,0.0,42451.0,NA
@@ -9058,14 +9058,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W49,ZH,all,all,positive,76,4.65,1632918.0,NA
 2025-W49,unknown,all,all,positive,0,,,NA
 2025-W49,CH,all,all,positive,556,6.09,9127125.0,rising
-2025-W49,CHFL,all,all,positive,556,6.09,9127125.0,rising
+2025-W49,CHFL,all,all,positive,556,6.06,9168011.0,rising
 2025-W50,AG,all,all,positive,37,4.97,743768.0,NA
 2025-W50,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W50,AR,all,all,positive,1,1.75,57221.0,NA
 2025-W50,BE,all,all,positive,69,6.41,1076127.0,NA
 2025-W50,BL,all,all,positive,35,11.52,303872.0,NA
 2025-W50,BS,all,all,positive,22,10.78,204157.0,NA
-2025-W50,FL,all,all,positive,1,,,stagnant
+2025-W50,FL,all,all,positive,1,2.45,40886.0,stagnant
 2025-W50,FR,all,all,positive,15,4.27,350918.0,NA
 2025-W50,GE,all,all,positive,47,8.75,537084.0,NA
 2025-W50,GL,all,all,positive,1,2.36,42451.0,NA
@@ -9088,14 +9088,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W50,ZH,all,all,positive,108,6.61,1632918.0,NA
 2025-W50,unknown,all,all,positive,0,,,NA
 2025-W50,CH,all,all,positive,603,6.61,9127125.0,rising
-2025-W50,CHFL,all,all,positive,604,6.62,9127125.0,rising
+2025-W50,CHFL,all,all,positive,604,6.59,9168011.0,rising
 2025-W51,AG,all,all,positive,39,5.24,743768.0,NA
 2025-W51,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W51,AR,all,all,positive,0,0.0,57221.0,NA
 2025-W51,BE,all,all,positive,70,6.5,1076127.0,NA
 2025-W51,BL,all,all,positive,31,10.2,303872.0,NA
 2025-W51,BS,all,all,positive,21,10.29,204157.0,NA
-2025-W51,FL,all,all,positive,2,,,stagnant
+2025-W51,FL,all,all,positive,2,4.89,40886.0,stagnant
 2025-W51,FR,all,all,positive,20,5.7,350918.0,NA
 2025-W51,GE,all,all,positive,57,10.61,537084.0,NA
 2025-W51,GL,all,all,positive,0,0.0,42451.0,NA
@@ -9118,14 +9118,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W51,ZH,all,all,positive,105,6.43,1632918.0,NA
 2025-W51,unknown,all,all,positive,0,,,NA
 2025-W51,CH,all,all,positive,632,6.92,9127125.0,rising
-2025-W51,CHFL,all,all,positive,634,6.95,9127125.0,rising
+2025-W51,CHFL,all,all,positive,634,6.92,9168011.0,rising
 2025-W52,AG,all,all,positive,49,6.59,743768.0,NA
 2025-W52,AI,all,all,positive,0,0.0,16890.0,NA
 2025-W52,AR,all,all,positive,2,3.5,57221.0,NA
 2025-W52,BE,all,all,positive,54,5.02,1076127.0,NA
 2025-W52,BL,all,all,positive,31,10.2,303872.0,NA
 2025-W52,BS,all,all,positive,13,6.37,204157.0,NA
-2025-W52,FL,all,all,positive,0,,,stagnant
+2025-W52,FL,all,all,positive,0,0.0,40886.0,stagnant
 2025-W52,FR,all,all,positive,14,3.99,350918.0,NA
 2025-W52,GE,all,all,positive,39,7.26,537084.0,NA
 2025-W52,GL,all,all,positive,0,0.0,42451.0,NA
@@ -9148,14 +9148,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2025-W52,ZH,all,all,positive,92,5.63,1632918.0,NA
 2025-W52,unknown,all,all,positive,0,,,NA
 2025-W52,CH,all,all,positive,546,5.98,9127125.0,stagnant
-2025-W52,CHFL,all,all,positive,546,5.98,9127125.0,stagnant
+2025-W52,CHFL,all,all,positive,546,5.96,9168011.0,stagnant
 2026-W01,AG,all,all,positive,29,3.9,743768.0,NA
 2026-W01,AI,all,all,positive,1,5.92,16890.0,NA
 2026-W01,AR,all,all,positive,4,6.99,57221.0,NA
 2026-W01,BE,all,all,positive,47,4.37,1076127.0,NA
 2026-W01,BL,all,all,positive,25,8.23,303872.0,NA
 2026-W01,BS,all,all,positive,22,10.78,204157.0,NA
-2026-W01,FL,all,all,positive,2,,,stagnant
+2026-W01,FL,all,all,positive,2,4.89,40886.0,stagnant
 2026-W01,FR,all,all,positive,9,2.56,350918.0,NA
 2026-W01,GE,all,all,positive,39,7.26,537084.0,NA
 2026-W01,GL,all,all,positive,3,7.07,42451.0,NA
@@ -9178,14 +9178,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W01,ZH,all,all,positive,72,4.41,1632918.0,NA
 2026-W01,unknown,all,all,positive,0,,,NA
 2026-W01,CH,all,all,positive,485,5.31,9127125.0,falling
-2026-W01,CHFL,all,all,positive,487,5.34,9127125.0,falling
+2026-W01,CHFL,all,all,positive,487,5.31,9168011.0,falling
 2026-W02,AG,all,all,positive,25,3.36,743768.0,NA
 2026-W02,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W02,AR,all,all,positive,2,3.5,57221.0,NA
 2026-W02,BE,all,all,positive,49,4.55,1076127.0,NA
 2026-W02,BL,all,all,positive,28,9.21,303872.0,NA
 2026-W02,BS,all,all,positive,13,6.37,204157.0,NA
-2026-W02,FL,all,all,positive,0,,,stagnant
+2026-W02,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W02,FR,all,all,positive,10,2.85,350918.0,NA
 2026-W02,GE,all,all,positive,20,3.72,537084.0,NA
 2026-W02,GL,all,all,positive,5,11.78,42451.0,NA
@@ -9208,14 +9208,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W02,ZH,all,all,positive,63,3.86,1632918.0,NA
 2026-W02,unknown,all,all,positive,0,,,NA
 2026-W02,CH,all,all,positive,401,4.39,9127125.0,falling
-2026-W02,CHFL,all,all,positive,401,4.39,9127125.0,falling
+2026-W02,CHFL,all,all,positive,401,4.37,9168011.0,falling
 2026-W03,AG,all,all,positive,19,2.55,743768.0,NA
 2026-W03,AI,all,all,positive,1,5.92,16890.0,NA
 2026-W03,AR,all,all,positive,0,0.0,57221.0,NA
 2026-W03,BE,all,all,positive,32,2.97,1076127.0,NA
 2026-W03,BL,all,all,positive,20,6.58,303872.0,NA
 2026-W03,BS,all,all,positive,16,7.84,204157.0,NA
-2026-W03,FL,all,all,positive,0,,,stagnant
+2026-W03,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W03,FR,all,all,positive,8,2.28,350918.0,NA
 2026-W03,GE,all,all,positive,18,3.35,537084.0,NA
 2026-W03,GL,all,all,positive,0,0.0,42451.0,NA
@@ -9238,14 +9238,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W03,ZH,all,all,positive,48,2.94,1632918.0,NA
 2026-W03,unknown,all,all,positive,0,,,NA
 2026-W03,CH,all,all,positive,298,3.26,9127125.0,falling
-2026-W03,CHFL,all,all,positive,298,3.26,9127125.0,falling
+2026-W03,CHFL,all,all,positive,298,3.25,9168011.0,falling
 2026-W04,AG,all,all,positive,11,1.48,743768.0,NA
 2026-W04,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W04,AR,all,all,positive,2,3.5,57221.0,NA
 2026-W04,BE,all,all,positive,29,2.69,1076127.0,NA
 2026-W04,BL,all,all,positive,14,4.61,303872.0,NA
 2026-W04,BS,all,all,positive,14,6.86,204157.0,NA
-2026-W04,FL,all,all,positive,0,,,stagnant
+2026-W04,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W04,FR,all,all,positive,6,1.71,350918.0,NA
 2026-W04,GE,all,all,positive,26,4.84,537084.0,NA
 2026-W04,GL,all,all,positive,0,0.0,42451.0,NA
@@ -9268,14 +9268,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W04,ZH,all,all,positive,37,2.27,1632918.0,NA
 2026-W04,unknown,all,all,positive,0,,,NA
 2026-W04,CH,all,all,positive,247,2.71,9127125.0,falling
-2026-W04,CHFL,all,all,positive,247,2.71,9127125.0,falling
+2026-W04,CHFL,all,all,positive,247,2.69,9168011.0,falling
 2026-W05,AG,all,all,positive,15,2.02,743768.0,NA
 2026-W05,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W05,AR,all,all,positive,1,1.75,57221.0,NA
 2026-W05,BE,all,all,positive,29,2.69,1076127.0,NA
 2026-W05,BL,all,all,positive,12,3.95,303872.0,NA
 2026-W05,BS,all,all,positive,19,9.31,204157.0,NA
-2026-W05,FL,all,all,positive,0,,,stagnant
+2026-W05,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W05,FR,all,all,positive,5,1.42,350918.0,NA
 2026-W05,GE,all,all,positive,25,4.65,537084.0,NA
 2026-W05,GL,all,all,positive,0,0.0,42451.0,NA
@@ -9298,14 +9298,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W05,ZH,all,all,positive,42,2.57,1632918.0,NA
 2026-W05,unknown,all,all,positive,0,,,NA
 2026-W05,CH,all,all,positive,240,2.63,9127125.0,falling
-2026-W05,CHFL,all,all,positive,240,2.63,9127125.0,falling
+2026-W05,CHFL,all,all,positive,240,2.62,9168011.0,falling
 2026-W06,AG,all,all,positive,14,1.88,743768.0,NA
 2026-W06,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W06,AR,all,all,positive,0,0.0,57221.0,NA
 2026-W06,BE,all,all,positive,21,1.95,1076127.0,NA
 2026-W06,BL,all,all,positive,11,3.62,303872.0,NA
 2026-W06,BS,all,all,positive,6,2.94,204157.0,NA
-2026-W06,FL,all,all,positive,0,,,stagnant
+2026-W06,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W06,FR,all,all,positive,3,0.85,350918.0,NA
 2026-W06,GE,all,all,positive,24,4.47,537084.0,NA
 2026-W06,GL,all,all,positive,0,0.0,42451.0,NA
@@ -9328,14 +9328,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W06,ZH,all,all,positive,26,1.59,1632918.0,NA
 2026-W06,unknown,all,all,positive,0,,,NA
 2026-W06,CH,all,all,positive,194,2.13,9127125.0,falling
-2026-W06,CHFL,all,all,positive,194,2.13,9127125.0,falling
+2026-W06,CHFL,all,all,positive,194,2.12,9168011.0,falling
 2026-W07,AG,all,all,positive,12,1.61,743768.0,NA
 2026-W07,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W07,AR,all,all,positive,0,0.0,57221.0,NA
 2026-W07,BE,all,all,positive,10,0.93,1076127.0,NA
 2026-W07,BL,all,all,positive,10,3.29,303872.0,NA
 2026-W07,BS,all,all,positive,7,3.43,204157.0,NA
-2026-W07,FL,all,all,positive,0,,,stagnant
+2026-W07,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W07,FR,all,all,positive,10,2.85,350918.0,NA
 2026-W07,GE,all,all,positive,17,3.17,537084.0,NA
 2026-W07,GL,all,all,positive,1,2.36,42451.0,NA
@@ -9358,14 +9358,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W07,ZH,all,all,positive,31,1.9,1632918.0,NA
 2026-W07,unknown,all,all,positive,0,,,NA
 2026-W07,CH,all,all,positive,172,1.88,9127125.0,falling
-2026-W07,CHFL,all,all,positive,172,1.88,9127125.0,falling
+2026-W07,CHFL,all,all,positive,172,1.88,9168011.0,falling
 2026-W08,AG,all,all,positive,1,0.13,743768.0,NA
 2026-W08,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W08,AR,all,all,positive,1,1.75,57221.0,NA
 2026-W08,BE,all,all,positive,16,1.49,1076127.0,NA
 2026-W08,BL,all,all,positive,9,2.96,303872.0,NA
 2026-W08,BS,all,all,positive,11,5.39,204157.0,NA
-2026-W08,FL,all,all,positive,0,,,stagnant
+2026-W08,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W08,FR,all,all,positive,2,0.57,350918.0,NA
 2026-W08,GE,all,all,positive,11,2.05,537084.0,NA
 2026-W08,GL,all,all,positive,0,0.0,42451.0,NA
@@ -9388,14 +9388,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W08,ZH,all,all,positive,17,1.04,1632918.0,NA
 2026-W08,unknown,all,all,positive,0,,,NA
 2026-W08,CH,all,all,positive,120,1.31,9127125.0,falling
-2026-W08,CHFL,all,all,positive,120,1.31,9127125.0,falling
+2026-W08,CHFL,all,all,positive,120,1.31,9168011.0,falling
 2026-W09,AG,all,all,positive,3,0.4,743768.0,NA
 2026-W09,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W09,AR,all,all,positive,0,0.0,57221.0,NA
 2026-W09,BE,all,all,positive,7,0.65,1076127.0,NA
 2026-W09,BL,all,all,positive,5,1.65,303872.0,NA
 2026-W09,BS,all,all,positive,3,1.47,204157.0,NA
-2026-W09,FL,all,all,positive,0,,,stagnant
+2026-W09,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W09,FR,all,all,positive,1,0.28,350918.0,NA
 2026-W09,GE,all,all,positive,6,1.12,537084.0,NA
 2026-W09,GL,all,all,positive,0,0.0,42451.0,NA
@@ -9418,14 +9418,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W09,ZH,all,all,positive,8,0.49,1632918.0,NA
 2026-W09,unknown,all,all,positive,0,,,NA
 2026-W09,CH,all,all,positive,67,0.73,9127125.0,falling
-2026-W09,CHFL,all,all,positive,67,0.73,9127125.0,falling
+2026-W09,CHFL,all,all,positive,67,0.73,9168011.0,falling
 2026-W10,AG,all,all,positive,3,0.4,743768.0,NA
 2026-W10,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W10,AR,all,all,positive,1,1.75,57221.0,NA
 2026-W10,BE,all,all,positive,5,0.46,1076127.0,NA
 2026-W10,BL,all,all,positive,3,0.99,303872.0,NA
 2026-W10,BS,all,all,positive,3,1.47,204157.0,NA
-2026-W10,FL,all,all,positive,0,,,stagnant
+2026-W10,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W10,FR,all,all,positive,4,1.14,350918.0,NA
 2026-W10,GE,all,all,positive,14,2.61,537084.0,NA
 2026-W10,GL,all,all,positive,1,2.36,42451.0,NA
@@ -9440,22 +9440,22 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W10,SO,all,all,positive,0,0.0,291583.0,NA
 2026-W10,SZ,all,all,positive,1,0.59,170072.0,NA
 2026-W10,TG,all,all,positive,0,0.0,302806.0,NA
-2026-W10,TI,all,all,positive,7,1.95,359783.0,NA
+2026-W10,TI,all,all,positive,6,1.67,359783.0,NA
 2026-W10,UR,all,all,positive,0,0.0,38581.0,NA
 2026-W10,VD,all,all,positive,3,0.35,863650.0,NA
 2026-W10,VS,all,all,positive,3,0.8,376113.0,NA
 2026-W10,ZG,all,all,positive,1,0.74,135018.0,NA
 2026-W10,ZH,all,all,positive,6,0.37,1632918.0,NA
 2026-W10,unknown,all,all,positive,0,,,NA
-2026-W10,CH,all,all,positive,69,0.76,9127125.0,falling
-2026-W10,CHFL,all,all,positive,69,0.76,9127125.0,falling
+2026-W10,CH,all,all,positive,68,0.75,9127125.0,falling
+2026-W10,CHFL,all,all,positive,68,0.74,9168011.0,falling
 2026-W11,AG,all,all,positive,3,0.4,743768.0,NA
 2026-W11,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W11,AR,all,all,positive,1,1.75,57221.0,NA
 2026-W11,BE,all,all,positive,6,0.56,1076127.0,NA
 2026-W11,BL,all,all,positive,3,0.99,303872.0,NA
 2026-W11,BS,all,all,positive,4,1.96,204157.0,NA
-2026-W11,FL,all,all,positive,0,,,stagnant
+2026-W11,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W11,FR,all,all,positive,1,0.28,350918.0,NA
 2026-W11,GE,all,all,positive,2,0.37,537084.0,NA
 2026-W11,GL,all,all,positive,1,2.36,42451.0,NA
@@ -9478,14 +9478,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W11,ZH,all,all,positive,7,0.43,1632918.0,NA
 2026-W11,unknown,all,all,positive,0,,,NA
 2026-W11,CH,all,all,positive,44,0.48,9127125.0,falling
-2026-W11,CHFL,all,all,positive,44,0.48,9127125.0,falling
+2026-W11,CHFL,all,all,positive,44,0.48,9168011.0,falling
 2026-W12,AG,all,all,positive,5,0.67,743768.0,NA
 2026-W12,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W12,AR,all,all,positive,0,0.0,57221.0,NA
 2026-W12,BE,all,all,positive,6,0.56,1076127.0,NA
 2026-W12,BL,all,all,positive,1,0.33,303872.0,NA
 2026-W12,BS,all,all,positive,2,0.98,204157.0,NA
-2026-W12,FL,all,all,positive,0,,,stagnant
+2026-W12,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W12,FR,all,all,positive,3,0.85,350918.0,NA
 2026-W12,GE,all,all,positive,8,1.49,537084.0,NA
 2026-W12,GL,all,all,positive,0,0.0,42451.0,NA
@@ -9508,14 +9508,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W12,ZH,all,all,positive,14,0.86,1632918.0,NA
 2026-W12,unknown,all,all,positive,0,,,NA
 2026-W12,CH,all,all,positive,59,0.65,9127125.0,falling
-2026-W12,CHFL,all,all,positive,59,0.65,9127125.0,falling
+2026-W12,CHFL,all,all,positive,59,0.64,9168011.0,falling
 2026-W13,AG,all,all,positive,2,0.27,743768.0,NA
 2026-W13,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W13,AR,all,all,positive,0,0.0,57221.0,NA
 2026-W13,BE,all,all,positive,5,0.46,1076127.0,NA
 2026-W13,BL,all,all,positive,3,0.99,303872.0,NA
 2026-W13,BS,all,all,positive,0,0.0,204157.0,NA
-2026-W13,FL,all,all,positive,0,,,stagnant
+2026-W13,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W13,FR,all,all,positive,0,0.0,350918.0,NA
 2026-W13,GE,all,all,positive,8,1.49,537084.0,NA
 2026-W13,GL,all,all,positive,0,0.0,42451.0,NA
@@ -9538,14 +9538,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W13,ZH,all,all,positive,3,0.18,1632918.0,NA
 2026-W13,unknown,all,all,positive,0,,,NA
 2026-W13,CH,all,all,positive,37,0.41,9127125.0,falling
-2026-W13,CHFL,all,all,positive,37,0.41,9127125.0,falling
+2026-W13,CHFL,all,all,positive,37,0.4,9168011.0,falling
 2026-W14,AG,all,all,positive,3,0.4,743768.0,NA
 2026-W14,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W14,AR,all,all,positive,0,0.0,57221.0,NA
 2026-W14,BE,all,all,positive,8,0.74,1076127.0,NA
 2026-W14,BL,all,all,positive,2,0.66,303872.0,NA
 2026-W14,BS,all,all,positive,1,0.49,204157.0,NA
-2026-W14,FL,all,all,positive,0,,,stagnant
+2026-W14,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W14,FR,all,all,positive,2,0.57,350918.0,NA
 2026-W14,GE,all,all,positive,3,0.56,537084.0,NA
 2026-W14,GL,all,all,positive,0,0.0,42451.0,NA
@@ -9568,14 +9568,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W14,ZH,all,all,positive,12,0.73,1632918.0,NA
 2026-W14,unknown,all,all,positive,0,,,NA
 2026-W14,CH,all,all,positive,49,0.54,9127125.0,falling
-2026-W14,CHFL,all,all,positive,49,0.54,9127125.0,falling
+2026-W14,CHFL,all,all,positive,49,0.53,9168011.0,falling
 2026-W15,AG,all,all,positive,2,0.27,743768.0,NA
 2026-W15,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W15,AR,all,all,positive,0,0.0,57221.0,NA
 2026-W15,BE,all,all,positive,5,0.46,1076127.0,NA
 2026-W15,BL,all,all,positive,0,0.0,303872.0,NA
 2026-W15,BS,all,all,positive,0,0.0,204157.0,NA
-2026-W15,FL,all,all,positive,0,,,stagnant
+2026-W15,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W15,FR,all,all,positive,1,0.28,350918.0,NA
 2026-W15,GE,all,all,positive,1,0.19,537084.0,NA
 2026-W15,GL,all,all,positive,0,0.0,42451.0,NA
@@ -9598,14 +9598,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W15,ZH,all,all,positive,4,0.24,1632918.0,NA
 2026-W15,unknown,all,all,positive,0,,,NA
 2026-W15,CH,all,all,positive,28,0.31,9127125.0,falling
-2026-W15,CHFL,all,all,positive,28,0.31,9127125.0,falling
+2026-W15,CHFL,all,all,positive,28,0.31,9168011.0,falling
 2026-W16,AG,all,all,positive,1,0.13,743768.0,NA
 2026-W16,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W16,AR,all,all,positive,0,0.0,57221.0,NA
 2026-W16,BE,all,all,positive,4,0.37,1076127.0,NA
 2026-W16,BL,all,all,positive,0,0.0,303872.0,NA
 2026-W16,BS,all,all,positive,3,1.47,204157.0,NA
-2026-W16,FL,all,all,positive,0,,,stagnant
+2026-W16,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W16,FR,all,all,positive,0,0.0,350918.0,NA
 2026-W16,GE,all,all,positive,5,0.93,537084.0,NA
 2026-W16,GL,all,all,positive,0,0.0,42451.0,NA
@@ -9628,14 +9628,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W16,ZH,all,all,positive,2,0.12,1632918.0,NA
 2026-W16,unknown,all,all,positive,0,,,NA
 2026-W16,CH,all,all,positive,25,0.27,9127125.0,falling
-2026-W16,CHFL,all,all,positive,25,0.27,9127125.0,falling
+2026-W16,CHFL,all,all,positive,25,0.27,9168011.0,falling
 2026-W17,AG,all,all,positive,1,0.13,743768.0,NA
 2026-W17,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W17,AR,all,all,positive,0,0.0,57221.0,NA
 2026-W17,BE,all,all,positive,1,0.09,1076127.0,NA
 2026-W17,BL,all,all,positive,0,0.0,303872.0,NA
 2026-W17,BS,all,all,positive,0,0.0,204157.0,NA
-2026-W17,FL,all,all,positive,0,,,stagnant
+2026-W17,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W17,FR,all,all,positive,0,0.0,350918.0,NA
 2026-W17,GE,all,all,positive,2,0.37,537084.0,NA
 2026-W17,GL,all,all,positive,0,0.0,42451.0,NA
@@ -9658,14 +9658,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W17,ZH,all,all,positive,3,0.18,1632918.0,NA
 2026-W17,unknown,all,all,positive,0,,,NA
 2026-W17,CH,all,all,positive,9,0.1,9127125.0,falling
-2026-W17,CHFL,all,all,positive,9,0.1,9127125.0,falling
+2026-W17,CHFL,all,all,positive,9,0.1,9168011.0,falling
 2026-W18,AG,all,all,positive,0,0.0,743768.0,NA
 2026-W18,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W18,AR,all,all,positive,0,0.0,57221.0,NA
 2026-W18,BE,all,all,positive,0,0.0,1076127.0,NA
 2026-W18,BL,all,all,positive,1,0.33,303872.0,NA
 2026-W18,BS,all,all,positive,0,0.0,204157.0,NA
-2026-W18,FL,all,all,positive,0,,,stagnant
+2026-W18,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W18,FR,all,all,positive,0,0.0,350918.0,NA
 2026-W18,GE,all,all,positive,0,0.0,537084.0,NA
 2026-W18,GL,all,all,positive,0,0.0,42451.0,NA
@@ -9688,14 +9688,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W18,ZH,all,all,positive,1,0.06,1632918.0,NA
 2026-W18,unknown,all,all,positive,0,,,NA
 2026-W18,CH,all,all,positive,11,0.12,9127125.0,falling
-2026-W18,CHFL,all,all,positive,11,0.12,9127125.0,falling
+2026-W18,CHFL,all,all,positive,11,0.12,9168011.0,falling
 2026-W19,AG,all,all,positive,1,0.13,743768.0,NA
 2026-W19,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W19,AR,all,all,positive,0,0.0,57221.0,NA
 2026-W19,BE,all,all,positive,3,0.28,1076127.0,NA
 2026-W19,BL,all,all,positive,2,0.66,303872.0,NA
 2026-W19,BS,all,all,positive,2,0.98,204157.0,NA
-2026-W19,FL,all,all,positive,0,,,stagnant
+2026-W19,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W19,FR,all,all,positive,0,0.0,350918.0,NA
 2026-W19,GE,all,all,positive,2,0.37,537084.0,NA
 2026-W19,GL,all,all,positive,0,0.0,42451.0,NA
@@ -9718,14 +9718,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W19,ZH,all,all,positive,2,0.12,1632918.0,NA
 2026-W19,unknown,all,all,positive,0,,,NA
 2026-W19,CH,all,all,positive,14,0.15,9127125.0,falling
-2026-W19,CHFL,all,all,positive,14,0.15,9127125.0,falling
+2026-W19,CHFL,all,all,positive,14,0.15,9168011.0,falling
 2026-W20,AG,all,all,positive,0,0.0,743768.0,NA
 2026-W20,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W20,AR,all,all,positive,0,0.0,57221.0,NA
 2026-W20,BE,all,all,positive,3,0.28,1076127.0,NA
 2026-W20,BL,all,all,positive,1,0.33,303872.0,NA
 2026-W20,BS,all,all,positive,0,0.0,204157.0,NA
-2026-W20,FL,all,all,positive,0,,,stagnant
+2026-W20,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W20,FR,all,all,positive,1,0.28,350918.0,NA
 2026-W20,GE,all,all,positive,2,0.37,537084.0,NA
 2026-W20,GL,all,all,positive,0,0.0,42451.0,NA
@@ -9748,14 +9748,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W20,ZH,all,all,positive,2,0.12,1632918.0,NA
 2026-W20,unknown,all,all,positive,0,,,NA
 2026-W20,CH,all,all,positive,12,0.13,9127125.0,stagnant
-2026-W20,CHFL,all,all,positive,12,0.13,9127125.0,stagnant
+2026-W20,CHFL,all,all,positive,12,0.13,9168011.0,stagnant
 2026-W21,AG,all,all,positive,0,0.0,743768.0,NA
 2026-W21,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W21,AR,all,all,positive,0,0.0,57221.0,NA
 2026-W21,BE,all,all,positive,2,0.19,1076127.0,NA
 2026-W21,BL,all,all,positive,1,0.33,303872.0,NA
 2026-W21,BS,all,all,positive,0,0.0,204157.0,NA
-2026-W21,FL,all,all,positive,0,,,stagnant
+2026-W21,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W21,FR,all,all,positive,0,0.0,350918.0,NA
 2026-W21,GE,all,all,positive,4,0.74,537084.0,NA
 2026-W21,GL,all,all,positive,0,0.0,42451.0,NA
@@ -9778,14 +9778,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W21,ZH,all,all,positive,1,0.06,1632918.0,NA
 2026-W21,unknown,all,all,positive,0,,,NA
 2026-W21,CH,all,all,positive,16,0.18,9127125.0,stagnant
-2026-W21,CHFL,all,all,positive,16,0.18,9127125.0,stagnant
+2026-W21,CHFL,all,all,positive,16,0.17,9168011.0,stagnant
 2026-W22,AG,all,all,positive,1,0.13,743768.0,NA
 2026-W22,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W22,AR,all,all,positive,0,0.0,57221.0,NA
 2026-W22,BE,all,all,positive,1,0.09,1076127.0,NA
 2026-W22,BL,all,all,positive,0,0.0,303872.0,NA
 2026-W22,BS,all,all,positive,0,0.0,204157.0,NA
-2026-W22,FL,all,all,positive,0,,,stagnant
+2026-W22,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W22,FR,all,all,positive,0,0.0,350918.0,NA
 2026-W22,GE,all,all,positive,0,0.0,537084.0,NA
 2026-W22,GL,all,all,positive,0,0.0,42451.0,NA
@@ -9808,14 +9808,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W22,ZH,all,all,positive,0,0.0,1632918.0,NA
 2026-W22,unknown,all,all,positive,0,,,NA
 2026-W22,CH,all,all,positive,8,0.09,9127125.0,stagnant
-2026-W22,CHFL,all,all,positive,8,0.09,9127125.0,stagnant
+2026-W22,CHFL,all,all,positive,8,0.09,9168011.0,stagnant
 2026-W23,AG,all,all,positive,1,0.13,743768.0,NA
 2026-W23,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W23,AR,all,all,positive,0,0.0,57221.0,NA
 2026-W23,BE,all,all,positive,1,0.09,1076127.0,NA
 2026-W23,BL,all,all,positive,0,0.0,303872.0,NA
 2026-W23,BS,all,all,positive,0,0.0,204157.0,NA
-2026-W23,FL,all,all,positive,0,,,stagnant
+2026-W23,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W23,FR,all,all,positive,0,0.0,350918.0,NA
 2026-W23,GE,all,all,positive,3,0.56,537084.0,NA
 2026-W23,GL,all,all,positive,0,0.0,42451.0,NA
@@ -9838,14 +9838,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W23,ZH,all,all,positive,2,0.12,1632918.0,NA
 2026-W23,unknown,all,all,positive,0,,,NA
 2026-W23,CH,all,all,positive,14,0.15,9127125.0,stagnant
-2026-W23,CHFL,all,all,positive,14,0.15,9127125.0,stagnant
+2026-W23,CHFL,all,all,positive,14,0.15,9168011.0,stagnant
 2026-W24,AG,all,all,positive,1,0.13,743768.0,NA
 2026-W24,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W24,AR,all,all,positive,0,0.0,57221.0,NA
 2026-W24,BE,all,all,positive,0,0.0,1076127.0,NA
 2026-W24,BL,all,all,positive,1,0.33,303872.0,NA
 2026-W24,BS,all,all,positive,0,0.0,204157.0,NA
-2026-W24,FL,all,all,positive,0,,,stagnant
+2026-W24,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W24,FR,all,all,positive,0,0.0,350918.0,NA
 2026-W24,GE,all,all,positive,0,0.0,537084.0,NA
 2026-W24,GL,all,all,positive,0,0.0,42451.0,NA
@@ -9868,14 +9868,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W24,ZH,all,all,positive,2,0.12,1632918.0,NA
 2026-W24,unknown,all,all,positive,0,,,NA
 2026-W24,CH,all,all,positive,8,0.09,9127125.0,stagnant
-2026-W24,CHFL,all,all,positive,8,0.09,9127125.0,stagnant
+2026-W24,CHFL,all,all,positive,8,0.09,9168011.0,stagnant
 2026-W25,AG,all,all,positive,1,0.13,743768.0,NA
 2026-W25,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W25,AR,all,all,positive,0,0.0,57221.0,NA
 2026-W25,BE,all,all,positive,0,0.0,1076127.0,NA
 2026-W25,BL,all,all,positive,1,0.33,303872.0,NA
 2026-W25,BS,all,all,positive,0,0.0,204157.0,NA
-2026-W25,FL,all,all,positive,0,,,stagnant
+2026-W25,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W25,FR,all,all,positive,1,0.28,350918.0,NA
 2026-W25,GE,all,all,positive,1,0.19,537084.0,NA
 2026-W25,GL,all,all,positive,0,0.0,42451.0,NA
@@ -9898,14 +9898,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W25,ZH,all,all,positive,0,0.0,1632918.0,NA
 2026-W25,unknown,all,all,positive,0,,,NA
 2026-W25,CH,all,all,positive,5,0.05,9127125.0,falling
-2026-W25,CHFL,all,all,positive,5,0.05,9127125.0,falling
+2026-W25,CHFL,all,all,positive,5,0.05,9168011.0,falling
 2026-W26,AG,all,all,positive,0,0.0,743768.0,NA
 2026-W26,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W26,AR,all,all,positive,0,0.0,57221.0,NA
 2026-W26,BE,all,all,positive,3,0.28,1076127.0,NA
 2026-W26,BL,all,all,positive,3,0.99,303872.0,NA
 2026-W26,BS,all,all,positive,0,0.0,204157.0,NA
-2026-W26,FL,all,all,positive,0,,,stagnant
+2026-W26,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W26,FR,all,all,positive,1,0.28,350918.0,NA
 2026-W26,GE,all,all,positive,0,0.0,537084.0,NA
 2026-W26,GL,all,all,positive,0,0.0,42451.0,NA
@@ -9928,14 +9928,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W26,ZH,all,all,positive,0,0.0,1632918.0,NA
 2026-W26,unknown,all,all,positive,0,,,NA
 2026-W26,CH,all,all,positive,14,0.15,9127125.0,stagnant
-2026-W26,CHFL,all,all,positive,14,0.15,9127125.0,stagnant
+2026-W26,CHFL,all,all,positive,14,0.15,9168011.0,stagnant
 2026-W27,AG,all,all,positive,0,0.0,743768.0,NA
 2026-W27,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W27,AR,all,all,positive,0,0.0,57221.0,NA
 2026-W27,BE,all,all,positive,1,0.09,1076127.0,NA
 2026-W27,BL,all,all,positive,1,0.33,303872.0,NA
 2026-W27,BS,all,all,positive,0,0.0,204157.0,NA
-2026-W27,FL,all,all,positive,0,,,stagnant
+2026-W27,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W27,FR,all,all,positive,0,0.0,350918.0,NA
 2026-W27,GE,all,all,positive,0,0.0,537084.0,NA
 2026-W27,GL,all,all,positive,0,0.0,42451.0,NA
@@ -9958,14 +9958,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W27,ZH,all,all,positive,4,0.24,1632918.0,NA
 2026-W27,unknown,all,all,positive,0,,,NA
 2026-W27,CH,all,all,positive,11,0.12,9127125.0,stagnant
-2026-W27,CHFL,all,all,positive,11,0.12,9127125.0,stagnant
+2026-W27,CHFL,all,all,positive,11,0.12,9168011.0,stagnant
 2026-W28,AG,all,all,positive,0,0.0,743768.0,NA
 2026-W28,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W28,AR,all,all,positive,0,0.0,57221.0,NA
 2026-W28,BE,all,all,positive,3,0.28,1076127.0,NA
 2026-W28,BL,all,all,positive,1,0.33,303872.0,NA
 2026-W28,BS,all,all,positive,0,0.0,204157.0,NA
-2026-W28,FL,all,all,positive,0,,,stagnant
+2026-W28,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W28,FR,all,all,positive,1,0.28,350918.0,NA
 2026-W28,GE,all,all,positive,1,0.19,537084.0,NA
 2026-W28,GL,all,all,positive,0,0.0,42451.0,NA
@@ -9988,14 +9988,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W28,ZH,all,all,positive,2,0.12,1632918.0,NA
 2026-W28,unknown,all,all,positive,0,,,NA
 2026-W28,CH,all,all,positive,9,0.1,9127125.0,stagnant
-2026-W28,CHFL,all,all,positive,9,0.1,9127125.0,stagnant
+2026-W28,CHFL,all,all,positive,9,0.1,9168011.0,stagnant
 2026-W29,AG,all,all,positive,0,0.0,743768.0,NA
 2026-W29,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W29,AR,all,all,positive,0,0.0,57221.0,NA
 2026-W29,BE,all,all,positive,1,0.09,1076127.0,NA
 2026-W29,BL,all,all,positive,1,0.33,303872.0,NA
 2026-W29,BS,all,all,positive,1,0.49,204157.0,NA
-2026-W29,FL,all,all,positive,0,,,stagnant
+2026-W29,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W29,FR,all,all,positive,0,0.0,350918.0,NA
 2026-W29,GE,all,all,positive,1,0.19,537084.0,NA
 2026-W29,GL,all,all,positive,0,0.0,42451.0,NA
@@ -10018,14 +10018,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W29,ZH,all,all,positive,2,0.12,1632918.0,NA
 2026-W29,unknown,all,all,positive,0,,,NA
 2026-W29,CH,all,all,positive,11,0.12,9127125.0,stagnant
-2026-W29,CHFL,all,all,positive,11,0.12,9127125.0,stagnant
+2026-W29,CHFL,all,all,positive,11,0.12,9168011.0,stagnant
 2026-W30,AG,all,all,positive,5,0.67,743768.0,NA
 2026-W30,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W30,AR,all,all,positive,0,0.0,57221.0,NA
 2026-W30,BE,all,all,positive,2,0.19,1076127.0,NA
 2026-W30,BL,all,all,positive,1,0.33,303872.0,NA
 2026-W30,BS,all,all,positive,0,0.0,204157.0,NA
-2026-W30,FL,all,all,positive,0,,,stagnant
+2026-W30,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W30,FR,all,all,positive,0,0.0,350918.0,NA
 2026-W30,GE,all,all,positive,4,0.74,537084.0,NA
 2026-W30,GL,all,all,positive,0,0.0,42451.0,NA
@@ -10048,14 +10048,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W30,ZH,all,all,positive,0,0.0,1632918.0,NA
 2026-W30,unknown,all,all,positive,0,,,NA
 2026-W30,CH,all,all,positive,18,0.2,9127125.0,stagnant
-2026-W30,CHFL,all,all,positive,18,0.2,9127125.0,stagnant
+2026-W30,CHFL,all,all,positive,18,0.2,9168011.0,stagnant
 2026-W31,AG,all,all,positive,2,0.27,743768.0,NA
 2026-W31,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W31,AR,all,all,positive,0,0.0,57221.0,NA
 2026-W31,BE,all,all,positive,1,0.09,1076127.0,NA
 2026-W31,BL,all,all,positive,3,0.99,303872.0,NA
 2026-W31,BS,all,all,positive,0,0.0,204157.0,NA
-2026-W31,FL,all,all,positive,0,,,stagnant
+2026-W31,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W31,FR,all,all,positive,0,0.0,350918.0,NA
 2026-W31,GE,all,all,positive,3,0.56,537084.0,NA
 2026-W31,GL,all,all,positive,0,0.0,42451.0,NA
@@ -10078,14 +10078,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W31,ZH,all,all,positive,0,0.0,1632918.0,NA
 2026-W31,unknown,all,all,positive,0,,,NA
 2026-W31,CH,all,all,positive,16,0.18,9127125.0,stagnant
-2026-W31,CHFL,all,all,positive,16,0.18,9127125.0,stagnant
+2026-W31,CHFL,all,all,positive,16,0.17,9168011.0,stagnant
 2026-W32,AG,all,all,positive,0,0.0,743768.0,NA
 2026-W32,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W32,AR,all,all,positive,0,0.0,57221.0,NA
 2026-W32,BE,all,all,positive,0,0.0,1076127.0,NA
 2026-W32,BL,all,all,positive,1,0.33,303872.0,NA
 2026-W32,BS,all,all,positive,1,0.49,204157.0,NA
-2026-W32,FL,all,all,positive,0,,,stagnant
+2026-W32,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W32,FR,all,all,positive,0,0.0,350918.0,NA
 2026-W32,GE,all,all,positive,10,1.86,537084.0,NA
 2026-W32,GL,all,all,positive,0,0.0,42451.0,NA
@@ -10108,14 +10108,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W32,ZH,all,all,positive,3,0.18,1632918.0,NA
 2026-W32,unknown,all,all,positive,0,,,NA
 2026-W32,CH,all,all,positive,31,0.34,9127125.0,rising
-2026-W32,CHFL,all,all,positive,31,0.34,9127125.0,rising
+2026-W32,CHFL,all,all,positive,31,0.34,9168011.0,rising
 2026-W33,AG,all,all,positive,5,0.67,743768.0,NA
 2026-W33,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W33,AR,all,all,positive,0,0.0,57221.0,NA
 2026-W33,BE,all,all,positive,3,0.28,1076127.0,NA
 2026-W33,BL,all,all,positive,0,0.0,303872.0,NA
 2026-W33,BS,all,all,positive,4,1.96,204157.0,NA
-2026-W33,FL,all,all,positive,0,,,stagnant
+2026-W33,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W33,FR,all,all,positive,0,0.0,350918.0,NA
 2026-W33,GE,all,all,positive,2,0.37,537084.0,NA
 2026-W33,GL,all,all,positive,0,0.0,42451.0,NA
@@ -10138,14 +10138,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W33,ZH,all,all,positive,3,0.18,1632918.0,NA
 2026-W33,unknown,all,all,positive,0,,,NA
 2026-W33,CH,all,all,positive,26,0.28,9127125.0,rising
-2026-W33,CHFL,all,all,positive,26,0.28,9127125.0,rising
+2026-W33,CHFL,all,all,positive,26,0.28,9168011.0,rising
 2026-W34,AG,all,all,positive,2,0.27,743768.0,NA
 2026-W34,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W34,AR,all,all,positive,0,0.0,57221.0,NA
 2026-W34,BE,all,all,positive,2,0.19,1076127.0,NA
 2026-W34,BL,all,all,positive,1,0.33,303872.0,NA
 2026-W34,BS,all,all,positive,2,0.98,204157.0,NA
-2026-W34,FL,all,all,positive,0,,,stagnant
+2026-W34,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W34,FR,all,all,positive,0,0.0,350918.0,NA
 2026-W34,GE,all,all,positive,4,0.74,537084.0,NA
 2026-W34,GL,all,all,positive,0,0.0,42451.0,NA
@@ -10168,14 +10168,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W34,ZH,all,all,positive,7,0.43,1632918.0,NA
 2026-W34,unknown,all,all,positive,0,,,NA
 2026-W34,CH,all,all,positive,28,0.31,9127125.0,stagnant
-2026-W34,CHFL,all,all,positive,28,0.31,9127125.0,stagnant
+2026-W34,CHFL,all,all,positive,28,0.31,9168011.0,stagnant
 2026-W35,AG,all,all,positive,1,0.13,743768.0,NA
 2026-W35,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W35,AR,all,all,positive,0,0.0,57221.0,NA
 2026-W35,BE,all,all,positive,2,0.19,1076127.0,NA
 2026-W35,BL,all,all,positive,0,0.0,303872.0,NA
 2026-W35,BS,all,all,positive,2,0.98,204157.0,NA
-2026-W35,FL,all,all,positive,0,,,stagnant
+2026-W35,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W35,FR,all,all,positive,0,0.0,350918.0,NA
 2026-W35,GE,all,all,positive,2,0.37,537084.0,NA
 2026-W35,GL,all,all,positive,0,0.0,42451.0,NA
@@ -10198,14 +10198,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W35,ZH,all,all,positive,6,0.37,1632918.0,NA
 2026-W35,unknown,all,all,positive,0,,,NA
 2026-W35,CH,all,all,positive,23,0.25,9127125.0,stagnant
-2026-W35,CHFL,all,all,positive,23,0.25,9127125.0,stagnant
+2026-W35,CHFL,all,all,positive,23,0.25,9168011.0,stagnant
 2026-W36,AG,all,all,positive,1,0.13,743768.0,NA
 2026-W36,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W36,AR,all,all,positive,0,0.0,57221.0,NA
 2026-W36,BE,all,all,positive,6,0.56,1076127.0,NA
 2026-W36,BL,all,all,positive,3,0.99,303872.0,NA
 2026-W36,BS,all,all,positive,1,0.49,204157.0,NA
-2026-W36,FL,all,all,positive,0,,,stagnant
+2026-W36,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W36,FR,all,all,positive,0,0.0,350918.0,NA
 2026-W36,GE,all,all,positive,4,0.74,537084.0,NA
 2026-W36,GL,all,all,positive,0,0.0,42451.0,NA
@@ -10228,14 +10228,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W36,ZH,all,all,positive,7,0.43,1632918.0,NA
 2026-W36,unknown,all,all,positive,0,,,NA
 2026-W36,CH,all,all,positive,36,0.39,9127125.0,stagnant
-2026-W36,CHFL,all,all,positive,36,0.39,9127125.0,stagnant
+2026-W36,CHFL,all,all,positive,36,0.39,9168011.0,stagnant
 2026-W37,AG,all,all,positive,0,0.0,743768.0,NA
 2026-W37,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W37,AR,all,all,positive,0,0.0,57221.0,NA
 2026-W37,BE,all,all,positive,1,0.09,1076127.0,NA
 2026-W37,BL,all,all,positive,1,0.33,303872.0,NA
 2026-W37,BS,all,all,positive,2,0.98,204157.0,NA
-2026-W37,FL,all,all,positive,0,,,stagnant
+2026-W37,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W37,FR,all,all,positive,2,0.57,350918.0,NA
 2026-W37,GE,all,all,positive,6,1.12,537084.0,NA
 2026-W37,GL,all,all,positive,0,0.0,42451.0,NA
@@ -10258,14 +10258,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W37,ZH,all,all,positive,3,0.18,1632918.0,NA
 2026-W37,unknown,all,all,positive,0,,,NA
 2026-W37,CH,all,all,positive,38,0.42,9127125.0,stagnant
-2026-W37,CHFL,all,all,positive,38,0.42,9127125.0,stagnant
+2026-W37,CHFL,all,all,positive,38,0.41,9168011.0,stagnant
 2026-W38,AG,all,all,positive,2,0.27,743768.0,NA
 2026-W38,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W38,AR,all,all,positive,0,0.0,57221.0,NA
 2026-W38,BE,all,all,positive,3,0.28,1076127.0,NA
 2026-W38,BL,all,all,positive,2,0.66,303872.0,NA
 2026-W38,BS,all,all,positive,2,0.98,204157.0,NA
-2026-W38,FL,all,all,positive,0,,,stagnant
+2026-W38,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W38,FR,all,all,positive,1,0.28,350918.0,NA
 2026-W38,GE,all,all,positive,14,2.61,537084.0,NA
 2026-W38,GL,all,all,positive,0,0.0,42451.0,NA
@@ -10288,14 +10288,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W38,ZH,all,all,positive,5,0.31,1632918.0,NA
 2026-W38,unknown,all,all,positive,0,,,NA
 2026-W38,CH,all,all,positive,79,0.87,9127125.0,rising
-2026-W38,CHFL,all,all,positive,79,0.87,9127125.0,rising
+2026-W38,CHFL,all,all,positive,79,0.86,9168011.0,rising
 2026-W39,AG,all,all,positive,6,0.81,743768.0,NA
 2026-W39,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W39,AR,all,all,positive,0,0.0,57221.0,NA
 2026-W39,BE,all,all,positive,11,1.02,1076127.0,NA
 2026-W39,BL,all,all,positive,3,0.99,303872.0,NA
 2026-W39,BS,all,all,positive,3,1.47,204157.0,NA
-2026-W39,FL,all,all,positive,0,,,stagnant
+2026-W39,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W39,FR,all,all,positive,1,0.28,350918.0,NA
 2026-W39,GE,all,all,positive,32,5.96,537084.0,NA
 2026-W39,GL,all,all,positive,0,0.0,42451.0,NA
@@ -10318,14 +10318,14 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W39,ZH,all,all,positive,12,0.73,1632918.0,NA
 2026-W39,unknown,all,all,positive,0,,,NA
 2026-W39,CH,all,all,positive,124,1.36,9127125.0,rising
-2026-W39,CHFL,all,all,positive,124,1.36,9127125.0,rising
+2026-W39,CHFL,all,all,positive,124,1.35,9168011.0,rising
 2026-W40,AG,all,all,positive,2,0.27,743768.0,NA
 2026-W40,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W40,AR,all,all,positive,0,0.0,57221.0,NA
 2026-W40,BE,all,all,positive,14,1.3,1076127.0,NA
 2026-W40,BL,all,all,positive,8,2.63,303872.0,NA
 2026-W40,BS,all,all,positive,4,1.96,204157.0,NA
-2026-W40,FL,all,all,positive,0,,,stagnant
+2026-W40,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W40,FR,all,all,positive,0,0.0,350918.0,NA
 2026-W40,GE,all,all,positive,20,3.72,537084.0,NA
 2026-W40,GL,all,all,positive,0,0.0,42451.0,NA
@@ -10348,16 +10348,16 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W40,ZH,all,all,positive,19,1.16,1632918.0,NA
 2026-W40,unknown,all,all,positive,0,,,NA
 2026-W40,CH,all,all,positive,140,1.53,9127125.0,rising
-2026-W40,CHFL,all,all,positive,140,1.53,9127125.0,rising
+2026-W40,CHFL,all,all,positive,140,1.53,9168011.0,rising
 2026-W41,AG,all,all,positive,9,1.21,743768.0,NA
 2026-W41,AI,all,all,positive,0,0.0,16890.0,NA
 2026-W41,AR,all,all,positive,0,0.0,57221.0,NA
 2026-W41,BE,all,all,positive,17,1.58,1076127.0,NA
 2026-W41,BL,all,all,positive,5,1.65,303872.0,NA
 2026-W41,BS,all,all,positive,11,5.39,204157.0,NA
-2026-W41,FL,all,all,positive,0,,,stagnant
+2026-W41,FL,all,all,positive,0,0.0,40886.0,stagnant
 2026-W41,FR,all,all,positive,0,0.0,350918.0,NA
-2026-W41,GE,all,all,positive,5,0.93,537084.0,NA
+2026-W41,GE,all,all,positive,11,2.05,537084.0,NA
 2026-W41,GL,all,all,positive,0,0.0,42451.0,NA
 2026-W41,GR,all,all,positive,3,1.45,207400.0,NA
 2026-W41,JU,all,all,positive,2,2.66,75178.0,NA
@@ -10370,15 +10370,195 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2026-W41,SO,all,all,positive,2,0.69,291583.0,NA
 2026-W41,SZ,all,all,positive,1,0.59,170072.0,NA
 2026-W41,TG,all,all,positive,0,0.0,302806.0,NA
-2026-W41,TI,all,all,positive,7,1.95,359783.0,NA
+2026-W41,TI,all,all,positive,8,2.22,359783.0,NA
 2026-W41,UR,all,all,positive,2,5.18,38581.0,NA
 2026-W41,VD,all,all,positive,26,3.01,863650.0,NA
 2026-W41,VS,all,all,positive,8,2.13,376113.0,NA
 2026-W41,ZG,all,all,positive,0,0.0,135018.0,NA
 2026-W41,ZH,all,all,positive,16,0.98,1632918.0,NA
 2026-W41,unknown,all,all,positive,0,,,NA
-2026-W41,CH,all,all,positive,130,1.42,9127125.0,rising
-2026-W41,CHFL,all,all,positive,130,1.42,9127125.0,rising
+2026-W41,CH,all,all,positive,137,1.5,9127125.0,rising
+2026-W41,CHFL,all,all,positive,137,1.49,9168011.0,rising
+2026-W42,AG,all,all,positive,11,1.48,743768.0,NA
+2026-W42,AI,all,all,positive,0,0.0,16890.0,NA
+2026-W42,AR,all,all,positive,0,0.0,57221.0,NA
+2026-W42,BE,all,all,positive,24,2.23,1076127.0,NA
+2026-W42,BL,all,all,positive,8,2.63,303872.0,NA
+2026-W42,BS,all,all,positive,11,5.39,204157.0,NA
+2026-W42,FL,all,all,positive,0,0.0,40886.0,stagnant
+2026-W42,FR,all,all,positive,4,1.14,350918.0,NA
+2026-W42,GE,all,all,positive,20,3.72,537084.0,NA
+2026-W42,GL,all,all,positive,0,0.0,42451.0,NA
+2026-W42,GR,all,all,positive,4,1.93,207400.0,NA
+2026-W42,JU,all,all,positive,2,2.66,75178.0,NA
+2026-W42,LU,all,all,positive,3,0.68,441500.0,NA
+2026-W42,NE,all,all,positive,14,7.76,180365.0,NA
+2026-W42,NW,all,all,positive,0,0.0,45664.0,NA
+2026-W42,OW,all,all,positive,0,0.0,39879.0,NA
+2026-W42,SG,all,all,positive,3,0.55,544040.0,NA
+2026-W42,SH,all,all,positive,0,0.0,90087.0,NA
+2026-W42,SO,all,all,positive,4,1.37,291583.0,NA
+2026-W42,SZ,all,all,positive,2,1.18,170072.0,NA
+2026-W42,TG,all,all,positive,0,0.0,302806.0,NA
+2026-W42,TI,all,all,positive,6,1.67,359783.0,NA
+2026-W42,UR,all,all,positive,1,2.59,38581.0,NA
+2026-W42,VD,all,all,positive,31,3.59,863650.0,NA
+2026-W42,VS,all,all,positive,10,2.66,376113.0,NA
+2026-W42,ZG,all,all,positive,0,0.0,135018.0,NA
+2026-W42,ZH,all,all,positive,24,1.47,1632918.0,NA
+2026-W42,unknown,all,all,positive,0,,,NA
+2026-W42,CH,all,all,positive,182,1.99,9127125.0,rising
+2026-W42,CHFL,all,all,positive,182,1.99,9168011.0,rising
+2026-W43,AG,all,all,positive,9,1.21,743768.0,NA
+2026-W43,AI,all,all,positive,0,0.0,16890.0,NA
+2026-W43,AR,all,all,positive,2,3.5,57221.0,NA
+2026-W43,BE,all,all,positive,24,2.23,1076127.0,NA
+2026-W43,BL,all,all,positive,8,2.63,303872.0,NA
+2026-W43,BS,all,all,positive,6,2.94,204157.0,NA
+2026-W43,FL,all,all,positive,0,0.0,40886.0,stagnant
+2026-W43,FR,all,all,positive,4,1.14,350918.0,NA
+2026-W43,GE,all,all,positive,34,6.33,537084.0,NA
+2026-W43,GL,all,all,positive,0,0.0,42451.0,NA
+2026-W43,GR,all,all,positive,2,0.96,207400.0,NA
+2026-W43,JU,all,all,positive,6,7.98,75178.0,NA
+2026-W43,LU,all,all,positive,4,0.91,441500.0,NA
+2026-W43,NE,all,all,positive,19,10.53,180365.0,NA
+2026-W43,NW,all,all,positive,0,0.0,45664.0,NA
+2026-W43,OW,all,all,positive,0,0.0,39879.0,NA
+2026-W43,SG,all,all,positive,2,0.37,544040.0,NA
+2026-W43,SH,all,all,positive,0,0.0,90087.0,NA
+2026-W43,SO,all,all,positive,5,1.71,291583.0,NA
+2026-W43,SZ,all,all,positive,1,0.59,170072.0,NA
+2026-W43,TG,all,all,positive,3,0.99,302806.0,NA
+2026-W43,TI,all,all,positive,3,0.83,359783.0,NA
+2026-W43,UR,all,all,positive,2,5.18,38581.0,NA
+2026-W43,VD,all,all,positive,28,3.24,863650.0,NA
+2026-W43,VS,all,all,positive,19,5.05,376113.0,NA
+2026-W43,ZG,all,all,positive,1,0.74,135018.0,NA
+2026-W43,ZH,all,all,positive,35,2.14,1632918.0,NA
+2026-W43,unknown,all,all,positive,0,,,NA
+2026-W43,CH,all,all,positive,217,2.38,9127125.0,rising
+2026-W43,CHFL,all,all,positive,217,2.37,9168011.0,rising
+2026-W44,AG,all,all,positive,11,1.48,743768.0,NA
+2026-W44,AI,all,all,positive,0,0.0,16890.0,NA
+2026-W44,AR,all,all,positive,0,0.0,57221.0,NA
+2026-W44,BE,all,all,positive,30,2.79,1076127.0,NA
+2026-W44,BL,all,all,positive,5,1.65,303872.0,NA
+2026-W44,BS,all,all,positive,9,4.41,204157.0,NA
+2026-W44,FL,all,all,positive,0,0.0,40886.0,stagnant
+2026-W44,FR,all,all,positive,7,1.99,350918.0,NA
+2026-W44,GE,all,all,positive,31,5.77,537084.0,NA
+2026-W44,GL,all,all,positive,0,0.0,42451.0,NA
+2026-W44,GR,all,all,positive,1,0.48,207400.0,NA
+2026-W44,JU,all,all,positive,6,7.98,75178.0,NA
+2026-W44,LU,all,all,positive,8,1.81,441500.0,NA
+2026-W44,NE,all,all,positive,22,12.2,180365.0,NA
+2026-W44,NW,all,all,positive,0,0.0,45664.0,NA
+2026-W44,OW,all,all,positive,0,0.0,39879.0,NA
+2026-W44,SG,all,all,positive,2,0.37,544040.0,NA
+2026-W44,SH,all,all,positive,1,1.11,90087.0,NA
+2026-W44,SO,all,all,positive,13,4.46,291583.0,NA
+2026-W44,SZ,all,all,positive,4,2.35,170072.0,NA
+2026-W44,TG,all,all,positive,4,1.32,302806.0,NA
+2026-W44,TI,all,all,positive,9,2.5,359783.0,NA
+2026-W44,UR,all,all,positive,2,5.18,38581.0,NA
+2026-W44,VD,all,all,positive,61,7.06,863650.0,NA
+2026-W44,VS,all,all,positive,27,7.18,376113.0,NA
+2026-W44,ZG,all,all,positive,1,0.74,135018.0,NA
+2026-W44,ZH,all,all,positive,31,1.9,1632918.0,NA
+2026-W44,unknown,all,all,positive,0,,,NA
+2026-W44,CH,all,all,positive,285,3.12,9127125.0,rising
+2026-W44,CHFL,all,all,positive,285,3.11,9168011.0,rising
+2026-W45,AG,all,all,positive,24,3.23,743768.0,NA
+2026-W45,AI,all,all,positive,0,0.0,16890.0,NA
+2026-W45,AR,all,all,positive,0,0.0,57221.0,NA
+2026-W45,BE,all,all,positive,36,3.35,1076127.0,NA
+2026-W45,BL,all,all,positive,19,6.25,303872.0,NA
+2026-W45,BS,all,all,positive,13,6.37,204157.0,NA
+2026-W45,FL,all,all,positive,0,0.0,40886.0,stagnant
+2026-W45,FR,all,all,positive,10,2.85,350918.0,NA
+2026-W45,GE,all,all,positive,41,7.63,537084.0,NA
+2026-W45,GL,all,all,positive,4,9.42,42451.0,NA
+2026-W45,GR,all,all,positive,7,3.38,207400.0,NA
+2026-W45,JU,all,all,positive,7,9.31,75178.0,NA
+2026-W45,LU,all,all,positive,13,2.94,441500.0,NA
+2026-W45,NE,all,all,positive,23,12.75,180365.0,NA
+2026-W45,NW,all,all,positive,1,2.19,45664.0,NA
+2026-W45,OW,all,all,positive,0,0.0,39879.0,NA
+2026-W45,SG,all,all,positive,11,2.02,544040.0,NA
+2026-W45,SH,all,all,positive,3,3.33,90087.0,NA
+2026-W45,SO,all,all,positive,20,6.86,291583.0,NA
+2026-W45,SZ,all,all,positive,1,0.59,170072.0,NA
+2026-W45,TG,all,all,positive,8,2.64,302806.0,NA
+2026-W45,TI,all,all,positive,15,4.17,359783.0,NA
+2026-W45,UR,all,all,positive,0,0.0,38581.0,NA
+2026-W45,VD,all,all,positive,74,8.57,863650.0,NA
+2026-W45,VS,all,all,positive,37,9.84,376113.0,NA
+2026-W45,ZG,all,all,positive,3,2.22,135018.0,NA
+2026-W45,ZH,all,all,positive,47,2.88,1632918.0,NA
+2026-W45,unknown,all,all,positive,0,,,NA
+2026-W45,CH,all,all,positive,417,4.57,9127125.0,rising
+2026-W45,CHFL,all,all,positive,417,4.55,9168011.0,rising
+2026-W46,AG,all,all,positive,36,4.84,743768.0,NA
+2026-W46,AI,all,all,positive,0,0.0,16890.0,NA
+2026-W46,AR,all,all,positive,0,0.0,57221.0,NA
+2026-W46,BE,all,all,positive,62,5.76,1076127.0,NA
+2026-W46,BL,all,all,positive,25,8.23,303872.0,NA
+2026-W46,BS,all,all,positive,31,15.18,204157.0,NA
+2026-W46,FL,all,all,positive,2,4.89,40886.0,stagnant
+2026-W46,FR,all,all,positive,21,5.98,350918.0,NA
+2026-W46,GE,all,all,positive,48,8.94,537084.0,NA
+2026-W46,GL,all,all,positive,0,0.0,42451.0,NA
+2026-W46,GR,all,all,positive,12,5.79,207400.0,NA
+2026-W46,JU,all,all,positive,16,21.28,75178.0,NA
+2026-W46,LU,all,all,positive,17,3.85,441500.0,NA
+2026-W46,NE,all,all,positive,31,17.19,180365.0,NA
+2026-W46,NW,all,all,positive,1,2.19,45664.0,NA
+2026-W46,OW,all,all,positive,0,0.0,39879.0,NA
+2026-W46,SG,all,all,positive,15,2.76,544040.0,NA
+2026-W46,SH,all,all,positive,6,6.66,90087.0,NA
+2026-W46,SO,all,all,positive,12,4.12,291583.0,NA
+2026-W46,SZ,all,all,positive,3,1.76,170072.0,NA
+2026-W46,TG,all,all,positive,12,3.96,302806.0,NA
+2026-W46,TI,all,all,positive,25,6.95,359783.0,NA
+2026-W46,UR,all,all,positive,1,2.59,38581.0,NA
+2026-W46,VD,all,all,positive,102,11.81,863650.0,NA
+2026-W46,VS,all,all,positive,50,13.29,376113.0,NA
+2026-W46,ZG,all,all,positive,3,2.22,135018.0,NA
+2026-W46,ZH,all,all,positive,50,3.06,1632918.0,NA
+2026-W46,unknown,all,all,positive,0,,,NA
+2026-W46,CH,all,all,positive,579,6.34,9127125.0,rising
+2026-W46,CHFL,all,all,positive,581,6.34,9168011.0,rising
+2026-W47,AG,all,all,positive,30,4.03,743768.0,NA
+2026-W47,AI,all,all,positive,1,5.92,16890.0,NA
+2026-W47,AR,all,all,positive,3,5.24,57221.0,NA
+2026-W47,BE,all,all,positive,75,6.97,1076127.0,NA
+2026-W47,BL,all,all,positive,25,8.23,303872.0,NA
+2026-W47,BS,all,all,positive,24,11.76,204157.0,NA
+2026-W47,FL,all,all,positive,1,2.45,40886.0,stagnant
+2026-W47,FR,all,all,positive,21,5.98,350918.0,NA
+2026-W47,GE,all,all,positive,19,3.54,537084.0,NA
+2026-W47,GL,all,all,positive,1,2.36,42451.0,NA
+2026-W47,GR,all,all,positive,7,3.38,207400.0,NA
+2026-W47,JU,all,all,positive,11,14.63,75178.0,NA
+2026-W47,LU,all,all,positive,19,4.3,441500.0,NA
+2026-W47,NE,all,all,positive,30,16.63,180365.0,NA
+2026-W47,NW,all,all,positive,2,4.38,45664.0,NA
+2026-W47,OW,all,all,positive,2,5.02,39879.0,NA
+2026-W47,SG,all,all,positive,20,3.68,544040.0,NA
+2026-W47,SH,all,all,positive,6,6.66,90087.0,NA
+2026-W47,SO,all,all,positive,16,5.49,291583.0,NA
+2026-W47,SZ,all,all,positive,4,2.35,170072.0,NA
+2026-W47,TG,all,all,positive,13,4.29,302806.0,NA
+2026-W47,TI,all,all,positive,34,9.45,359783.0,NA
+2026-W47,UR,all,all,positive,1,2.59,38581.0,NA
+2026-W47,VD,all,all,positive,131,15.17,863650.0,NA
+2026-W47,VS,all,all,positive,51,13.56,376113.0,NA
+2026-W47,ZG,all,all,positive,8,5.93,135018.0,NA
+2026-W47,ZH,all,all,positive,58,3.55,1632918.0,NA
+2026-W47,unknown,all,all,positive,0,,,NA
+2026-W47,CH,all,all,positive,612,6.71,9127125.0,rising
+2026-W47,CHFL,all,all,positive,613,6.69,9168011.0,rising
 2020-W09,CHFL,0 - 4,all,positive,2,0.46,439015.0,NA
 2020-W09,CHFL,5 - 14,all,positive,0,0.0,872951.0,NA
 2020-W09,CHFL,15 - 29,all,positive,17,1.16,1464613.0,NA
@@ -11897,564 +12077,600 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2024-W52,CHFL,30 - 64,all,positive,108,2.42,4466766.0,NA
 2024-W52,CHFL,65+,all,positive,383,21.54,1777708.0,NA
 2024-W52,CHFL,unknown,all,positive,0,,,NA
-2025-W01,CHFL,0 - 4,all,positive,24,5.8,414051.0,NA
-2025-W01,CHFL,5 - 14,all,positive,8,0.86,926007.0,NA
-2025-W01,CHFL,15 - 29,all,positive,14,0.93,1502956.0,NA
-2025-W01,CHFL,30 - 64,all,positive,85,1.9,4473463.0,NA
-2025-W01,CHFL,65+,all,positive,357,19.72,1810648.0,NA
+2025-W01,CHFL,0 - 4,all,positive,24,5.77,415931.0,NA
+2025-W01,CHFL,5 - 14,all,positive,8,0.86,929927.0,NA
+2025-W01,CHFL,15 - 29,all,positive,14,0.93,1509433.0,NA
+2025-W01,CHFL,30 - 64,all,positive,85,1.89,4493617.0,NA
+2025-W01,CHFL,65+,all,positive,357,19.63,1819103.0,NA
 2025-W01,CHFL,unknown,all,positive,1,,,NA
-2025-W02,CHFL,0 - 4,all,positive,19,4.59,414051.0,NA
-2025-W02,CHFL,5 - 14,all,positive,5,0.54,926007.0,NA
-2025-W02,CHFL,15 - 29,all,positive,15,1.0,1502956.0,NA
-2025-W02,CHFL,30 - 64,all,positive,83,1.86,4473463.0,NA
-2025-W02,CHFL,65+,all,positive,287,15.85,1810648.0,NA
+2025-W02,CHFL,0 - 4,all,positive,19,4.57,415931.0,NA
+2025-W02,CHFL,5 - 14,all,positive,5,0.54,929927.0,NA
+2025-W02,CHFL,15 - 29,all,positive,15,0.99,1509433.0,NA
+2025-W02,CHFL,30 - 64,all,positive,83,1.85,4493617.0,NA
+2025-W02,CHFL,65+,all,positive,287,15.78,1819103.0,NA
 2025-W02,CHFL,unknown,all,positive,0,,,NA
-2025-W03,CHFL,0 - 4,all,positive,17,4.11,414051.0,NA
-2025-W03,CHFL,5 - 14,all,positive,7,0.76,926007.0,NA
-2025-W03,CHFL,15 - 29,all,positive,12,0.8,1502956.0,NA
-2025-W03,CHFL,30 - 64,all,positive,54,1.21,4473463.0,NA
-2025-W03,CHFL,65+,all,positive,198,10.94,1810648.0,NA
+2025-W03,CHFL,0 - 4,all,positive,17,4.09,415931.0,NA
+2025-W03,CHFL,5 - 14,all,positive,7,0.75,929927.0,NA
+2025-W03,CHFL,15 - 29,all,positive,12,0.8,1509433.0,NA
+2025-W03,CHFL,30 - 64,all,positive,54,1.2,4493617.0,NA
+2025-W03,CHFL,65+,all,positive,198,10.88,1819103.0,NA
 2025-W03,CHFL,unknown,all,positive,0,,,NA
-2025-W04,CHFL,0 - 4,all,positive,23,5.55,414051.0,NA
-2025-W04,CHFL,5 - 14,all,positive,7,0.76,926007.0,NA
-2025-W04,CHFL,15 - 29,all,positive,11,0.73,1502956.0,NA
-2025-W04,CHFL,30 - 64,all,positive,59,1.32,4473463.0,NA
-2025-W04,CHFL,65+,all,positive,153,8.45,1810648.0,NA
+2025-W04,CHFL,0 - 4,all,positive,23,5.53,415931.0,NA
+2025-W04,CHFL,5 - 14,all,positive,7,0.75,929927.0,NA
+2025-W04,CHFL,15 - 29,all,positive,11,0.73,1509433.0,NA
+2025-W04,CHFL,30 - 64,all,positive,59,1.31,4493617.0,NA
+2025-W04,CHFL,65+,all,positive,153,8.41,1819103.0,NA
 2025-W04,CHFL,unknown,all,positive,0,,,NA
-2025-W05,CHFL,0 - 4,all,positive,19,4.59,414051.0,NA
-2025-W05,CHFL,5 - 14,all,positive,6,0.65,926007.0,NA
-2025-W05,CHFL,15 - 29,all,positive,10,0.67,1502956.0,NA
-2025-W05,CHFL,30 - 64,all,positive,43,0.96,4473463.0,NA
-2025-W05,CHFL,65+,all,positive,131,7.23,1810648.0,NA
+2025-W05,CHFL,0 - 4,all,positive,19,4.57,415931.0,NA
+2025-W05,CHFL,5 - 14,all,positive,6,0.65,929927.0,NA
+2025-W05,CHFL,15 - 29,all,positive,10,0.66,1509433.0,NA
+2025-W05,CHFL,30 - 64,all,positive,43,0.96,4493617.0,NA
+2025-W05,CHFL,65+,all,positive,131,7.2,1819103.0,NA
 2025-W05,CHFL,unknown,all,positive,0,,,NA
-2025-W06,CHFL,0 - 4,all,positive,17,4.11,414051.0,NA
-2025-W06,CHFL,5 - 14,all,positive,9,0.97,926007.0,NA
-2025-W06,CHFL,15 - 29,all,positive,8,0.53,1502956.0,NA
-2025-W06,CHFL,30 - 64,all,positive,36,0.8,4473463.0,NA
-2025-W06,CHFL,65+,all,positive,90,4.97,1810648.0,NA
+2025-W06,CHFL,0 - 4,all,positive,17,4.09,415931.0,NA
+2025-W06,CHFL,5 - 14,all,positive,9,0.97,929927.0,NA
+2025-W06,CHFL,15 - 29,all,positive,8,0.53,1509433.0,NA
+2025-W06,CHFL,30 - 64,all,positive,36,0.8,4493617.0,NA
+2025-W06,CHFL,65+,all,positive,90,4.95,1819103.0,NA
 2025-W06,CHFL,unknown,all,positive,3,,,NA
-2025-W07,CHFL,0 - 4,all,positive,10,2.42,414051.0,NA
-2025-W07,CHFL,5 - 14,all,positive,2,0.22,926007.0,NA
-2025-W07,CHFL,15 - 29,all,positive,7,0.47,1502956.0,NA
-2025-W07,CHFL,30 - 64,all,positive,35,0.78,4473463.0,NA
-2025-W07,CHFL,65+,all,positive,90,4.97,1810648.0,NA
+2025-W07,CHFL,0 - 4,all,positive,10,2.4,415931.0,NA
+2025-W07,CHFL,5 - 14,all,positive,2,0.22,929927.0,NA
+2025-W07,CHFL,15 - 29,all,positive,7,0.46,1509433.0,NA
+2025-W07,CHFL,30 - 64,all,positive,35,0.78,4493617.0,NA
+2025-W07,CHFL,65+,all,positive,90,4.95,1819103.0,NA
 2025-W07,CHFL,unknown,all,positive,0,,,NA
-2025-W08,CHFL,0 - 4,all,positive,6,1.45,414051.0,NA
-2025-W08,CHFL,5 - 14,all,positive,1,0.11,926007.0,NA
-2025-W08,CHFL,15 - 29,all,positive,5,0.33,1502956.0,NA
-2025-W08,CHFL,30 - 64,all,positive,28,0.63,4473463.0,NA
-2025-W08,CHFL,65+,all,positive,76,4.2,1810648.0,NA
+2025-W08,CHFL,0 - 4,all,positive,6,1.44,415931.0,NA
+2025-W08,CHFL,5 - 14,all,positive,1,0.11,929927.0,NA
+2025-W08,CHFL,15 - 29,all,positive,5,0.33,1509433.0,NA
+2025-W08,CHFL,30 - 64,all,positive,28,0.62,4493617.0,NA
+2025-W08,CHFL,65+,all,positive,76,4.18,1819103.0,NA
 2025-W08,CHFL,unknown,all,positive,0,,,NA
-2025-W09,CHFL,0 - 4,all,positive,8,1.93,414051.0,NA
-2025-W09,CHFL,5 - 14,all,positive,2,0.22,926007.0,NA
-2025-W09,CHFL,15 - 29,all,positive,8,0.53,1502956.0,NA
-2025-W09,CHFL,30 - 64,all,positive,28,0.63,4473463.0,NA
-2025-W09,CHFL,65+,all,positive,74,4.09,1810648.0,NA
+2025-W09,CHFL,0 - 4,all,positive,8,1.92,415931.0,NA
+2025-W09,CHFL,5 - 14,all,positive,2,0.22,929927.0,NA
+2025-W09,CHFL,15 - 29,all,positive,8,0.53,1509433.0,NA
+2025-W09,CHFL,30 - 64,all,positive,28,0.62,4493617.0,NA
+2025-W09,CHFL,65+,all,positive,74,4.07,1819103.0,NA
 2025-W09,CHFL,unknown,all,positive,0,,,NA
-2025-W10,CHFL,0 - 4,all,positive,5,1.21,414051.0,NA
-2025-W10,CHFL,5 - 14,all,positive,3,0.32,926007.0,NA
-2025-W10,CHFL,15 - 29,all,positive,5,0.33,1502956.0,NA
-2025-W10,CHFL,30 - 64,all,positive,16,0.36,4473463.0,NA
-2025-W10,CHFL,65+,all,positive,61,3.37,1810648.0,NA
+2025-W10,CHFL,0 - 4,all,positive,5,1.2,415931.0,NA
+2025-W10,CHFL,5 - 14,all,positive,3,0.32,929927.0,NA
+2025-W10,CHFL,15 - 29,all,positive,5,0.33,1509433.0,NA
+2025-W10,CHFL,30 - 64,all,positive,16,0.36,4493617.0,NA
+2025-W10,CHFL,65+,all,positive,61,3.35,1819103.0,NA
 2025-W10,CHFL,unknown,all,positive,0,,,NA
-2025-W11,CHFL,0 - 4,all,positive,4,0.97,414051.0,NA
-2025-W11,CHFL,5 - 14,all,positive,1,0.11,926007.0,NA
-2025-W11,CHFL,15 - 29,all,positive,4,0.27,1502956.0,NA
-2025-W11,CHFL,30 - 64,all,positive,24,0.54,4473463.0,NA
-2025-W11,CHFL,65+,all,positive,59,3.26,1810648.0,NA
+2025-W11,CHFL,0 - 4,all,positive,4,0.96,415931.0,NA
+2025-W11,CHFL,5 - 14,all,positive,1,0.11,929927.0,NA
+2025-W11,CHFL,15 - 29,all,positive,4,0.27,1509433.0,NA
+2025-W11,CHFL,30 - 64,all,positive,24,0.53,4493617.0,NA
+2025-W11,CHFL,65+,all,positive,59,3.24,1819103.0,NA
 2025-W11,CHFL,unknown,all,positive,1,,,NA
-2025-W12,CHFL,0 - 4,all,positive,6,1.45,414051.0,NA
-2025-W12,CHFL,5 - 14,all,positive,1,0.11,926007.0,NA
-2025-W12,CHFL,15 - 29,all,positive,2,0.13,1502956.0,NA
-2025-W12,CHFL,30 - 64,all,positive,26,0.58,4473463.0,NA
-2025-W12,CHFL,65+,all,positive,66,3.65,1810648.0,NA
+2025-W12,CHFL,0 - 4,all,positive,6,1.44,415931.0,NA
+2025-W12,CHFL,5 - 14,all,positive,1,0.11,929927.0,NA
+2025-W12,CHFL,15 - 29,all,positive,2,0.13,1509433.0,NA
+2025-W12,CHFL,30 - 64,all,positive,26,0.58,4493617.0,NA
+2025-W12,CHFL,65+,all,positive,66,3.63,1819103.0,NA
 2025-W12,CHFL,unknown,all,positive,0,,,NA
-2025-W13,CHFL,0 - 4,all,positive,8,1.93,414051.0,NA
-2025-W13,CHFL,5 - 14,all,positive,2,0.22,926007.0,NA
-2025-W13,CHFL,15 - 29,all,positive,2,0.13,1502956.0,NA
-2025-W13,CHFL,30 - 64,all,positive,28,0.63,4473463.0,NA
-2025-W13,CHFL,65+,all,positive,53,2.93,1810648.0,NA
+2025-W13,CHFL,0 - 4,all,positive,8,1.92,415931.0,NA
+2025-W13,CHFL,5 - 14,all,positive,2,0.22,929927.0,NA
+2025-W13,CHFL,15 - 29,all,positive,2,0.13,1509433.0,NA
+2025-W13,CHFL,30 - 64,all,positive,28,0.62,4493617.0,NA
+2025-W13,CHFL,65+,all,positive,53,2.91,1819103.0,NA
 2025-W13,CHFL,unknown,all,positive,0,,,NA
-2025-W14,CHFL,0 - 4,all,positive,4,0.97,414051.0,NA
-2025-W14,CHFL,5 - 14,all,positive,1,0.11,926007.0,NA
-2025-W14,CHFL,15 - 29,all,positive,3,0.2,1502956.0,NA
-2025-W14,CHFL,30 - 64,all,positive,22,0.49,4473463.0,NA
-2025-W14,CHFL,65+,all,positive,47,2.6,1810648.0,NA
+2025-W14,CHFL,0 - 4,all,positive,4,0.96,415931.0,NA
+2025-W14,CHFL,5 - 14,all,positive,1,0.11,929927.0,NA
+2025-W14,CHFL,15 - 29,all,positive,3,0.2,1509433.0,NA
+2025-W14,CHFL,30 - 64,all,positive,22,0.49,4493617.0,NA
+2025-W14,CHFL,65+,all,positive,47,2.58,1819103.0,NA
 2025-W14,CHFL,unknown,all,positive,0,,,NA
-2025-W15,CHFL,0 - 4,all,positive,6,1.45,414051.0,NA
-2025-W15,CHFL,5 - 14,all,positive,0,0.0,926007.0,NA
-2025-W15,CHFL,15 - 29,all,positive,2,0.13,1502956.0,NA
-2025-W15,CHFL,30 - 64,all,positive,18,0.4,4473463.0,NA
-2025-W15,CHFL,65+,all,positive,47,2.6,1810648.0,NA
+2025-W15,CHFL,0 - 4,all,positive,6,1.44,415931.0,NA
+2025-W15,CHFL,5 - 14,all,positive,0,0.0,929927.0,NA
+2025-W15,CHFL,15 - 29,all,positive,2,0.13,1509433.0,NA
+2025-W15,CHFL,30 - 64,all,positive,18,0.4,4493617.0,NA
+2025-W15,CHFL,65+,all,positive,47,2.58,1819103.0,NA
 2025-W15,CHFL,unknown,all,positive,0,,,NA
-2025-W16,CHFL,0 - 4,all,positive,7,1.69,414051.0,NA
-2025-W16,CHFL,5 - 14,all,positive,2,0.22,926007.0,NA
-2025-W16,CHFL,15 - 29,all,positive,3,0.2,1502956.0,NA
-2025-W16,CHFL,30 - 64,all,positive,11,0.25,4473463.0,NA
-2025-W16,CHFL,65+,all,positive,68,3.76,1810648.0,NA
+2025-W16,CHFL,0 - 4,all,positive,7,1.68,415931.0,NA
+2025-W16,CHFL,5 - 14,all,positive,2,0.22,929927.0,NA
+2025-W16,CHFL,15 - 29,all,positive,3,0.2,1509433.0,NA
+2025-W16,CHFL,30 - 64,all,positive,11,0.24,4493617.0,NA
+2025-W16,CHFL,65+,all,positive,68,3.74,1819103.0,NA
 2025-W16,CHFL,unknown,all,positive,0,,,NA
-2025-W17,CHFL,0 - 4,all,positive,5,1.21,414051.0,NA
-2025-W17,CHFL,5 - 14,all,positive,0,0.0,926007.0,NA
-2025-W17,CHFL,15 - 29,all,positive,1,0.07,1502956.0,NA
-2025-W17,CHFL,30 - 64,all,positive,8,0.18,4473463.0,NA
-2025-W17,CHFL,65+,all,positive,58,3.2,1810648.0,NA
+2025-W17,CHFL,0 - 4,all,positive,5,1.2,415931.0,NA
+2025-W17,CHFL,5 - 14,all,positive,0,0.0,929927.0,NA
+2025-W17,CHFL,15 - 29,all,positive,1,0.07,1509433.0,NA
+2025-W17,CHFL,30 - 64,all,positive,8,0.18,4493617.0,NA
+2025-W17,CHFL,65+,all,positive,58,3.19,1819103.0,NA
 2025-W17,CHFL,unknown,all,positive,0,,,NA
-2025-W18,CHFL,0 - 4,all,positive,3,0.72,414051.0,NA
-2025-W18,CHFL,5 - 14,all,positive,0,0.0,926007.0,NA
-2025-W18,CHFL,15 - 29,all,positive,4,0.27,1502956.0,NA
-2025-W18,CHFL,30 - 64,all,positive,17,0.38,4473463.0,NA
-2025-W18,CHFL,65+,all,positive,59,3.26,1810648.0,NA
+2025-W18,CHFL,0 - 4,all,positive,3,0.72,415931.0,NA
+2025-W18,CHFL,5 - 14,all,positive,0,0.0,929927.0,NA
+2025-W18,CHFL,15 - 29,all,positive,4,0.27,1509433.0,NA
+2025-W18,CHFL,30 - 64,all,positive,17,0.38,4493617.0,NA
+2025-W18,CHFL,65+,all,positive,59,3.24,1819103.0,NA
 2025-W18,CHFL,unknown,all,positive,0,,,NA
-2025-W19,CHFL,0 - 4,all,positive,5,1.21,414051.0,NA
-2025-W19,CHFL,5 - 14,all,positive,0,0.0,926007.0,NA
-2025-W19,CHFL,15 - 29,all,positive,7,0.47,1502956.0,NA
-2025-W19,CHFL,30 - 64,all,positive,22,0.49,4473463.0,NA
-2025-W19,CHFL,65+,all,positive,28,1.55,1810648.0,NA
+2025-W19,CHFL,0 - 4,all,positive,5,1.2,415931.0,NA
+2025-W19,CHFL,5 - 14,all,positive,0,0.0,929927.0,NA
+2025-W19,CHFL,15 - 29,all,positive,7,0.46,1509433.0,NA
+2025-W19,CHFL,30 - 64,all,positive,22,0.49,4493617.0,NA
+2025-W19,CHFL,65+,all,positive,28,1.54,1819103.0,NA
 2025-W19,CHFL,unknown,all,positive,0,,,NA
-2025-W20,CHFL,0 - 4,all,positive,1,0.24,414051.0,NA
-2025-W20,CHFL,5 - 14,all,positive,3,0.32,926007.0,NA
-2025-W20,CHFL,15 - 29,all,positive,3,0.2,1502956.0,NA
-2025-W20,CHFL,30 - 64,all,positive,20,0.45,4473463.0,NA
-2025-W20,CHFL,65+,all,positive,54,2.98,1810648.0,NA
+2025-W20,CHFL,0 - 4,all,positive,1,0.24,415931.0,NA
+2025-W20,CHFL,5 - 14,all,positive,3,0.32,929927.0,NA
+2025-W20,CHFL,15 - 29,all,positive,3,0.2,1509433.0,NA
+2025-W20,CHFL,30 - 64,all,positive,20,0.45,4493617.0,NA
+2025-W20,CHFL,65+,all,positive,54,2.97,1819103.0,NA
 2025-W20,CHFL,unknown,all,positive,0,,,NA
-2025-W21,CHFL,0 - 4,all,positive,9,2.17,414051.0,NA
-2025-W21,CHFL,5 - 14,all,positive,1,0.11,926007.0,NA
-2025-W21,CHFL,15 - 29,all,positive,10,0.67,1502956.0,NA
-2025-W21,CHFL,30 - 64,all,positive,29,0.65,4473463.0,NA
-2025-W21,CHFL,65+,all,positive,50,2.76,1810648.0,NA
+2025-W21,CHFL,0 - 4,all,positive,9,2.16,415931.0,NA
+2025-W21,CHFL,5 - 14,all,positive,1,0.11,929927.0,NA
+2025-W21,CHFL,15 - 29,all,positive,10,0.66,1509433.0,NA
+2025-W21,CHFL,30 - 64,all,positive,29,0.65,4493617.0,NA
+2025-W21,CHFL,65+,all,positive,50,2.75,1819103.0,NA
 2025-W21,CHFL,unknown,all,positive,0,,,NA
-2025-W22,CHFL,0 - 4,all,positive,4,0.97,414051.0,NA
-2025-W22,CHFL,5 - 14,all,positive,0,0.0,926007.0,NA
-2025-W22,CHFL,15 - 29,all,positive,7,0.47,1502956.0,NA
-2025-W22,CHFL,30 - 64,all,positive,24,0.54,4473463.0,NA
-2025-W22,CHFL,65+,all,positive,72,3.98,1810648.0,NA
+2025-W22,CHFL,0 - 4,all,positive,4,0.96,415931.0,NA
+2025-W22,CHFL,5 - 14,all,positive,0,0.0,929927.0,NA
+2025-W22,CHFL,15 - 29,all,positive,7,0.46,1509433.0,NA
+2025-W22,CHFL,30 - 64,all,positive,24,0.53,4493617.0,NA
+2025-W22,CHFL,65+,all,positive,72,3.96,1819103.0,NA
 2025-W22,CHFL,unknown,all,positive,0,,,NA
-2025-W23,CHFL,0 - 4,all,positive,5,1.21,414051.0,NA
-2025-W23,CHFL,5 - 14,all,positive,1,0.11,926007.0,NA
-2025-W23,CHFL,15 - 29,all,positive,5,0.33,1502956.0,NA
-2025-W23,CHFL,30 - 64,all,positive,36,0.8,4473463.0,NA
-2025-W23,CHFL,65+,all,positive,74,4.09,1810648.0,NA
+2025-W23,CHFL,0 - 4,all,positive,5,1.2,415931.0,NA
+2025-W23,CHFL,5 - 14,all,positive,1,0.11,929927.0,NA
+2025-W23,CHFL,15 - 29,all,positive,5,0.33,1509433.0,NA
+2025-W23,CHFL,30 - 64,all,positive,36,0.8,4493617.0,NA
+2025-W23,CHFL,65+,all,positive,74,4.07,1819103.0,NA
 2025-W23,CHFL,unknown,all,positive,0,,,NA
-2025-W24,CHFL,0 - 4,all,positive,4,0.97,414051.0,NA
-2025-W24,CHFL,5 - 14,all,positive,1,0.11,926007.0,NA
-2025-W24,CHFL,15 - 29,all,positive,5,0.33,1502956.0,NA
-2025-W24,CHFL,30 - 64,all,positive,32,0.72,4473463.0,NA
-2025-W24,CHFL,65+,all,positive,64,3.53,1810648.0,NA
+2025-W24,CHFL,0 - 4,all,positive,4,0.96,415931.0,NA
+2025-W24,CHFL,5 - 14,all,positive,1,0.11,929927.0,NA
+2025-W24,CHFL,15 - 29,all,positive,5,0.33,1509433.0,NA
+2025-W24,CHFL,30 - 64,all,positive,32,0.71,4493617.0,NA
+2025-W24,CHFL,65+,all,positive,64,3.52,1819103.0,NA
 2025-W24,CHFL,unknown,all,positive,0,,,NA
-2025-W25,CHFL,0 - 4,all,positive,5,1.21,414051.0,NA
-2025-W25,CHFL,5 - 14,all,positive,0,0.0,926007.0,NA
-2025-W25,CHFL,15 - 29,all,positive,14,0.93,1502956.0,NA
-2025-W25,CHFL,30 - 64,all,positive,40,0.89,4473463.0,NA
-2025-W25,CHFL,65+,all,positive,54,2.98,1810648.0,NA
+2025-W25,CHFL,0 - 4,all,positive,5,1.2,415931.0,NA
+2025-W25,CHFL,5 - 14,all,positive,0,0.0,929927.0,NA
+2025-W25,CHFL,15 - 29,all,positive,14,0.93,1509433.0,NA
+2025-W25,CHFL,30 - 64,all,positive,40,0.89,4493617.0,NA
+2025-W25,CHFL,65+,all,positive,54,2.97,1819103.0,NA
 2025-W25,CHFL,unknown,all,positive,0,,,NA
-2025-W26,CHFL,0 - 4,all,positive,4,0.97,414051.0,NA
-2025-W26,CHFL,5 - 14,all,positive,1,0.11,926007.0,NA
-2025-W26,CHFL,15 - 29,all,positive,4,0.27,1502956.0,NA
-2025-W26,CHFL,30 - 64,all,positive,24,0.54,4473463.0,NA
-2025-W26,CHFL,65+,all,positive,44,2.43,1810648.0,NA
+2025-W26,CHFL,0 - 4,all,positive,4,0.96,415931.0,NA
+2025-W26,CHFL,5 - 14,all,positive,1,0.11,929927.0,NA
+2025-W26,CHFL,15 - 29,all,positive,4,0.27,1509433.0,NA
+2025-W26,CHFL,30 - 64,all,positive,24,0.53,4493617.0,NA
+2025-W26,CHFL,65+,all,positive,44,2.42,1819103.0,NA
 2025-W26,CHFL,unknown,all,positive,0,,,NA
-2025-W27,CHFL,0 - 4,all,positive,3,0.72,414051.0,NA
-2025-W27,CHFL,5 - 14,all,positive,1,0.11,926007.0,NA
-2025-W27,CHFL,15 - 29,all,positive,6,0.4,1502956.0,NA
-2025-W27,CHFL,30 - 64,all,positive,37,0.83,4473463.0,NA
-2025-W27,CHFL,65+,all,positive,42,2.32,1810648.0,NA
+2025-W27,CHFL,0 - 4,all,positive,3,0.72,415931.0,NA
+2025-W27,CHFL,5 - 14,all,positive,1,0.11,929927.0,NA
+2025-W27,CHFL,15 - 29,all,positive,6,0.4,1509433.0,NA
+2025-W27,CHFL,30 - 64,all,positive,37,0.82,4493617.0,NA
+2025-W27,CHFL,65+,all,positive,42,2.31,1819103.0,NA
 2025-W27,CHFL,unknown,all,positive,0,,,NA
-2025-W28,CHFL,0 - 4,all,positive,5,1.21,414051.0,NA
-2025-W28,CHFL,5 - 14,all,positive,0,0.0,926007.0,NA
-2025-W28,CHFL,15 - 29,all,positive,3,0.2,1502956.0,NA
-2025-W28,CHFL,30 - 64,all,positive,15,0.34,4473463.0,NA
-2025-W28,CHFL,65+,all,positive,34,1.88,1810648.0,NA
+2025-W28,CHFL,0 - 4,all,positive,5,1.2,415931.0,NA
+2025-W28,CHFL,5 - 14,all,positive,0,0.0,929927.0,NA
+2025-W28,CHFL,15 - 29,all,positive,3,0.2,1509433.0,NA
+2025-W28,CHFL,30 - 64,all,positive,15,0.33,4493617.0,NA
+2025-W28,CHFL,65+,all,positive,34,1.87,1819103.0,NA
 2025-W28,CHFL,unknown,all,positive,0,,,NA
-2025-W29,CHFL,0 - 4,all,positive,2,0.48,414051.0,NA
-2025-W29,CHFL,5 - 14,all,positive,0,0.0,926007.0,NA
-2025-W29,CHFL,15 - 29,all,positive,9,0.6,1502956.0,NA
-2025-W29,CHFL,30 - 64,all,positive,31,0.69,4473463.0,NA
-2025-W29,CHFL,65+,all,positive,41,2.26,1810648.0,NA
+2025-W29,CHFL,0 - 4,all,positive,2,0.48,415931.0,NA
+2025-W29,CHFL,5 - 14,all,positive,0,0.0,929927.0,NA
+2025-W29,CHFL,15 - 29,all,positive,9,0.6,1509433.0,NA
+2025-W29,CHFL,30 - 64,all,positive,31,0.69,4493617.0,NA
+2025-W29,CHFL,65+,all,positive,41,2.25,1819103.0,NA
 2025-W29,CHFL,unknown,all,positive,0,,,NA
-2025-W30,CHFL,0 - 4,all,positive,9,2.17,414051.0,NA
-2025-W30,CHFL,5 - 14,all,positive,1,0.11,926007.0,NA
-2025-W30,CHFL,15 - 29,all,positive,5,0.33,1502956.0,NA
-2025-W30,CHFL,30 - 64,all,positive,30,0.67,4473463.0,NA
-2025-W30,CHFL,65+,all,positive,46,2.54,1810648.0,NA
+2025-W30,CHFL,0 - 4,all,positive,9,2.16,415931.0,NA
+2025-W30,CHFL,5 - 14,all,positive,1,0.11,929927.0,NA
+2025-W30,CHFL,15 - 29,all,positive,5,0.33,1509433.0,NA
+2025-W30,CHFL,30 - 64,all,positive,30,0.67,4493617.0,NA
+2025-W30,CHFL,65+,all,positive,46,2.53,1819103.0,NA
 2025-W30,CHFL,unknown,all,positive,0,,,NA
-2025-W31,CHFL,0 - 4,all,positive,11,2.66,414051.0,NA
-2025-W31,CHFL,5 - 14,all,positive,1,0.11,926007.0,NA
-2025-W31,CHFL,15 - 29,all,positive,9,0.6,1502956.0,NA
-2025-W31,CHFL,30 - 64,all,positive,41,0.92,4473463.0,NA
-2025-W31,CHFL,65+,all,positive,73,4.03,1810648.0,NA
+2025-W31,CHFL,0 - 4,all,positive,11,2.64,415931.0,NA
+2025-W31,CHFL,5 - 14,all,positive,1,0.11,929927.0,NA
+2025-W31,CHFL,15 - 29,all,positive,9,0.6,1509433.0,NA
+2025-W31,CHFL,30 - 64,all,positive,41,0.91,4493617.0,NA
+2025-W31,CHFL,65+,all,positive,73,4.01,1819103.0,NA
 2025-W31,CHFL,unknown,all,positive,0,,,NA
-2025-W32,CHFL,0 - 4,all,positive,9,2.17,414051.0,NA
-2025-W32,CHFL,5 - 14,all,positive,0,0.0,926007.0,NA
-2025-W32,CHFL,15 - 29,all,positive,20,1.33,1502956.0,NA
-2025-W32,CHFL,30 - 64,all,positive,45,1.01,4473463.0,NA
-2025-W32,CHFL,65+,all,positive,99,5.47,1810648.0,NA
+2025-W32,CHFL,0 - 4,all,positive,9,2.16,415931.0,NA
+2025-W32,CHFL,5 - 14,all,positive,0,0.0,929927.0,NA
+2025-W32,CHFL,15 - 29,all,positive,20,1.33,1509433.0,NA
+2025-W32,CHFL,30 - 64,all,positive,45,1.0,4493617.0,NA
+2025-W32,CHFL,65+,all,positive,99,5.44,1819103.0,NA
 2025-W32,CHFL,unknown,all,positive,0,,,NA
-2025-W33,CHFL,0 - 4,all,positive,21,5.07,414051.0,NA
-2025-W33,CHFL,5 - 14,all,positive,2,0.22,926007.0,NA
-2025-W33,CHFL,15 - 29,all,positive,27,1.8,1502956.0,NA
-2025-W33,CHFL,30 - 64,all,positive,70,1.56,4473463.0,NA
-2025-W33,CHFL,65+,all,positive,119,6.57,1810648.0,NA
+2025-W33,CHFL,0 - 4,all,positive,21,5.05,415931.0,NA
+2025-W33,CHFL,5 - 14,all,positive,2,0.22,929927.0,NA
+2025-W33,CHFL,15 - 29,all,positive,27,1.79,1509433.0,NA
+2025-W33,CHFL,30 - 64,all,positive,70,1.56,4493617.0,NA
+2025-W33,CHFL,65+,all,positive,119,6.54,1819103.0,NA
 2025-W33,CHFL,unknown,all,positive,0,,,NA
-2025-W34,CHFL,0 - 4,all,positive,14,3.38,414051.0,NA
-2025-W34,CHFL,5 - 14,all,positive,0,0.0,926007.0,NA
-2025-W34,CHFL,15 - 29,all,positive,17,1.13,1502956.0,NA
-2025-W34,CHFL,30 - 64,all,positive,76,1.7,4473463.0,NA
-2025-W34,CHFL,65+,all,positive,120,6.63,1810648.0,NA
+2025-W34,CHFL,0 - 4,all,positive,14,3.37,415931.0,NA
+2025-W34,CHFL,5 - 14,all,positive,0,0.0,929927.0,NA
+2025-W34,CHFL,15 - 29,all,positive,17,1.13,1509433.0,NA
+2025-W34,CHFL,30 - 64,all,positive,76,1.69,4493617.0,NA
+2025-W34,CHFL,65+,all,positive,120,6.6,1819103.0,NA
 2025-W34,CHFL,unknown,all,positive,0,,,NA
-2025-W35,CHFL,0 - 4,all,positive,16,3.86,414051.0,NA
-2025-W35,CHFL,5 - 14,all,positive,4,0.43,926007.0,NA
-2025-W35,CHFL,15 - 29,all,positive,27,1.8,1502956.0,NA
-2025-W35,CHFL,30 - 64,all,positive,68,1.52,4473463.0,NA
-2025-W35,CHFL,65+,all,positive,134,7.4,1810648.0,NA
+2025-W35,CHFL,0 - 4,all,positive,16,3.85,415931.0,NA
+2025-W35,CHFL,5 - 14,all,positive,4,0.43,929927.0,NA
+2025-W35,CHFL,15 - 29,all,positive,27,1.79,1509433.0,NA
+2025-W35,CHFL,30 - 64,all,positive,68,1.51,4493617.0,NA
+2025-W35,CHFL,65+,all,positive,134,7.37,1819103.0,NA
 2025-W35,CHFL,unknown,all,positive,1,,,NA
-2025-W36,CHFL,0 - 4,all,positive,16,3.86,414051.0,NA
-2025-W36,CHFL,5 - 14,all,positive,1,0.11,926007.0,NA
-2025-W36,CHFL,15 - 29,all,positive,20,1.33,1502956.0,NA
-2025-W36,CHFL,30 - 64,all,positive,73,1.63,4473463.0,NA
-2025-W36,CHFL,65+,all,positive,180,9.94,1810648.0,NA
+2025-W36,CHFL,0 - 4,all,positive,16,3.85,415931.0,NA
+2025-W36,CHFL,5 - 14,all,positive,1,0.11,929927.0,NA
+2025-W36,CHFL,15 - 29,all,positive,20,1.33,1509433.0,NA
+2025-W36,CHFL,30 - 64,all,positive,73,1.62,4493617.0,NA
+2025-W36,CHFL,65+,all,positive,180,9.89,1819103.0,NA
 2025-W36,CHFL,unknown,all,positive,0,,,NA
-2025-W37,CHFL,0 - 4,all,positive,21,5.07,414051.0,NA
-2025-W37,CHFL,5 - 14,all,positive,1,0.11,926007.0,NA
-2025-W37,CHFL,15 - 29,all,positive,25,1.66,1502956.0,NA
-2025-W37,CHFL,30 - 64,all,positive,88,1.97,4473463.0,NA
-2025-W37,CHFL,65+,all,positive,199,10.99,1810648.0,NA
+2025-W37,CHFL,0 - 4,all,positive,21,5.05,415931.0,NA
+2025-W37,CHFL,5 - 14,all,positive,1,0.11,929927.0,NA
+2025-W37,CHFL,15 - 29,all,positive,25,1.66,1509433.0,NA
+2025-W37,CHFL,30 - 64,all,positive,88,1.96,4493617.0,NA
+2025-W37,CHFL,65+,all,positive,199,10.94,1819103.0,NA
 2025-W37,CHFL,unknown,all,positive,0,,,NA
-2025-W38,CHFL,0 - 4,all,positive,19,4.59,414051.0,NA
-2025-W38,CHFL,5 - 14,all,positive,3,0.32,926007.0,NA
-2025-W38,CHFL,15 - 29,all,positive,30,2.0,1502956.0,NA
-2025-W38,CHFL,30 - 64,all,positive,93,2.08,4473463.0,NA
-2025-W38,CHFL,65+,all,positive,220,12.15,1810648.0,NA
+2025-W38,CHFL,0 - 4,all,positive,19,4.57,415931.0,NA
+2025-W38,CHFL,5 - 14,all,positive,3,0.32,929927.0,NA
+2025-W38,CHFL,15 - 29,all,positive,30,1.99,1509433.0,NA
+2025-W38,CHFL,30 - 64,all,positive,93,2.07,4493617.0,NA
+2025-W38,CHFL,65+,all,positive,220,12.09,1819103.0,NA
 2025-W38,CHFL,unknown,all,positive,0,,,NA
-2025-W39,CHFL,0 - 4,all,positive,30,7.25,414051.0,NA
-2025-W39,CHFL,5 - 14,all,positive,4,0.43,926007.0,NA
-2025-W39,CHFL,15 - 29,all,positive,23,1.53,1502956.0,NA
-2025-W39,CHFL,30 - 64,all,positive,84,1.88,4473463.0,NA
-2025-W39,CHFL,65+,all,positive,230,12.7,1810648.0,NA
+2025-W39,CHFL,0 - 4,all,positive,30,7.21,415931.0,NA
+2025-W39,CHFL,5 - 14,all,positive,4,0.43,929927.0,NA
+2025-W39,CHFL,15 - 29,all,positive,23,1.52,1509433.0,NA
+2025-W39,CHFL,30 - 64,all,positive,84,1.87,4493617.0,NA
+2025-W39,CHFL,65+,all,positive,230,12.64,1819103.0,NA
 2025-W39,CHFL,unknown,all,positive,0,,,NA
-2025-W40,CHFL,0 - 4,all,positive,26,6.28,414051.0,NA
-2025-W40,CHFL,5 - 14,all,positive,6,0.65,926007.0,NA
-2025-W40,CHFL,15 - 29,all,positive,26,1.73,1502956.0,NA
-2025-W40,CHFL,30 - 64,all,positive,126,2.82,4473463.0,NA
-2025-W40,CHFL,65+,all,positive,358,19.77,1810648.0,NA
+2025-W40,CHFL,0 - 4,all,positive,26,6.25,415931.0,NA
+2025-W40,CHFL,5 - 14,all,positive,6,0.65,929927.0,NA
+2025-W40,CHFL,15 - 29,all,positive,26,1.72,1509433.0,NA
+2025-W40,CHFL,30 - 64,all,positive,126,2.8,4493617.0,NA
+2025-W40,CHFL,65+,all,positive,358,19.68,1819103.0,NA
 2025-W40,CHFL,unknown,all,positive,0,,,NA
-2025-W41,CHFL,0 - 4,all,positive,28,6.76,414051.0,NA
-2025-W41,CHFL,5 - 14,all,positive,4,0.43,926007.0,NA
-2025-W41,CHFL,15 - 29,all,positive,25,1.66,1502956.0,NA
-2025-W41,CHFL,30 - 64,all,positive,129,2.88,4473463.0,NA
-2025-W41,CHFL,65+,all,positive,435,24.02,1810648.0,NA
+2025-W41,CHFL,0 - 4,all,positive,28,6.73,415931.0,NA
+2025-W41,CHFL,5 - 14,all,positive,4,0.43,929927.0,NA
+2025-W41,CHFL,15 - 29,all,positive,25,1.66,1509433.0,NA
+2025-W41,CHFL,30 - 64,all,positive,129,2.87,4493617.0,NA
+2025-W41,CHFL,65+,all,positive,435,23.91,1819103.0,NA
 2025-W41,CHFL,unknown,all,positive,0,,,NA
-2025-W42,CHFL,0 - 4,all,positive,23,5.55,414051.0,NA
-2025-W42,CHFL,5 - 14,all,positive,3,0.32,926007.0,NA
-2025-W42,CHFL,15 - 29,all,positive,30,2.0,1502956.0,NA
-2025-W42,CHFL,30 - 64,all,positive,103,2.3,4473463.0,NA
-2025-W42,CHFL,65+,all,positive,384,21.21,1810648.0,NA
+2025-W42,CHFL,0 - 4,all,positive,23,5.53,415931.0,NA
+2025-W42,CHFL,5 - 14,all,positive,3,0.32,929927.0,NA
+2025-W42,CHFL,15 - 29,all,positive,30,1.99,1509433.0,NA
+2025-W42,CHFL,30 - 64,all,positive,103,2.29,4493617.0,NA
+2025-W42,CHFL,65+,all,positive,384,21.11,1819103.0,NA
 2025-W42,CHFL,unknown,all,positive,0,,,NA
-2025-W43,CHFL,0 - 4,all,positive,23,5.55,414051.0,NA
-2025-W43,CHFL,5 - 14,all,positive,2,0.22,926007.0,NA
-2025-W43,CHFL,15 - 29,all,positive,24,1.6,1502956.0,NA
-2025-W43,CHFL,30 - 64,all,positive,103,2.3,4473463.0,NA
-2025-W43,CHFL,65+,all,positive,460,25.41,1810648.0,NA
+2025-W43,CHFL,0 - 4,all,positive,23,5.53,415931.0,NA
+2025-W43,CHFL,5 - 14,all,positive,2,0.22,929927.0,NA
+2025-W43,CHFL,15 - 29,all,positive,24,1.59,1509433.0,NA
+2025-W43,CHFL,30 - 64,all,positive,103,2.29,4493617.0,NA
+2025-W43,CHFL,65+,all,positive,460,25.29,1819103.0,NA
 2025-W43,CHFL,unknown,all,positive,0,,,NA
-2025-W44,CHFL,0 - 4,all,positive,26,6.28,414051.0,NA
-2025-W44,CHFL,5 - 14,all,positive,4,0.43,926007.0,NA
-2025-W44,CHFL,15 - 29,all,positive,21,1.4,1502956.0,NA
-2025-W44,CHFL,30 - 64,all,positive,107,2.39,4473463.0,NA
-2025-W44,CHFL,65+,all,positive,360,19.88,1810648.0,NA
+2025-W44,CHFL,0 - 4,all,positive,26,6.25,415931.0,NA
+2025-W44,CHFL,5 - 14,all,positive,4,0.43,929927.0,NA
+2025-W44,CHFL,15 - 29,all,positive,21,1.39,1509433.0,NA
+2025-W44,CHFL,30 - 64,all,positive,107,2.38,4493617.0,NA
+2025-W44,CHFL,65+,all,positive,360,19.79,1819103.0,NA
 2025-W44,CHFL,unknown,all,positive,0,,,NA
-2025-W45,CHFL,0 - 4,all,positive,21,5.07,414051.0,NA
-2025-W45,CHFL,5 - 14,all,positive,4,0.43,926007.0,NA
-2025-W45,CHFL,15 - 29,all,positive,17,1.13,1502956.0,NA
-2025-W45,CHFL,30 - 64,all,positive,94,2.1,4473463.0,NA
-2025-W45,CHFL,65+,all,positive,353,19.5,1810648.0,NA
+2025-W45,CHFL,0 - 4,all,positive,21,5.05,415931.0,NA
+2025-W45,CHFL,5 - 14,all,positive,4,0.43,929927.0,NA
+2025-W45,CHFL,15 - 29,all,positive,17,1.13,1509433.0,NA
+2025-W45,CHFL,30 - 64,all,positive,94,2.09,4493617.0,NA
+2025-W45,CHFL,65+,all,positive,353,19.41,1819103.0,NA
 2025-W45,CHFL,unknown,all,positive,0,,,NA
-2025-W46,CHFL,0 - 4,all,positive,22,5.31,414051.0,NA
-2025-W46,CHFL,5 - 14,all,positive,3,0.32,926007.0,NA
-2025-W46,CHFL,15 - 29,all,positive,22,1.46,1502956.0,NA
-2025-W46,CHFL,30 - 64,all,positive,104,2.32,4473463.0,NA
-2025-W46,CHFL,65+,all,positive,303,16.73,1810648.0,NA
+2025-W46,CHFL,0 - 4,all,positive,22,5.29,415931.0,NA
+2025-W46,CHFL,5 - 14,all,positive,3,0.32,929927.0,NA
+2025-W46,CHFL,15 - 29,all,positive,22,1.46,1509433.0,NA
+2025-W46,CHFL,30 - 64,all,positive,104,2.31,4493617.0,NA
+2025-W46,CHFL,65+,all,positive,303,16.66,1819103.0,NA
 2025-W46,CHFL,unknown,all,positive,0,,,NA
-2025-W47,CHFL,0 - 4,all,positive,24,5.8,414051.0,NA
-2025-W47,CHFL,5 - 14,all,positive,5,0.54,926007.0,NA
-2025-W47,CHFL,15 - 29,all,positive,15,1.0,1502956.0,NA
-2025-W47,CHFL,30 - 64,all,positive,104,2.32,4473463.0,NA
-2025-W47,CHFL,65+,all,positive,383,21.15,1810648.0,NA
+2025-W47,CHFL,0 - 4,all,positive,24,5.77,415931.0,NA
+2025-W47,CHFL,5 - 14,all,positive,5,0.54,929927.0,NA
+2025-W47,CHFL,15 - 29,all,positive,12,0.8,1509433.0,NA
+2025-W47,CHFL,30 - 64,all,positive,104,2.31,4493617.0,NA
+2025-W47,CHFL,65+,all,positive,383,21.05,1819103.0,NA
 2025-W47,CHFL,unknown,all,positive,0,,,NA
-2025-W48,CHFL,0 - 4,all,positive,38,9.18,414051.0,NA
-2025-W48,CHFL,5 - 14,all,positive,13,1.4,926007.0,NA
-2025-W48,CHFL,15 - 29,all,positive,17,1.13,1502956.0,NA
-2025-W48,CHFL,30 - 64,all,positive,103,2.3,4473463.0,NA
-2025-W48,CHFL,65+,all,positive,399,22.04,1810648.0,NA
+2025-W48,CHFL,0 - 4,all,positive,38,9.14,415931.0,NA
+2025-W48,CHFL,5 - 14,all,positive,13,1.4,929927.0,NA
+2025-W48,CHFL,15 - 29,all,positive,17,1.13,1509433.0,NA
+2025-W48,CHFL,30 - 64,all,positive,103,2.29,4493617.0,NA
+2025-W48,CHFL,65+,all,positive,399,21.93,1819103.0,NA
 2025-W48,CHFL,unknown,all,positive,0,,,NA
-2025-W49,CHFL,0 - 4,all,positive,36,8.69,414051.0,NA
-2025-W49,CHFL,5 - 14,all,positive,7,0.76,926007.0,NA
-2025-W49,CHFL,15 - 29,all,positive,25,1.66,1502956.0,NA
-2025-W49,CHFL,30 - 64,all,positive,124,2.77,4473463.0,NA
-2025-W49,CHFL,65+,all,positive,364,20.1,1810648.0,NA
+2025-W49,CHFL,0 - 4,all,positive,36,8.66,415931.0,NA
+2025-W49,CHFL,5 - 14,all,positive,7,0.75,929927.0,NA
+2025-W49,CHFL,15 - 29,all,positive,25,1.66,1509433.0,NA
+2025-W49,CHFL,30 - 64,all,positive,124,2.76,4493617.0,NA
+2025-W49,CHFL,65+,all,positive,364,20.01,1819103.0,NA
 2025-W49,CHFL,unknown,all,positive,0,,,NA
-2025-W50,CHFL,0 - 4,all,positive,46,11.11,414051.0,NA
-2025-W50,CHFL,5 - 14,all,positive,16,1.73,926007.0,NA
-2025-W50,CHFL,15 - 29,all,positive,23,1.53,1502956.0,NA
-2025-W50,CHFL,30 - 64,all,positive,136,3.04,4473463.0,NA
-2025-W50,CHFL,65+,all,positive,383,21.15,1810648.0,NA
+2025-W50,CHFL,0 - 4,all,positive,46,11.06,415931.0,NA
+2025-W50,CHFL,5 - 14,all,positive,16,1.72,929927.0,NA
+2025-W50,CHFL,15 - 29,all,positive,23,1.52,1509433.0,NA
+2025-W50,CHFL,30 - 64,all,positive,136,3.03,4493617.0,NA
+2025-W50,CHFL,65+,all,positive,383,21.05,1819103.0,NA
 2025-W50,CHFL,unknown,all,positive,0,,,NA
-2025-W51,CHFL,0 - 4,all,positive,58,14.01,414051.0,NA
-2025-W51,CHFL,5 - 14,all,positive,21,2.27,926007.0,NA
-2025-W51,CHFL,15 - 29,all,positive,15,1.0,1502956.0,NA
-2025-W51,CHFL,30 - 64,all,positive,125,2.79,4473463.0,NA
-2025-W51,CHFL,65+,all,positive,415,22.92,1810648.0,NA
+2025-W51,CHFL,0 - 4,all,positive,58,13.94,415931.0,NA
+2025-W51,CHFL,5 - 14,all,positive,21,2.26,929927.0,NA
+2025-W51,CHFL,15 - 29,all,positive,15,0.99,1509433.0,NA
+2025-W51,CHFL,30 - 64,all,positive,125,2.78,4493617.0,NA
+2025-W51,CHFL,65+,all,positive,415,22.81,1819103.0,NA
 2025-W51,CHFL,unknown,all,positive,0,,,NA
-2025-W52,CHFL,0 - 4,all,positive,48,11.59,414051.0,NA
-2025-W52,CHFL,5 - 14,all,positive,10,1.08,926007.0,NA
-2025-W52,CHFL,15 - 29,all,positive,18,1.2,1502956.0,NA
-2025-W52,CHFL,30 - 64,all,positive,109,2.44,4473463.0,NA
-2025-W52,CHFL,65+,all,positive,361,19.94,1810648.0,NA
+2025-W52,CHFL,0 - 4,all,positive,48,11.54,415931.0,NA
+2025-W52,CHFL,5 - 14,all,positive,10,1.08,929927.0,NA
+2025-W52,CHFL,15 - 29,all,positive,18,1.19,1509433.0,NA
+2025-W52,CHFL,30 - 64,all,positive,109,2.43,4493617.0,NA
+2025-W52,CHFL,65+,all,positive,361,19.84,1819103.0,NA
 2025-W52,CHFL,unknown,all,positive,0,,,NA
-2026-W01,CHFL,0 - 4,all,positive,46,11.11,414051.0,NA
-2026-W01,CHFL,5 - 14,all,positive,6,0.65,926007.0,NA
-2026-W01,CHFL,15 - 29,all,positive,21,1.4,1502956.0,NA
-2026-W01,CHFL,30 - 64,all,positive,82,1.83,4473463.0,NA
-2026-W01,CHFL,65+,all,positive,332,18.34,1810648.0,NA
+2026-W01,CHFL,0 - 4,all,positive,46,11.06,415931.0,NA
+2026-W01,CHFL,5 - 14,all,positive,6,0.65,929927.0,NA
+2026-W01,CHFL,15 - 29,all,positive,21,1.39,1509433.0,NA
+2026-W01,CHFL,30 - 64,all,positive,82,1.82,4493617.0,NA
+2026-W01,CHFL,65+,all,positive,332,18.25,1819103.0,NA
 2026-W01,CHFL,unknown,all,positive,0,,,NA
-2026-W02,CHFL,0 - 4,all,positive,30,7.25,414051.0,NA
-2026-W02,CHFL,5 - 14,all,positive,9,0.97,926007.0,NA
-2026-W02,CHFL,15 - 29,all,positive,15,1.0,1502956.0,NA
-2026-W02,CHFL,30 - 64,all,positive,81,1.81,4473463.0,NA
-2026-W02,CHFL,65+,all,positive,266,14.69,1810648.0,NA
+2026-W02,CHFL,0 - 4,all,positive,30,7.21,415931.0,NA
+2026-W02,CHFL,5 - 14,all,positive,9,0.97,929927.0,NA
+2026-W02,CHFL,15 - 29,all,positive,15,0.99,1509433.0,NA
+2026-W02,CHFL,30 - 64,all,positive,81,1.8,4493617.0,NA
+2026-W02,CHFL,65+,all,positive,266,14.62,1819103.0,NA
 2026-W02,CHFL,unknown,all,positive,0,,,NA
-2026-W03,CHFL,0 - 4,all,positive,22,5.31,414051.0,NA
-2026-W03,CHFL,5 - 14,all,positive,5,0.54,926007.0,NA
-2026-W03,CHFL,15 - 29,all,positive,12,0.8,1502956.0,NA
-2026-W03,CHFL,30 - 64,all,positive,58,1.3,4473463.0,NA
-2026-W03,CHFL,65+,all,positive,201,11.1,1810648.0,NA
+2026-W03,CHFL,0 - 4,all,positive,22,5.29,415931.0,NA
+2026-W03,CHFL,5 - 14,all,positive,5,0.54,929927.0,NA
+2026-W03,CHFL,15 - 29,all,positive,12,0.8,1509433.0,NA
+2026-W03,CHFL,30 - 64,all,positive,58,1.29,4493617.0,NA
+2026-W03,CHFL,65+,all,positive,201,11.05,1819103.0,NA
 2026-W03,CHFL,unknown,all,positive,0,,,NA
-2026-W04,CHFL,0 - 4,all,positive,39,9.42,414051.0,NA
-2026-W04,CHFL,5 - 14,all,positive,6,0.65,926007.0,NA
-2026-W04,CHFL,15 - 29,all,positive,11,0.73,1502956.0,NA
-2026-W04,CHFL,30 - 64,all,positive,60,1.34,4473463.0,NA
-2026-W04,CHFL,65+,all,positive,131,7.23,1810648.0,NA
+2026-W04,CHFL,0 - 4,all,positive,39,9.38,415931.0,NA
+2026-W04,CHFL,5 - 14,all,positive,6,0.65,929927.0,NA
+2026-W04,CHFL,15 - 29,all,positive,11,0.73,1509433.0,NA
+2026-W04,CHFL,30 - 64,all,positive,60,1.34,4493617.0,NA
+2026-W04,CHFL,65+,all,positive,131,7.2,1819103.0,NA
 2026-W04,CHFL,unknown,all,positive,0,,,NA
-2026-W05,CHFL,0 - 4,all,positive,37,8.94,414051.0,NA
-2026-W05,CHFL,5 - 14,all,positive,10,1.08,926007.0,NA
-2026-W05,CHFL,15 - 29,all,positive,8,0.53,1502956.0,NA
-2026-W05,CHFL,30 - 64,all,positive,45,1.01,4473463.0,NA
-2026-W05,CHFL,65+,all,positive,140,7.73,1810648.0,NA
+2026-W05,CHFL,0 - 4,all,positive,37,8.9,415931.0,NA
+2026-W05,CHFL,5 - 14,all,positive,10,1.08,929927.0,NA
+2026-W05,CHFL,15 - 29,all,positive,8,0.53,1509433.0,NA
+2026-W05,CHFL,30 - 64,all,positive,45,1.0,4493617.0,NA
+2026-W05,CHFL,65+,all,positive,140,7.7,1819103.0,NA
 2026-W05,CHFL,unknown,all,positive,0,,,NA
-2026-W06,CHFL,0 - 4,all,positive,19,4.59,414051.0,NA
-2026-W06,CHFL,5 - 14,all,positive,13,1.4,926007.0,NA
-2026-W06,CHFL,15 - 29,all,positive,4,0.27,1502956.0,NA
-2026-W06,CHFL,30 - 64,all,positive,41,0.92,4473463.0,NA
-2026-W06,CHFL,65+,all,positive,117,6.46,1810648.0,NA
+2026-W06,CHFL,0 - 4,all,positive,19,4.57,415931.0,NA
+2026-W06,CHFL,5 - 14,all,positive,13,1.4,929927.0,NA
+2026-W06,CHFL,15 - 29,all,positive,4,0.27,1509433.0,NA
+2026-W06,CHFL,30 - 64,all,positive,41,0.91,4493617.0,NA
+2026-W06,CHFL,65+,all,positive,117,6.43,1819103.0,NA
 2026-W06,CHFL,unknown,all,positive,0,,,NA
-2026-W07,CHFL,0 - 4,all,positive,28,6.76,414051.0,NA
-2026-W07,CHFL,5 - 14,all,positive,5,0.54,926007.0,NA
-2026-W07,CHFL,15 - 29,all,positive,4,0.27,1502956.0,NA
-2026-W07,CHFL,30 - 64,all,positive,40,0.89,4473463.0,NA
-2026-W07,CHFL,65+,all,positive,95,5.25,1810648.0,NA
+2026-W07,CHFL,0 - 4,all,positive,28,6.73,415931.0,NA
+2026-W07,CHFL,5 - 14,all,positive,5,0.54,929927.0,NA
+2026-W07,CHFL,15 - 29,all,positive,4,0.27,1509433.0,NA
+2026-W07,CHFL,30 - 64,all,positive,40,0.89,4493617.0,NA
+2026-W07,CHFL,65+,all,positive,95,5.22,1819103.0,NA
 2026-W07,CHFL,unknown,all,positive,0,,,NA
-2026-W08,CHFL,0 - 4,all,positive,17,4.11,414051.0,NA
-2026-W08,CHFL,5 - 14,all,positive,7,0.76,926007.0,NA
-2026-W08,CHFL,15 - 29,all,positive,4,0.27,1502956.0,NA
-2026-W08,CHFL,30 - 64,all,positive,33,0.74,4473463.0,NA
-2026-W08,CHFL,65+,all,positive,59,3.26,1810648.0,NA
+2026-W08,CHFL,0 - 4,all,positive,17,4.09,415931.0,NA
+2026-W08,CHFL,5 - 14,all,positive,7,0.75,929927.0,NA
+2026-W08,CHFL,15 - 29,all,positive,4,0.27,1509433.0,NA
+2026-W08,CHFL,30 - 64,all,positive,33,0.73,4493617.0,NA
+2026-W08,CHFL,65+,all,positive,59,3.24,1819103.0,NA
 2026-W08,CHFL,unknown,all,positive,0,,,NA
-2026-W09,CHFL,0 - 4,all,positive,10,2.42,414051.0,NA
-2026-W09,CHFL,5 - 14,all,positive,2,0.22,926007.0,NA
-2026-W09,CHFL,15 - 29,all,positive,3,0.2,1502956.0,NA
-2026-W09,CHFL,30 - 64,all,positive,17,0.38,4473463.0,NA
-2026-W09,CHFL,65+,all,positive,35,1.93,1810648.0,NA
+2026-W09,CHFL,0 - 4,all,positive,10,2.4,415931.0,NA
+2026-W09,CHFL,5 - 14,all,positive,2,0.22,929927.0,NA
+2026-W09,CHFL,15 - 29,all,positive,3,0.2,1509433.0,NA
+2026-W09,CHFL,30 - 64,all,positive,17,0.38,4493617.0,NA
+2026-W09,CHFL,65+,all,positive,35,1.92,1819103.0,NA
 2026-W09,CHFL,unknown,all,positive,0,,,NA
-2026-W10,CHFL,0 - 4,all,positive,9,2.17,414051.0,NA
-2026-W10,CHFL,5 - 14,all,positive,3,0.32,926007.0,NA
-2026-W10,CHFL,15 - 29,all,positive,1,0.07,1502956.0,NA
-2026-W10,CHFL,30 - 64,all,positive,14,0.31,4473463.0,NA
-2026-W10,CHFL,65+,all,positive,42,2.32,1810648.0,NA
+2026-W10,CHFL,0 - 4,all,positive,9,2.16,415931.0,NA
+2026-W10,CHFL,5 - 14,all,positive,3,0.32,929927.0,NA
+2026-W10,CHFL,15 - 29,all,positive,1,0.07,1509433.0,NA
+2026-W10,CHFL,30 - 64,all,positive,14,0.31,4493617.0,NA
+2026-W10,CHFL,65+,all,positive,41,2.25,1819103.0,NA
 2026-W10,CHFL,unknown,all,positive,0,,,NA
-2026-W11,CHFL,0 - 4,all,positive,9,2.17,414051.0,NA
-2026-W11,CHFL,5 - 14,all,positive,2,0.22,926007.0,NA
-2026-W11,CHFL,15 - 29,all,positive,0,0.0,1502956.0,NA
-2026-W11,CHFL,30 - 64,all,positive,8,0.18,4473463.0,NA
-2026-W11,CHFL,65+,all,positive,25,1.38,1810648.0,NA
+2026-W11,CHFL,0 - 4,all,positive,9,2.16,415931.0,NA
+2026-W11,CHFL,5 - 14,all,positive,2,0.22,929927.0,NA
+2026-W11,CHFL,15 - 29,all,positive,0,0.0,1509433.0,NA
+2026-W11,CHFL,30 - 64,all,positive,8,0.18,4493617.0,NA
+2026-W11,CHFL,65+,all,positive,25,1.37,1819103.0,NA
 2026-W11,CHFL,unknown,all,positive,0,,,NA
-2026-W12,CHFL,0 - 4,all,positive,12,2.9,414051.0,NA
-2026-W12,CHFL,5 - 14,all,positive,3,0.32,926007.0,NA
-2026-W12,CHFL,15 - 29,all,positive,4,0.27,1502956.0,NA
-2026-W12,CHFL,30 - 64,all,positive,19,0.42,4473463.0,NA
-2026-W12,CHFL,65+,all,positive,21,1.16,1810648.0,NA
+2026-W12,CHFL,0 - 4,all,positive,12,2.89,415931.0,NA
+2026-W12,CHFL,5 - 14,all,positive,3,0.32,929927.0,NA
+2026-W12,CHFL,15 - 29,all,positive,4,0.27,1509433.0,NA
+2026-W12,CHFL,30 - 64,all,positive,19,0.42,4493617.0,NA
+2026-W12,CHFL,65+,all,positive,21,1.15,1819103.0,NA
 2026-W12,CHFL,unknown,all,positive,0,,,NA
-2026-W13,CHFL,0 - 4,all,positive,5,1.21,414051.0,NA
-2026-W13,CHFL,5 - 14,all,positive,5,0.54,926007.0,NA
-2026-W13,CHFL,15 - 29,all,positive,2,0.13,1502956.0,NA
-2026-W13,CHFL,30 - 64,all,positive,7,0.16,4473463.0,NA
-2026-W13,CHFL,65+,all,positive,18,0.99,1810648.0,NA
+2026-W13,CHFL,0 - 4,all,positive,5,1.2,415931.0,NA
+2026-W13,CHFL,5 - 14,all,positive,5,0.54,929927.0,NA
+2026-W13,CHFL,15 - 29,all,positive,2,0.13,1509433.0,NA
+2026-W13,CHFL,30 - 64,all,positive,7,0.16,4493617.0,NA
+2026-W13,CHFL,65+,all,positive,18,0.99,1819103.0,NA
 2026-W13,CHFL,unknown,all,positive,0,,,NA
-2026-W14,CHFL,0 - 4,all,positive,8,1.93,414051.0,NA
-2026-W14,CHFL,5 - 14,all,positive,1,0.11,926007.0,NA
-2026-W14,CHFL,15 - 29,all,positive,1,0.07,1502956.0,NA
-2026-W14,CHFL,30 - 64,all,positive,10,0.22,4473463.0,NA
-2026-W14,CHFL,65+,all,positive,29,1.6,1810648.0,NA
+2026-W14,CHFL,0 - 4,all,positive,8,1.92,415931.0,NA
+2026-W14,CHFL,5 - 14,all,positive,1,0.11,929927.0,NA
+2026-W14,CHFL,15 - 29,all,positive,1,0.07,1509433.0,NA
+2026-W14,CHFL,30 - 64,all,positive,10,0.22,4493617.0,NA
+2026-W14,CHFL,65+,all,positive,29,1.59,1819103.0,NA
 2026-W14,CHFL,unknown,all,positive,0,,,NA
-2026-W15,CHFL,0 - 4,all,positive,6,1.45,414051.0,NA
-2026-W15,CHFL,5 - 14,all,positive,0,0.0,926007.0,NA
-2026-W15,CHFL,15 - 29,all,positive,0,0.0,1502956.0,NA
-2026-W15,CHFL,30 - 64,all,positive,7,0.16,4473463.0,NA
-2026-W15,CHFL,65+,all,positive,15,0.83,1810648.0,NA
+2026-W15,CHFL,0 - 4,all,positive,6,1.44,415931.0,NA
+2026-W15,CHFL,5 - 14,all,positive,0,0.0,929927.0,NA
+2026-W15,CHFL,15 - 29,all,positive,0,0.0,1509433.0,NA
+2026-W15,CHFL,30 - 64,all,positive,7,0.16,4493617.0,NA
+2026-W15,CHFL,65+,all,positive,15,0.82,1819103.0,NA
 2026-W15,CHFL,unknown,all,positive,0,,,NA
-2026-W16,CHFL,0 - 4,all,positive,0,0.0,414051.0,NA
-2026-W16,CHFL,5 - 14,all,positive,0,0.0,926007.0,NA
-2026-W16,CHFL,15 - 29,all,positive,1,0.07,1502956.0,NA
-2026-W16,CHFL,30 - 64,all,positive,9,0.2,4473463.0,NA
-2026-W16,CHFL,65+,all,positive,15,0.83,1810648.0,NA
+2026-W16,CHFL,0 - 4,all,positive,0,0.0,415931.0,NA
+2026-W16,CHFL,5 - 14,all,positive,0,0.0,929927.0,NA
+2026-W16,CHFL,15 - 29,all,positive,1,0.07,1509433.0,NA
+2026-W16,CHFL,30 - 64,all,positive,9,0.2,4493617.0,NA
+2026-W16,CHFL,65+,all,positive,15,0.82,1819103.0,NA
 2026-W16,CHFL,unknown,all,positive,0,,,NA
-2026-W17,CHFL,0 - 4,all,positive,1,0.24,414051.0,NA
-2026-W17,CHFL,5 - 14,all,positive,0,0.0,926007.0,NA
-2026-W17,CHFL,15 - 29,all,positive,0,0.0,1502956.0,NA
-2026-W17,CHFL,30 - 64,all,positive,1,0.02,4473463.0,NA
-2026-W17,CHFL,65+,all,positive,7,0.39,1810648.0,NA
+2026-W17,CHFL,0 - 4,all,positive,1,0.24,415931.0,NA
+2026-W17,CHFL,5 - 14,all,positive,0,0.0,929927.0,NA
+2026-W17,CHFL,15 - 29,all,positive,0,0.0,1509433.0,NA
+2026-W17,CHFL,30 - 64,all,positive,1,0.02,4493617.0,NA
+2026-W17,CHFL,65+,all,positive,7,0.38,1819103.0,NA
 2026-W17,CHFL,unknown,all,positive,0,,,NA
-2026-W18,CHFL,0 - 4,all,positive,1,0.24,414051.0,NA
-2026-W18,CHFL,5 - 14,all,positive,0,0.0,926007.0,NA
-2026-W18,CHFL,15 - 29,all,positive,1,0.07,1502956.0,NA
-2026-W18,CHFL,30 - 64,all,positive,0,0.0,4473463.0,NA
-2026-W18,CHFL,65+,all,positive,9,0.5,1810648.0,NA
+2026-W18,CHFL,0 - 4,all,positive,1,0.24,415931.0,NA
+2026-W18,CHFL,5 - 14,all,positive,0,0.0,929927.0,NA
+2026-W18,CHFL,15 - 29,all,positive,1,0.07,1509433.0,NA
+2026-W18,CHFL,30 - 64,all,positive,0,0.0,4493617.0,NA
+2026-W18,CHFL,65+,all,positive,9,0.49,1819103.0,NA
 2026-W18,CHFL,unknown,all,positive,0,,,NA
-2026-W19,CHFL,0 - 4,all,positive,1,0.24,414051.0,NA
-2026-W19,CHFL,5 - 14,all,positive,0,0.0,926007.0,NA
-2026-W19,CHFL,15 - 29,all,positive,0,0.0,1502956.0,NA
-2026-W19,CHFL,30 - 64,all,positive,4,0.09,4473463.0,NA
-2026-W19,CHFL,65+,all,positive,9,0.5,1810648.0,NA
+2026-W19,CHFL,0 - 4,all,positive,1,0.24,415931.0,NA
+2026-W19,CHFL,5 - 14,all,positive,0,0.0,929927.0,NA
+2026-W19,CHFL,15 - 29,all,positive,0,0.0,1509433.0,NA
+2026-W19,CHFL,30 - 64,all,positive,4,0.09,4493617.0,NA
+2026-W19,CHFL,65+,all,positive,9,0.49,1819103.0,NA
 2026-W19,CHFL,unknown,all,positive,0,,,NA
-2026-W20,CHFL,0 - 4,all,positive,0,0.0,414051.0,NA
-2026-W20,CHFL,5 - 14,all,positive,0,0.0,926007.0,NA
-2026-W20,CHFL,15 - 29,all,positive,0,0.0,1502956.0,NA
-2026-W20,CHFL,30 - 64,all,positive,2,0.04,4473463.0,NA
-2026-W20,CHFL,65+,all,positive,10,0.55,1810648.0,NA
+2026-W20,CHFL,0 - 4,all,positive,0,0.0,415931.0,NA
+2026-W20,CHFL,5 - 14,all,positive,0,0.0,929927.0,NA
+2026-W20,CHFL,15 - 29,all,positive,0,0.0,1509433.0,NA
+2026-W20,CHFL,30 - 64,all,positive,2,0.04,4493617.0,NA
+2026-W20,CHFL,65+,all,positive,10,0.55,1819103.0,NA
 2026-W20,CHFL,unknown,all,positive,0,,,NA
-2026-W21,CHFL,0 - 4,all,positive,2,0.48,414051.0,NA
-2026-W21,CHFL,5 - 14,all,positive,0,0.0,926007.0,NA
-2026-W21,CHFL,15 - 29,all,positive,1,0.07,1502956.0,NA
-2026-W21,CHFL,30 - 64,all,positive,2,0.04,4473463.0,NA
-2026-W21,CHFL,65+,all,positive,11,0.61,1810648.0,NA
+2026-W21,CHFL,0 - 4,all,positive,2,0.48,415931.0,NA
+2026-W21,CHFL,5 - 14,all,positive,0,0.0,929927.0,NA
+2026-W21,CHFL,15 - 29,all,positive,1,0.07,1509433.0,NA
+2026-W21,CHFL,30 - 64,all,positive,2,0.04,4493617.0,NA
+2026-W21,CHFL,65+,all,positive,11,0.6,1819103.0,NA
 2026-W21,CHFL,unknown,all,positive,0,,,NA
-2026-W22,CHFL,0 - 4,all,positive,0,0.0,414051.0,NA
-2026-W22,CHFL,5 - 14,all,positive,0,0.0,926007.0,NA
-2026-W22,CHFL,15 - 29,all,positive,0,0.0,1502956.0,NA
-2026-W22,CHFL,30 - 64,all,positive,4,0.09,4473463.0,NA
-2026-W22,CHFL,65+,all,positive,4,0.22,1810648.0,NA
+2026-W22,CHFL,0 - 4,all,positive,0,0.0,415931.0,NA
+2026-W22,CHFL,5 - 14,all,positive,0,0.0,929927.0,NA
+2026-W22,CHFL,15 - 29,all,positive,0,0.0,1509433.0,NA
+2026-W22,CHFL,30 - 64,all,positive,4,0.09,4493617.0,NA
+2026-W22,CHFL,65+,all,positive,4,0.22,1819103.0,NA
 2026-W22,CHFL,unknown,all,positive,0,,,NA
-2026-W23,CHFL,0 - 4,all,positive,3,0.72,414051.0,NA
-2026-W23,CHFL,5 - 14,all,positive,0,0.0,926007.0,NA
-2026-W23,CHFL,15 - 29,all,positive,0,0.0,1502956.0,NA
-2026-W23,CHFL,30 - 64,all,positive,2,0.04,4473463.0,NA
-2026-W23,CHFL,65+,all,positive,9,0.5,1810648.0,NA
+2026-W23,CHFL,0 - 4,all,positive,3,0.72,415931.0,NA
+2026-W23,CHFL,5 - 14,all,positive,0,0.0,929927.0,NA
+2026-W23,CHFL,15 - 29,all,positive,0,0.0,1509433.0,NA
+2026-W23,CHFL,30 - 64,all,positive,2,0.04,4493617.0,NA
+2026-W23,CHFL,65+,all,positive,9,0.49,1819103.0,NA
 2026-W23,CHFL,unknown,all,positive,0,,,NA
-2026-W24,CHFL,0 - 4,all,positive,0,0.0,414051.0,NA
-2026-W24,CHFL,5 - 14,all,positive,0,0.0,926007.0,NA
-2026-W24,CHFL,15 - 29,all,positive,1,0.07,1502956.0,NA
-2026-W24,CHFL,30 - 64,all,positive,2,0.04,4473463.0,NA
-2026-W24,CHFL,65+,all,positive,5,0.28,1810648.0,NA
+2026-W24,CHFL,0 - 4,all,positive,0,0.0,415931.0,NA
+2026-W24,CHFL,5 - 14,all,positive,0,0.0,929927.0,NA
+2026-W24,CHFL,15 - 29,all,positive,1,0.07,1509433.0,NA
+2026-W24,CHFL,30 - 64,all,positive,2,0.04,4493617.0,NA
+2026-W24,CHFL,65+,all,positive,5,0.27,1819103.0,NA
 2026-W24,CHFL,unknown,all,positive,0,,,NA
-2026-W25,CHFL,0 - 4,all,positive,1,0.24,414051.0,NA
-2026-W25,CHFL,5 - 14,all,positive,0,0.0,926007.0,NA
-2026-W25,CHFL,15 - 29,all,positive,0,0.0,1502956.0,NA
-2026-W25,CHFL,30 - 64,all,positive,2,0.04,4473463.0,NA
-2026-W25,CHFL,65+,all,positive,2,0.11,1810648.0,NA
+2026-W25,CHFL,0 - 4,all,positive,1,0.24,415931.0,NA
+2026-W25,CHFL,5 - 14,all,positive,0,0.0,929927.0,NA
+2026-W25,CHFL,15 - 29,all,positive,0,0.0,1509433.0,NA
+2026-W25,CHFL,30 - 64,all,positive,2,0.04,4493617.0,NA
+2026-W25,CHFL,65+,all,positive,2,0.11,1819103.0,NA
 2026-W25,CHFL,unknown,all,positive,0,,,NA
-2026-W26,CHFL,0 - 4,all,positive,0,0.0,414051.0,NA
-2026-W26,CHFL,5 - 14,all,positive,0,0.0,926007.0,NA
-2026-W26,CHFL,15 - 29,all,positive,0,0.0,1502956.0,NA
-2026-W26,CHFL,30 - 64,all,positive,6,0.13,4473463.0,NA
-2026-W26,CHFL,65+,all,positive,8,0.44,1810648.0,NA
+2026-W26,CHFL,0 - 4,all,positive,0,0.0,415931.0,NA
+2026-W26,CHFL,5 - 14,all,positive,0,0.0,929927.0,NA
+2026-W26,CHFL,15 - 29,all,positive,0,0.0,1509433.0,NA
+2026-W26,CHFL,30 - 64,all,positive,6,0.13,4493617.0,NA
+2026-W26,CHFL,65+,all,positive,8,0.44,1819103.0,NA
 2026-W26,CHFL,unknown,all,positive,0,,,NA
-2026-W27,CHFL,0 - 4,all,positive,0,0.0,414051.0,NA
-2026-W27,CHFL,5 - 14,all,positive,0,0.0,926007.0,NA
-2026-W27,CHFL,15 - 29,all,positive,0,0.0,1502956.0,NA
-2026-W27,CHFL,30 - 64,all,positive,3,0.07,4473463.0,NA
-2026-W27,CHFL,65+,all,positive,8,0.44,1810648.0,NA
+2026-W27,CHFL,0 - 4,all,positive,0,0.0,415931.0,NA
+2026-W27,CHFL,5 - 14,all,positive,0,0.0,929927.0,NA
+2026-W27,CHFL,15 - 29,all,positive,0,0.0,1509433.0,NA
+2026-W27,CHFL,30 - 64,all,positive,3,0.07,4493617.0,NA
+2026-W27,CHFL,65+,all,positive,8,0.44,1819103.0,NA
 2026-W27,CHFL,unknown,all,positive,0,,,NA
-2026-W28,CHFL,0 - 4,all,positive,1,0.24,414051.0,NA
-2026-W28,CHFL,5 - 14,all,positive,1,0.11,926007.0,NA
-2026-W28,CHFL,15 - 29,all,positive,0,0.0,1502956.0,NA
-2026-W28,CHFL,30 - 64,all,positive,3,0.07,4473463.0,NA
-2026-W28,CHFL,65+,all,positive,4,0.22,1810648.0,NA
+2026-W28,CHFL,0 - 4,all,positive,1,0.24,415931.0,NA
+2026-W28,CHFL,5 - 14,all,positive,1,0.11,929927.0,NA
+2026-W28,CHFL,15 - 29,all,positive,0,0.0,1509433.0,NA
+2026-W28,CHFL,30 - 64,all,positive,3,0.07,4493617.0,NA
+2026-W28,CHFL,65+,all,positive,4,0.22,1819103.0,NA
 2026-W28,CHFL,unknown,all,positive,0,,,NA
-2026-W29,CHFL,0 - 4,all,positive,0,0.0,414051.0,NA
-2026-W29,CHFL,5 - 14,all,positive,1,0.11,926007.0,NA
-2026-W29,CHFL,15 - 29,all,positive,0,0.0,1502956.0,NA
-2026-W29,CHFL,30 - 64,all,positive,2,0.04,4473463.0,NA
-2026-W29,CHFL,65+,all,positive,8,0.44,1810648.0,NA
+2026-W29,CHFL,0 - 4,all,positive,0,0.0,415931.0,NA
+2026-W29,CHFL,5 - 14,all,positive,1,0.11,929927.0,NA
+2026-W29,CHFL,15 - 29,all,positive,0,0.0,1509433.0,NA
+2026-W29,CHFL,30 - 64,all,positive,2,0.04,4493617.0,NA
+2026-W29,CHFL,65+,all,positive,8,0.44,1819103.0,NA
 2026-W29,CHFL,unknown,all,positive,0,,,NA
-2026-W30,CHFL,0 - 4,all,positive,1,0.24,414051.0,NA
-2026-W30,CHFL,5 - 14,all,positive,0,0.0,926007.0,NA
-2026-W30,CHFL,15 - 29,all,positive,1,0.07,1502956.0,NA
-2026-W30,CHFL,30 - 64,all,positive,6,0.13,4473463.0,NA
-2026-W30,CHFL,65+,all,positive,10,0.55,1810648.0,NA
+2026-W30,CHFL,0 - 4,all,positive,1,0.24,415931.0,NA
+2026-W30,CHFL,5 - 14,all,positive,0,0.0,929927.0,NA
+2026-W30,CHFL,15 - 29,all,positive,1,0.07,1509433.0,NA
+2026-W30,CHFL,30 - 64,all,positive,6,0.13,4493617.0,NA
+2026-W30,CHFL,65+,all,positive,10,0.55,1819103.0,NA
 2026-W30,CHFL,unknown,all,positive,0,,,NA
-2026-W31,CHFL,0 - 4,all,positive,0,0.0,414051.0,NA
-2026-W31,CHFL,5 - 14,all,positive,0,0.0,926007.0,NA
-2026-W31,CHFL,15 - 29,all,positive,1,0.07,1502956.0,NA
-2026-W31,CHFL,30 - 64,all,positive,6,0.13,4473463.0,NA
-2026-W31,CHFL,65+,all,positive,9,0.5,1810648.0,NA
+2026-W31,CHFL,0 - 4,all,positive,0,0.0,415931.0,NA
+2026-W31,CHFL,5 - 14,all,positive,0,0.0,929927.0,NA
+2026-W31,CHFL,15 - 29,all,positive,1,0.07,1509433.0,NA
+2026-W31,CHFL,30 - 64,all,positive,6,0.13,4493617.0,NA
+2026-W31,CHFL,65+,all,positive,9,0.49,1819103.0,NA
 2026-W31,CHFL,unknown,all,positive,0,,,NA
-2026-W32,CHFL,0 - 4,all,positive,1,0.24,414051.0,NA
-2026-W32,CHFL,5 - 14,all,positive,1,0.11,926007.0,NA
-2026-W32,CHFL,15 - 29,all,positive,2,0.13,1502956.0,NA
-2026-W32,CHFL,30 - 64,all,positive,10,0.22,4473463.0,NA
-2026-W32,CHFL,65+,all,positive,17,0.94,1810648.0,NA
+2026-W32,CHFL,0 - 4,all,positive,1,0.24,415931.0,NA
+2026-W32,CHFL,5 - 14,all,positive,1,0.11,929927.0,NA
+2026-W32,CHFL,15 - 29,all,positive,2,0.13,1509433.0,NA
+2026-W32,CHFL,30 - 64,all,positive,10,0.22,4493617.0,NA
+2026-W32,CHFL,65+,all,positive,17,0.93,1819103.0,NA
 2026-W32,CHFL,unknown,all,positive,0,,,NA
-2026-W33,CHFL,0 - 4,all,positive,4,0.97,414051.0,NA
-2026-W33,CHFL,5 - 14,all,positive,0,0.0,926007.0,NA
-2026-W33,CHFL,15 - 29,all,positive,2,0.13,1502956.0,NA
-2026-W33,CHFL,30 - 64,all,positive,8,0.18,4473463.0,NA
-2026-W33,CHFL,65+,all,positive,12,0.66,1810648.0,NA
+2026-W33,CHFL,0 - 4,all,positive,4,0.96,415931.0,NA
+2026-W33,CHFL,5 - 14,all,positive,0,0.0,929927.0,NA
+2026-W33,CHFL,15 - 29,all,positive,2,0.13,1509433.0,NA
+2026-W33,CHFL,30 - 64,all,positive,8,0.18,4493617.0,NA
+2026-W33,CHFL,65+,all,positive,12,0.66,1819103.0,NA
 2026-W33,CHFL,unknown,all,positive,0,,,NA
-2026-W34,CHFL,0 - 4,all,positive,3,0.72,414051.0,NA
-2026-W34,CHFL,5 - 14,all,positive,0,0.0,926007.0,NA
-2026-W34,CHFL,15 - 29,all,positive,6,0.4,1502956.0,NA
-2026-W34,CHFL,30 - 64,all,positive,10,0.22,4473463.0,NA
-2026-W34,CHFL,65+,all,positive,9,0.5,1810648.0,NA
+2026-W34,CHFL,0 - 4,all,positive,3,0.72,415931.0,NA
+2026-W34,CHFL,5 - 14,all,positive,0,0.0,929927.0,NA
+2026-W34,CHFL,15 - 29,all,positive,6,0.4,1509433.0,NA
+2026-W34,CHFL,30 - 64,all,positive,10,0.22,4493617.0,NA
+2026-W34,CHFL,65+,all,positive,9,0.49,1819103.0,NA
 2026-W34,CHFL,unknown,all,positive,0,,,NA
-2026-W35,CHFL,0 - 4,all,positive,3,0.72,414051.0,NA
-2026-W35,CHFL,5 - 14,all,positive,1,0.11,926007.0,NA
-2026-W35,CHFL,15 - 29,all,positive,3,0.2,1502956.0,NA
-2026-W35,CHFL,30 - 64,all,positive,7,0.16,4473463.0,NA
-2026-W35,CHFL,65+,all,positive,9,0.5,1810648.0,NA
+2026-W35,CHFL,0 - 4,all,positive,3,0.72,415931.0,NA
+2026-W35,CHFL,5 - 14,all,positive,1,0.11,929927.0,NA
+2026-W35,CHFL,15 - 29,all,positive,3,0.2,1509433.0,NA
+2026-W35,CHFL,30 - 64,all,positive,7,0.16,4493617.0,NA
+2026-W35,CHFL,65+,all,positive,9,0.49,1819103.0,NA
 2026-W35,CHFL,unknown,all,positive,0,,,NA
-2026-W36,CHFL,0 - 4,all,positive,3,0.72,414051.0,NA
-2026-W36,CHFL,5 - 14,all,positive,1,0.11,926007.0,NA
-2026-W36,CHFL,15 - 29,all,positive,4,0.27,1502956.0,NA
-2026-W36,CHFL,30 - 64,all,positive,16,0.36,4473463.0,NA
-2026-W36,CHFL,65+,all,positive,12,0.66,1810648.0,NA
+2026-W36,CHFL,0 - 4,all,positive,3,0.72,415931.0,NA
+2026-W36,CHFL,5 - 14,all,positive,1,0.11,929927.0,NA
+2026-W36,CHFL,15 - 29,all,positive,4,0.27,1509433.0,NA
+2026-W36,CHFL,30 - 64,all,positive,16,0.36,4493617.0,NA
+2026-W36,CHFL,65+,all,positive,12,0.66,1819103.0,NA
 2026-W36,CHFL,unknown,all,positive,0,,,NA
-2026-W37,CHFL,0 - 4,all,positive,3,0.72,414051.0,NA
-2026-W37,CHFL,5 - 14,all,positive,1,0.11,926007.0,NA
-2026-W37,CHFL,15 - 29,all,positive,5,0.33,1502956.0,NA
-2026-W37,CHFL,30 - 64,all,positive,10,0.22,4473463.0,NA
-2026-W37,CHFL,65+,all,positive,19,1.05,1810648.0,NA
+2026-W37,CHFL,0 - 4,all,positive,3,0.72,415931.0,NA
+2026-W37,CHFL,5 - 14,all,positive,1,0.11,929927.0,NA
+2026-W37,CHFL,15 - 29,all,positive,5,0.33,1509433.0,NA
+2026-W37,CHFL,30 - 64,all,positive,10,0.22,4493617.0,NA
+2026-W37,CHFL,65+,all,positive,19,1.04,1819103.0,NA
 2026-W37,CHFL,unknown,all,positive,0,,,NA
-2026-W38,CHFL,0 - 4,all,positive,3,0.72,414051.0,NA
-2026-W38,CHFL,5 - 14,all,positive,0,0.0,926007.0,NA
-2026-W38,CHFL,15 - 29,all,positive,3,0.2,1502956.0,NA
-2026-W38,CHFL,30 - 64,all,positive,20,0.45,4473463.0,NA
-2026-W38,CHFL,65+,all,positive,53,2.93,1810648.0,NA
+2026-W38,CHFL,0 - 4,all,positive,3,0.72,415931.0,NA
+2026-W38,CHFL,5 - 14,all,positive,0,0.0,929927.0,NA
+2026-W38,CHFL,15 - 29,all,positive,3,0.2,1509433.0,NA
+2026-W38,CHFL,30 - 64,all,positive,20,0.45,4493617.0,NA
+2026-W38,CHFL,65+,all,positive,53,2.91,1819103.0,NA
 2026-W38,CHFL,unknown,all,positive,0,,,NA
-2026-W39,CHFL,0 - 4,all,positive,7,1.69,414051.0,NA
-2026-W39,CHFL,5 - 14,all,positive,3,0.32,926007.0,NA
-2026-W39,CHFL,15 - 29,all,positive,10,0.67,1502956.0,NA
-2026-W39,CHFL,30 - 64,all,positive,30,0.67,4473463.0,NA
-2026-W39,CHFL,65+,all,positive,74,4.09,1810648.0,NA
+2026-W39,CHFL,0 - 4,all,positive,7,1.68,415931.0,NA
+2026-W39,CHFL,5 - 14,all,positive,3,0.32,929927.0,NA
+2026-W39,CHFL,15 - 29,all,positive,10,0.66,1509433.0,NA
+2026-W39,CHFL,30 - 64,all,positive,30,0.67,4493617.0,NA
+2026-W39,CHFL,65+,all,positive,74,4.07,1819103.0,NA
 2026-W39,CHFL,unknown,all,positive,0,,,NA
-2026-W40,CHFL,0 - 4,all,positive,7,1.69,414051.0,NA
-2026-W40,CHFL,5 - 14,all,positive,1,0.11,926007.0,NA
-2026-W40,CHFL,15 - 29,all,positive,5,0.33,1502956.0,NA
-2026-W40,CHFL,30 - 64,all,positive,27,0.6,4473463.0,NA
-2026-W40,CHFL,65+,all,positive,100,5.52,1810648.0,NA
+2026-W40,CHFL,0 - 4,all,positive,7,1.68,415931.0,NA
+2026-W40,CHFL,5 - 14,all,positive,1,0.11,929927.0,NA
+2026-W40,CHFL,15 - 29,all,positive,5,0.33,1509433.0,NA
+2026-W40,CHFL,30 - 64,all,positive,27,0.6,4493617.0,NA
+2026-W40,CHFL,65+,all,positive,100,5.5,1819103.0,NA
 2026-W40,CHFL,unknown,all,positive,0,,,NA
-2026-W41,CHFL,0 - 4,all,positive,5,1.21,414051.0,NA
-2026-W41,CHFL,5 - 14,all,positive,1,0.11,926007.0,NA
-2026-W41,CHFL,15 - 29,all,positive,5,0.33,1502956.0,NA
-2026-W41,CHFL,30 - 64,all,positive,17,0.38,4473463.0,NA
-2026-W41,CHFL,65+,all,positive,102,5.63,1810648.0,NA
+2026-W41,CHFL,0 - 4,all,positive,5,1.2,415931.0,NA
+2026-W41,CHFL,5 - 14,all,positive,1,0.11,929927.0,NA
+2026-W41,CHFL,15 - 29,all,positive,6,0.4,1509433.0,NA
+2026-W41,CHFL,30 - 64,all,positive,18,0.4,4493617.0,NA
+2026-W41,CHFL,65+,all,positive,107,5.88,1819103.0,NA
 2026-W41,CHFL,unknown,all,positive,0,,,NA
+2026-W42,CHFL,0 - 4,all,positive,9,2.16,415931.0,NA
+2026-W42,CHFL,5 - 14,all,positive,1,0.11,929927.0,NA
+2026-W42,CHFL,15 - 29,all,positive,10,0.66,1509433.0,NA
+2026-W42,CHFL,30 - 64,all,positive,43,0.96,4493617.0,NA
+2026-W42,CHFL,65+,all,positive,119,6.54,1819103.0,NA
+2026-W42,CHFL,unknown,all,positive,0,,,NA
+2026-W43,CHFL,0 - 4,all,positive,12,2.89,415931.0,NA
+2026-W43,CHFL,5 - 14,all,positive,0,0.0,929927.0,NA
+2026-W43,CHFL,15 - 29,all,positive,12,0.8,1509433.0,NA
+2026-W43,CHFL,30 - 64,all,positive,54,1.2,4493617.0,NA
+2026-W43,CHFL,65+,all,positive,139,7.64,1819103.0,NA
+2026-W43,CHFL,unknown,all,positive,0,,,NA
+2026-W44,CHFL,0 - 4,all,positive,21,5.05,415931.0,NA
+2026-W44,CHFL,5 - 14,all,positive,2,0.22,929927.0,NA
+2026-W44,CHFL,15 - 29,all,positive,6,0.4,1509433.0,NA
+2026-W44,CHFL,30 - 64,all,positive,56,1.25,4493617.0,NA
+2026-W44,CHFL,65+,all,positive,200,10.99,1819103.0,NA
+2026-W44,CHFL,unknown,all,positive,0,,,NA
+2026-W45,CHFL,0 - 4,all,positive,27,6.49,415931.0,NA
+2026-W45,CHFL,5 - 14,all,positive,5,0.54,929927.0,NA
+2026-W45,CHFL,15 - 29,all,positive,15,0.99,1509433.0,NA
+2026-W45,CHFL,30 - 64,all,positive,84,1.87,4493617.0,NA
+2026-W45,CHFL,65+,all,positive,286,15.72,1819103.0,NA
+2026-W45,CHFL,unknown,all,positive,0,,,NA
+2026-W46,CHFL,0 - 4,all,positive,28,6.73,415931.0,NA
+2026-W46,CHFL,5 - 14,all,positive,2,0.22,929927.0,NA
+2026-W46,CHFL,15 - 29,all,positive,18,1.19,1509433.0,NA
+2026-W46,CHFL,30 - 64,all,positive,102,2.27,4493617.0,NA
+2026-W46,CHFL,65+,all,positive,431,23.69,1819103.0,NA
+2026-W46,CHFL,unknown,all,positive,0,,,NA
+2026-W47,CHFL,0 - 4,all,positive,26,6.25,415931.0,NA
+2026-W47,CHFL,5 - 14,all,positive,4,0.43,929927.0,NA
+2026-W47,CHFL,15 - 29,all,positive,17,1.13,1509433.0,NA
+2026-W47,CHFL,30 - 64,all,positive,131,2.92,4493617.0,NA
+2026-W47,CHFL,65+,all,positive,435,23.91,1819103.0,NA
+2026-W47,CHFL,unknown,all,positive,0,,,NA
 2020-W09,CHFL,all,male,positive,39,0.9,4321967.0,NA
 2020-W09,CHFL,all,unknown,positive,0,,,NA
 2020-W09,CHFL,all,female,positive,18,0.41,4387388.0,NA
@@ -13214,285 +13430,303 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2024-W52,CHFL,all,male,positive,240,5.31,4520619.0,NA
 2024-W52,CHFL,all,unknown,positive,0,,,NA
 2024-W52,CHFL,all,female,positive,292,6.39,4571296.0,NA
-2025-W01,CHFL,all,male,positive,251,5.53,4540323.0,NA
+2025-W01,CHFL,all,male,positive,251,5.5,4560553.0,NA
 2025-W01,CHFL,all,unknown,positive,0,,,NA
-2025-W01,CHFL,all,female,positive,238,5.19,4586802.0,NA
-2025-W02,CHFL,all,male,positive,189,4.16,4540323.0,NA
+2025-W01,CHFL,all,female,positive,238,5.17,4607458.0,NA
+2025-W02,CHFL,all,male,positive,189,4.14,4560553.0,NA
 2025-W02,CHFL,all,unknown,positive,0,,,NA
-2025-W02,CHFL,all,female,positive,220,4.8,4586802.0,NA
-2025-W03,CHFL,all,male,positive,125,2.75,4540323.0,NA
+2025-W02,CHFL,all,female,positive,220,4.77,4607458.0,NA
+2025-W03,CHFL,all,male,positive,125,2.74,4560553.0,NA
 2025-W03,CHFL,all,unknown,positive,0,,,NA
-2025-W03,CHFL,all,female,positive,163,3.55,4586802.0,NA
-2025-W04,CHFL,all,male,positive,120,2.64,4540323.0,NA
+2025-W03,CHFL,all,female,positive,163,3.54,4607458.0,NA
+2025-W04,CHFL,all,male,positive,120,2.63,4560553.0,NA
 2025-W04,CHFL,all,unknown,positive,0,,,NA
-2025-W04,CHFL,all,female,positive,133,2.9,4586802.0,NA
-2025-W05,CHFL,all,male,positive,101,2.22,4540323.0,NA
+2025-W04,CHFL,all,female,positive,133,2.89,4607458.0,NA
+2025-W05,CHFL,all,male,positive,101,2.21,4560553.0,NA
 2025-W05,CHFL,all,unknown,positive,0,,,NA
-2025-W05,CHFL,all,female,positive,108,2.35,4586802.0,NA
-2025-W06,CHFL,all,male,positive,84,1.85,4540323.0,NA
+2025-W05,CHFL,all,female,positive,108,2.34,4607458.0,NA
+2025-W06,CHFL,all,male,positive,84,1.84,4560553.0,NA
 2025-W06,CHFL,all,unknown,positive,3,,,NA
-2025-W06,CHFL,all,female,positive,76,1.66,4586802.0,NA
-2025-W07,CHFL,all,male,positive,66,1.45,4540323.0,NA
+2025-W06,CHFL,all,female,positive,76,1.65,4607458.0,NA
+2025-W07,CHFL,all,male,positive,66,1.45,4560553.0,NA
 2025-W07,CHFL,all,unknown,positive,0,,,NA
-2025-W07,CHFL,all,female,positive,78,1.7,4586802.0,NA
-2025-W08,CHFL,all,male,positive,59,1.3,4540323.0,NA
+2025-W07,CHFL,all,female,positive,78,1.69,4607458.0,NA
+2025-W08,CHFL,all,male,positive,59,1.29,4560553.0,NA
 2025-W08,CHFL,all,unknown,positive,0,,,NA
-2025-W08,CHFL,all,female,positive,57,1.24,4586802.0,NA
-2025-W09,CHFL,all,male,positive,63,1.39,4540323.0,NA
+2025-W08,CHFL,all,female,positive,57,1.24,4607458.0,NA
+2025-W09,CHFL,all,male,positive,63,1.38,4560553.0,NA
 2025-W09,CHFL,all,unknown,positive,0,,,NA
-2025-W09,CHFL,all,female,positive,57,1.24,4586802.0,NA
-2025-W10,CHFL,all,male,positive,39,0.86,4540323.0,NA
+2025-W09,CHFL,all,female,positive,57,1.24,4607458.0,NA
+2025-W10,CHFL,all,male,positive,39,0.86,4560553.0,NA
 2025-W10,CHFL,all,unknown,positive,0,,,NA
-2025-W10,CHFL,all,female,positive,51,1.11,4586802.0,NA
-2025-W11,CHFL,all,male,positive,37,0.81,4540323.0,NA
+2025-W10,CHFL,all,female,positive,51,1.11,4607458.0,NA
+2025-W11,CHFL,all,male,positive,37,0.81,4560553.0,NA
 2025-W11,CHFL,all,unknown,positive,0,,,NA
-2025-W11,CHFL,all,female,positive,56,1.22,4586802.0,NA
-2025-W12,CHFL,all,male,positive,46,1.01,4540323.0,NA
+2025-W11,CHFL,all,female,positive,56,1.22,4607458.0,NA
+2025-W12,CHFL,all,male,positive,46,1.01,4560553.0,NA
 2025-W12,CHFL,all,unknown,positive,0,,,NA
-2025-W12,CHFL,all,female,positive,55,1.2,4586802.0,NA
-2025-W13,CHFL,all,male,positive,37,0.81,4540323.0,NA
+2025-W12,CHFL,all,female,positive,55,1.19,4607458.0,NA
+2025-W13,CHFL,all,male,positive,37,0.81,4560553.0,NA
 2025-W13,CHFL,all,unknown,positive,0,,,NA
-2025-W13,CHFL,all,female,positive,56,1.22,4586802.0,NA
-2025-W14,CHFL,all,male,positive,35,0.77,4540323.0,NA
+2025-W13,CHFL,all,female,positive,56,1.22,4607458.0,NA
+2025-W14,CHFL,all,male,positive,35,0.77,4560553.0,NA
 2025-W14,CHFL,all,unknown,positive,0,,,NA
-2025-W14,CHFL,all,female,positive,42,0.92,4586802.0,NA
-2025-W15,CHFL,all,male,positive,39,0.86,4540323.0,NA
+2025-W14,CHFL,all,female,positive,42,0.91,4607458.0,NA
+2025-W15,CHFL,all,male,positive,39,0.86,4560553.0,NA
 2025-W15,CHFL,all,unknown,positive,0,,,NA
-2025-W15,CHFL,all,female,positive,34,0.74,4586802.0,NA
-2025-W16,CHFL,all,male,positive,42,0.93,4540323.0,NA
+2025-W15,CHFL,all,female,positive,34,0.74,4607458.0,NA
+2025-W16,CHFL,all,male,positive,42,0.92,4560553.0,NA
 2025-W16,CHFL,all,unknown,positive,0,,,NA
-2025-W16,CHFL,all,female,positive,49,1.07,4586802.0,NA
-2025-W17,CHFL,all,male,positive,37,0.81,4540323.0,NA
+2025-W16,CHFL,all,female,positive,49,1.06,4607458.0,NA
+2025-W17,CHFL,all,male,positive,37,0.81,4560553.0,NA
 2025-W17,CHFL,all,unknown,positive,0,,,NA
-2025-W17,CHFL,all,female,positive,35,0.76,4586802.0,NA
-2025-W18,CHFL,all,male,positive,37,0.81,4540323.0,NA
+2025-W17,CHFL,all,female,positive,35,0.76,4607458.0,NA
+2025-W18,CHFL,all,male,positive,37,0.81,4560553.0,NA
 2025-W18,CHFL,all,unknown,positive,0,,,NA
-2025-W18,CHFL,all,female,positive,46,1.0,4586802.0,NA
-2025-W19,CHFL,all,male,positive,34,0.75,4540323.0,NA
+2025-W18,CHFL,all,female,positive,46,1.0,4607458.0,NA
+2025-W19,CHFL,all,male,positive,34,0.75,4560553.0,NA
 2025-W19,CHFL,all,unknown,positive,0,,,NA
-2025-W19,CHFL,all,female,positive,28,0.61,4586802.0,NA
-2025-W20,CHFL,all,male,positive,48,1.06,4540323.0,NA
+2025-W19,CHFL,all,female,positive,28,0.61,4607458.0,NA
+2025-W20,CHFL,all,male,positive,48,1.05,4560553.0,NA
 2025-W20,CHFL,all,unknown,positive,0,,,NA
-2025-W20,CHFL,all,female,positive,33,0.72,4586802.0,NA
-2025-W21,CHFL,all,male,positive,41,0.9,4540323.0,NA
+2025-W20,CHFL,all,female,positive,33,0.72,4607458.0,NA
+2025-W21,CHFL,all,male,positive,41,0.9,4560553.0,NA
 2025-W21,CHFL,all,unknown,positive,0,,,NA
-2025-W21,CHFL,all,female,positive,58,1.26,4586802.0,NA
-2025-W22,CHFL,all,male,positive,49,1.08,4540323.0,NA
+2025-W21,CHFL,all,female,positive,58,1.26,4607458.0,NA
+2025-W22,CHFL,all,male,positive,49,1.07,4560553.0,NA
 2025-W22,CHFL,all,unknown,positive,0,,,NA
-2025-W22,CHFL,all,female,positive,58,1.26,4586802.0,NA
-2025-W23,CHFL,all,male,positive,65,1.43,4540323.0,NA
+2025-W22,CHFL,all,female,positive,58,1.26,4607458.0,NA
+2025-W23,CHFL,all,male,positive,65,1.43,4560553.0,NA
 2025-W23,CHFL,all,unknown,positive,2,,,NA
-2025-W23,CHFL,all,female,positive,54,1.18,4586802.0,NA
-2025-W24,CHFL,all,male,positive,50,1.1,4540323.0,NA
+2025-W23,CHFL,all,female,positive,54,1.17,4607458.0,NA
+2025-W24,CHFL,all,male,positive,50,1.1,4560553.0,NA
 2025-W24,CHFL,all,unknown,positive,0,,,NA
-2025-W24,CHFL,all,female,positive,56,1.22,4586802.0,NA
-2025-W25,CHFL,all,male,positive,49,1.08,4540323.0,NA
+2025-W24,CHFL,all,female,positive,56,1.22,4607458.0,NA
+2025-W25,CHFL,all,male,positive,49,1.07,4560553.0,NA
 2025-W25,CHFL,all,unknown,positive,0,,,NA
-2025-W25,CHFL,all,female,positive,64,1.4,4586802.0,NA
-2025-W26,CHFL,all,male,positive,37,0.81,4540323.0,NA
+2025-W25,CHFL,all,female,positive,64,1.39,4607458.0,NA
+2025-W26,CHFL,all,male,positive,37,0.81,4560553.0,NA
 2025-W26,CHFL,all,unknown,positive,0,,,NA
-2025-W26,CHFL,all,female,positive,40,0.87,4586802.0,NA
-2025-W27,CHFL,all,male,positive,50,1.1,4540323.0,NA
+2025-W26,CHFL,all,female,positive,40,0.87,4607458.0,NA
+2025-W27,CHFL,all,male,positive,50,1.1,4560553.0,NA
 2025-W27,CHFL,all,unknown,positive,0,,,NA
-2025-W27,CHFL,all,female,positive,39,0.85,4586802.0,NA
-2025-W28,CHFL,all,male,positive,22,0.48,4540323.0,NA
+2025-W27,CHFL,all,female,positive,39,0.85,4607458.0,NA
+2025-W28,CHFL,all,male,positive,22,0.48,4560553.0,NA
 2025-W28,CHFL,all,unknown,positive,0,,,NA
-2025-W28,CHFL,all,female,positive,35,0.76,4586802.0,NA
-2025-W29,CHFL,all,male,positive,38,0.84,4540323.0,NA
+2025-W28,CHFL,all,female,positive,35,0.76,4607458.0,NA
+2025-W29,CHFL,all,male,positive,38,0.83,4560553.0,NA
 2025-W29,CHFL,all,unknown,positive,0,,,NA
-2025-W29,CHFL,all,female,positive,45,0.98,4586802.0,NA
-2025-W30,CHFL,all,male,positive,33,0.73,4540323.0,NA
+2025-W29,CHFL,all,female,positive,45,0.98,4607458.0,NA
+2025-W30,CHFL,all,male,positive,33,0.72,4560553.0,NA
 2025-W30,CHFL,all,unknown,positive,0,,,NA
-2025-W30,CHFL,all,female,positive,58,1.26,4586802.0,NA
-2025-W31,CHFL,all,male,positive,62,1.37,4540323.0,NA
+2025-W30,CHFL,all,female,positive,58,1.26,4607458.0,NA
+2025-W31,CHFL,all,male,positive,62,1.36,4560553.0,NA
 2025-W31,CHFL,all,unknown,positive,0,,,NA
-2025-W31,CHFL,all,female,positive,73,1.59,4586802.0,NA
-2025-W32,CHFL,all,male,positive,85,1.87,4540323.0,NA
+2025-W31,CHFL,all,female,positive,73,1.58,4607458.0,NA
+2025-W32,CHFL,all,male,positive,85,1.86,4560553.0,NA
 2025-W32,CHFL,all,unknown,positive,0,,,NA
-2025-W32,CHFL,all,female,positive,88,1.92,4586802.0,NA
-2025-W33,CHFL,all,male,positive,110,2.42,4540323.0,NA
+2025-W32,CHFL,all,female,positive,88,1.91,4607458.0,NA
+2025-W33,CHFL,all,male,positive,110,2.41,4560553.0,NA
 2025-W33,CHFL,all,unknown,positive,0,,,NA
-2025-W33,CHFL,all,female,positive,129,2.81,4586802.0,NA
-2025-W34,CHFL,all,male,positive,110,2.42,4540323.0,NA
+2025-W33,CHFL,all,female,positive,129,2.8,4607458.0,NA
+2025-W34,CHFL,all,male,positive,110,2.41,4560553.0,NA
 2025-W34,CHFL,all,unknown,positive,0,,,NA
-2025-W34,CHFL,all,female,positive,117,2.55,4586802.0,NA
-2025-W35,CHFL,all,male,positive,115,2.53,4540323.0,NA
+2025-W34,CHFL,all,female,positive,117,2.54,4607458.0,NA
+2025-W35,CHFL,all,male,positive,115,2.52,4560553.0,NA
 2025-W35,CHFL,all,unknown,positive,0,,,NA
-2025-W35,CHFL,all,female,positive,135,2.94,4586802.0,NA
-2025-W36,CHFL,all,male,positive,151,3.33,4540323.0,NA
+2025-W35,CHFL,all,female,positive,135,2.93,4607458.0,NA
+2025-W36,CHFL,all,male,positive,151,3.31,4560553.0,NA
 2025-W36,CHFL,all,unknown,positive,0,,,NA
-2025-W36,CHFL,all,female,positive,139,3.03,4586802.0,NA
-2025-W37,CHFL,all,male,positive,149,3.28,4540323.0,NA
+2025-W36,CHFL,all,female,positive,139,3.02,4607458.0,NA
+2025-W37,CHFL,all,male,positive,149,3.27,4560553.0,NA
 2025-W37,CHFL,all,unknown,positive,0,,,NA
-2025-W37,CHFL,all,female,positive,185,4.03,4586802.0,NA
-2025-W38,CHFL,all,male,positive,181,3.99,4540323.0,NA
+2025-W37,CHFL,all,female,positive,185,4.02,4607458.0,NA
+2025-W38,CHFL,all,male,positive,181,3.97,4560553.0,NA
 2025-W38,CHFL,all,unknown,positive,0,,,NA
-2025-W38,CHFL,all,female,positive,184,4.01,4586802.0,NA
-2025-W39,CHFL,all,male,positive,177,3.9,4540323.0,NA
+2025-W38,CHFL,all,female,positive,184,3.99,4607458.0,NA
+2025-W39,CHFL,all,male,positive,177,3.88,4560553.0,NA
 2025-W39,CHFL,all,unknown,positive,0,,,NA
-2025-W39,CHFL,all,female,positive,194,4.23,4586802.0,NA
-2025-W40,CHFL,all,male,positive,252,5.55,4540323.0,NA
+2025-W39,CHFL,all,female,positive,194,4.21,4607458.0,NA
+2025-W40,CHFL,all,male,positive,252,5.53,4560553.0,NA
 2025-W40,CHFL,all,unknown,positive,0,,,NA
-2025-W40,CHFL,all,female,positive,290,6.32,4586802.0,NA
-2025-W41,CHFL,all,male,positive,306,6.74,4540323.0,NA
+2025-W40,CHFL,all,female,positive,290,6.29,4607458.0,NA
+2025-W41,CHFL,all,male,positive,306,6.71,4560553.0,NA
 2025-W41,CHFL,all,unknown,positive,0,,,NA
-2025-W41,CHFL,all,female,positive,315,6.87,4586802.0,NA
-2025-W42,CHFL,all,male,positive,246,5.42,4540323.0,NA
+2025-W41,CHFL,all,female,positive,315,6.84,4607458.0,NA
+2025-W42,CHFL,all,male,positive,246,5.39,4560553.0,NA
 2025-W42,CHFL,all,unknown,positive,1,,,NA
-2025-W42,CHFL,all,female,positive,296,6.45,4586802.0,NA
-2025-W43,CHFL,all,male,positive,264,5.81,4540323.0,NA
+2025-W42,CHFL,all,female,positive,296,6.42,4607458.0,NA
+2025-W43,CHFL,all,male,positive,264,5.79,4560553.0,NA
 2025-W43,CHFL,all,unknown,positive,0,,,NA
-2025-W43,CHFL,all,female,positive,348,7.59,4586802.0,NA
-2025-W44,CHFL,all,male,positive,229,5.04,4540323.0,NA
+2025-W43,CHFL,all,female,positive,348,7.55,4607458.0,NA
+2025-W44,CHFL,all,male,positive,229,5.02,4560553.0,NA
 2025-W44,CHFL,all,unknown,positive,0,,,NA
-2025-W44,CHFL,all,female,positive,289,6.3,4586802.0,NA
-2025-W45,CHFL,all,male,positive,214,4.71,4540323.0,NA
+2025-W44,CHFL,all,female,positive,289,6.27,4607458.0,NA
+2025-W45,CHFL,all,male,positive,214,4.69,4560553.0,NA
 2025-W45,CHFL,all,unknown,positive,1,,,NA
-2025-W45,CHFL,all,female,positive,274,5.97,4586802.0,NA
-2025-W46,CHFL,all,male,positive,215,4.74,4540323.0,NA
+2025-W45,CHFL,all,female,positive,274,5.95,4607458.0,NA
+2025-W46,CHFL,all,male,positive,215,4.71,4560553.0,NA
 2025-W46,CHFL,all,unknown,positive,0,,,NA
-2025-W46,CHFL,all,female,positive,239,5.21,4586802.0,NA
-2025-W47,CHFL,all,male,positive,249,5.48,4540323.0,NA
+2025-W46,CHFL,all,female,positive,239,5.19,4607458.0,NA
+2025-W47,CHFL,all,male,positive,246,5.39,4560553.0,NA
 2025-W47,CHFL,all,unknown,positive,0,,,NA
-2025-W47,CHFL,all,female,positive,282,6.15,4586802.0,NA
-2025-W48,CHFL,all,male,positive,271,5.97,4540323.0,NA
+2025-W47,CHFL,all,female,positive,282,6.12,4607458.0,NA
+2025-W48,CHFL,all,male,positive,271,5.94,4560553.0,NA
 2025-W48,CHFL,all,unknown,positive,0,,,NA
-2025-W48,CHFL,all,female,positive,299,6.52,4586802.0,NA
-2025-W49,CHFL,all,male,positive,260,5.73,4540323.0,NA
+2025-W48,CHFL,all,female,positive,299,6.49,4607458.0,NA
+2025-W49,CHFL,all,male,positive,260,5.7,4560553.0,NA
 2025-W49,CHFL,all,unknown,positive,0,,,NA
-2025-W49,CHFL,all,female,positive,296,6.45,4586802.0,NA
-2025-W50,CHFL,all,male,positive,280,6.17,4540323.0,NA
+2025-W49,CHFL,all,female,positive,296,6.42,4607458.0,NA
+2025-W50,CHFL,all,male,positive,280,6.14,4560553.0,NA
 2025-W50,CHFL,all,unknown,positive,0,,,NA
-2025-W50,CHFL,all,female,positive,324,7.06,4586802.0,NA
-2025-W51,CHFL,all,male,positive,268,5.9,4540323.0,NA
+2025-W50,CHFL,all,female,positive,324,7.03,4607458.0,NA
+2025-W51,CHFL,all,male,positive,268,5.88,4560553.0,NA
 2025-W51,CHFL,all,unknown,positive,0,,,NA
-2025-W51,CHFL,all,female,positive,366,7.98,4586802.0,NA
-2025-W52,CHFL,all,male,positive,260,5.73,4540323.0,NA
+2025-W51,CHFL,all,female,positive,366,7.94,4607458.0,NA
+2025-W52,CHFL,all,male,positive,260,5.7,4560553.0,NA
 2025-W52,CHFL,all,unknown,positive,0,,,NA
-2025-W52,CHFL,all,female,positive,286,6.24,4586802.0,NA
-2026-W01,CHFL,all,male,positive,238,5.24,4540323.0,NA
+2025-W52,CHFL,all,female,positive,286,6.21,4607458.0,NA
+2026-W01,CHFL,all,male,positive,238,5.22,4560553.0,NA
 2026-W01,CHFL,all,unknown,positive,0,,,NA
-2026-W01,CHFL,all,female,positive,249,5.43,4586802.0,NA
-2026-W02,CHFL,all,male,positive,205,4.52,4540323.0,NA
+2026-W01,CHFL,all,female,positive,249,5.4,4607458.0,NA
+2026-W02,CHFL,all,male,positive,205,4.5,4560553.0,NA
 2026-W02,CHFL,all,unknown,positive,0,,,NA
-2026-W02,CHFL,all,female,positive,196,4.27,4586802.0,NA
-2026-W03,CHFL,all,male,positive,143,3.15,4540323.0,NA
+2026-W02,CHFL,all,female,positive,196,4.25,4607458.0,NA
+2026-W03,CHFL,all,male,positive,143,3.14,4560553.0,NA
 2026-W03,CHFL,all,unknown,positive,0,,,NA
-2026-W03,CHFL,all,female,positive,155,3.38,4586802.0,NA
-2026-W04,CHFL,all,male,positive,111,2.44,4540323.0,NA
+2026-W03,CHFL,all,female,positive,155,3.36,4607458.0,NA
+2026-W04,CHFL,all,male,positive,111,2.43,4560553.0,NA
 2026-W04,CHFL,all,unknown,positive,0,,,NA
-2026-W04,CHFL,all,female,positive,136,2.97,4586802.0,NA
-2026-W05,CHFL,all,male,positive,118,2.6,4540323.0,NA
+2026-W04,CHFL,all,female,positive,136,2.95,4607458.0,NA
+2026-W05,CHFL,all,male,positive,118,2.59,4560553.0,NA
 2026-W05,CHFL,all,unknown,positive,0,,,NA
-2026-W05,CHFL,all,female,positive,122,2.66,4586802.0,NA
-2026-W06,CHFL,all,male,positive,90,1.98,4540323.0,NA
+2026-W05,CHFL,all,female,positive,122,2.65,4607458.0,NA
+2026-W06,CHFL,all,male,positive,90,1.97,4560553.0,NA
 2026-W06,CHFL,all,unknown,positive,0,,,NA
-2026-W06,CHFL,all,female,positive,104,2.27,4586802.0,NA
-2026-W07,CHFL,all,male,positive,85,1.87,4540323.0,NA
+2026-W06,CHFL,all,female,positive,104,2.26,4607458.0,NA
+2026-W07,CHFL,all,male,positive,85,1.86,4560553.0,NA
 2026-W07,CHFL,all,unknown,positive,0,,,NA
-2026-W07,CHFL,all,female,positive,87,1.9,4586802.0,NA
-2026-W08,CHFL,all,male,positive,52,1.15,4540323.0,NA
+2026-W07,CHFL,all,female,positive,87,1.89,4607458.0,NA
+2026-W08,CHFL,all,male,positive,52,1.14,4560553.0,NA
 2026-W08,CHFL,all,unknown,positive,0,,,NA
-2026-W08,CHFL,all,female,positive,68,1.48,4586802.0,NA
-2026-W09,CHFL,all,male,positive,27,0.59,4540323.0,NA
+2026-W08,CHFL,all,female,positive,68,1.48,4607458.0,NA
+2026-W09,CHFL,all,male,positive,27,0.59,4560553.0,NA
 2026-W09,CHFL,all,unknown,positive,0,,,NA
-2026-W09,CHFL,all,female,positive,40,0.87,4586802.0,NA
-2026-W10,CHFL,all,male,positive,30,0.66,4540323.0,NA
+2026-W09,CHFL,all,female,positive,40,0.87,4607458.0,NA
+2026-W10,CHFL,all,male,positive,30,0.66,4560553.0,NA
 2026-W10,CHFL,all,unknown,positive,0,,,NA
-2026-W10,CHFL,all,female,positive,39,0.85,4586802.0,NA
-2026-W11,CHFL,all,male,positive,22,0.48,4540323.0,NA
+2026-W10,CHFL,all,female,positive,38,0.82,4607458.0,NA
+2026-W11,CHFL,all,male,positive,22,0.48,4560553.0,NA
 2026-W11,CHFL,all,unknown,positive,0,,,NA
-2026-W11,CHFL,all,female,positive,22,0.48,4586802.0,NA
-2026-W12,CHFL,all,male,positive,28,0.62,4540323.0,NA
+2026-W11,CHFL,all,female,positive,22,0.48,4607458.0,NA
+2026-W12,CHFL,all,male,positive,28,0.61,4560553.0,NA
 2026-W12,CHFL,all,unknown,positive,0,,,NA
-2026-W12,CHFL,all,female,positive,31,0.68,4586802.0,NA
-2026-W13,CHFL,all,male,positive,19,0.42,4540323.0,NA
+2026-W12,CHFL,all,female,positive,31,0.67,4607458.0,NA
+2026-W13,CHFL,all,male,positive,19,0.42,4560553.0,NA
 2026-W13,CHFL,all,unknown,positive,0,,,NA
-2026-W13,CHFL,all,female,positive,18,0.39,4586802.0,NA
-2026-W14,CHFL,all,male,positive,22,0.48,4540323.0,NA
+2026-W13,CHFL,all,female,positive,18,0.39,4607458.0,NA
+2026-W14,CHFL,all,male,positive,22,0.48,4560553.0,NA
 2026-W14,CHFL,all,unknown,positive,0,,,NA
-2026-W14,CHFL,all,female,positive,27,0.59,4586802.0,NA
-2026-W15,CHFL,all,male,positive,22,0.48,4540323.0,NA
+2026-W14,CHFL,all,female,positive,27,0.59,4607458.0,NA
+2026-W15,CHFL,all,male,positive,22,0.48,4560553.0,NA
 2026-W15,CHFL,all,unknown,positive,0,,,NA
-2026-W15,CHFL,all,female,positive,6,0.13,4586802.0,NA
-2026-W16,CHFL,all,male,positive,13,0.29,4540323.0,NA
+2026-W15,CHFL,all,female,positive,6,0.13,4607458.0,NA
+2026-W16,CHFL,all,male,positive,13,0.29,4560553.0,NA
 2026-W16,CHFL,all,unknown,positive,0,,,NA
-2026-W16,CHFL,all,female,positive,12,0.26,4586802.0,NA
-2026-W17,CHFL,all,male,positive,5,0.11,4540323.0,NA
+2026-W16,CHFL,all,female,positive,12,0.26,4607458.0,NA
+2026-W17,CHFL,all,male,positive,5,0.11,4560553.0,NA
 2026-W17,CHFL,all,unknown,positive,0,,,NA
-2026-W17,CHFL,all,female,positive,4,0.09,4586802.0,NA
-2026-W18,CHFL,all,male,positive,5,0.11,4540323.0,NA
+2026-W17,CHFL,all,female,positive,4,0.09,4607458.0,NA
+2026-W18,CHFL,all,male,positive,5,0.11,4560553.0,NA
 2026-W18,CHFL,all,unknown,positive,0,,,NA
-2026-W18,CHFL,all,female,positive,6,0.13,4586802.0,NA
-2026-W19,CHFL,all,male,positive,6,0.13,4540323.0,NA
+2026-W18,CHFL,all,female,positive,6,0.13,4607458.0,NA
+2026-W19,CHFL,all,male,positive,6,0.13,4560553.0,NA
 2026-W19,CHFL,all,unknown,positive,0,,,NA
-2026-W19,CHFL,all,female,positive,8,0.17,4586802.0,NA
-2026-W20,CHFL,all,male,positive,7,0.15,4540323.0,NA
+2026-W19,CHFL,all,female,positive,8,0.17,4607458.0,NA
+2026-W20,CHFL,all,male,positive,7,0.15,4560553.0,NA
 2026-W20,CHFL,all,unknown,positive,0,,,NA
-2026-W20,CHFL,all,female,positive,5,0.11,4586802.0,NA
-2026-W21,CHFL,all,male,positive,11,0.24,4540323.0,NA
+2026-W20,CHFL,all,female,positive,5,0.11,4607458.0,NA
+2026-W21,CHFL,all,male,positive,11,0.24,4560553.0,NA
 2026-W21,CHFL,all,unknown,positive,0,,,NA
-2026-W21,CHFL,all,female,positive,5,0.11,4586802.0,NA
-2026-W22,CHFL,all,male,positive,4,0.09,4540323.0,NA
+2026-W21,CHFL,all,female,positive,5,0.11,4607458.0,NA
+2026-W22,CHFL,all,male,positive,4,0.09,4560553.0,NA
 2026-W22,CHFL,all,unknown,positive,0,,,NA
-2026-W22,CHFL,all,female,positive,4,0.09,4586802.0,NA
-2026-W23,CHFL,all,male,positive,5,0.11,4540323.0,NA
+2026-W22,CHFL,all,female,positive,4,0.09,4607458.0,NA
+2026-W23,CHFL,all,male,positive,5,0.11,4560553.0,NA
 2026-W23,CHFL,all,unknown,positive,0,,,NA
-2026-W23,CHFL,all,female,positive,9,0.2,4586802.0,NA
-2026-W24,CHFL,all,male,positive,3,0.07,4540323.0,NA
+2026-W23,CHFL,all,female,positive,9,0.2,4607458.0,NA
+2026-W24,CHFL,all,male,positive,3,0.07,4560553.0,NA
 2026-W24,CHFL,all,unknown,positive,0,,,NA
-2026-W24,CHFL,all,female,positive,5,0.11,4586802.0,NA
-2026-W25,CHFL,all,male,positive,3,0.07,4540323.0,NA
+2026-W24,CHFL,all,female,positive,5,0.11,4607458.0,NA
+2026-W25,CHFL,all,male,positive,3,0.07,4560553.0,NA
 2026-W25,CHFL,all,unknown,positive,0,,,NA
-2026-W25,CHFL,all,female,positive,2,0.04,4586802.0,NA
-2026-W26,CHFL,all,male,positive,7,0.15,4540323.0,NA
+2026-W25,CHFL,all,female,positive,2,0.04,4607458.0,NA
+2026-W26,CHFL,all,male,positive,7,0.15,4560553.0,NA
 2026-W26,CHFL,all,unknown,positive,0,,,NA
-2026-W26,CHFL,all,female,positive,7,0.15,4586802.0,NA
-2026-W27,CHFL,all,male,positive,7,0.15,4540323.0,NA
+2026-W26,CHFL,all,female,positive,7,0.15,4607458.0,NA
+2026-W27,CHFL,all,male,positive,7,0.15,4560553.0,NA
 2026-W27,CHFL,all,unknown,positive,0,,,NA
-2026-W27,CHFL,all,female,positive,4,0.09,4586802.0,NA
-2026-W28,CHFL,all,male,positive,4,0.09,4540323.0,NA
+2026-W27,CHFL,all,female,positive,4,0.09,4607458.0,NA
+2026-W28,CHFL,all,male,positive,4,0.09,4560553.0,NA
 2026-W28,CHFL,all,unknown,positive,0,,,NA
-2026-W28,CHFL,all,female,positive,5,0.11,4586802.0,NA
-2026-W29,CHFL,all,male,positive,7,0.15,4540323.0,NA
+2026-W28,CHFL,all,female,positive,5,0.11,4607458.0,NA
+2026-W29,CHFL,all,male,positive,7,0.15,4560553.0,NA
 2026-W29,CHFL,all,unknown,positive,0,,,NA
-2026-W29,CHFL,all,female,positive,4,0.09,4586802.0,NA
-2026-W30,CHFL,all,male,positive,10,0.22,4540323.0,NA
+2026-W29,CHFL,all,female,positive,4,0.09,4607458.0,NA
+2026-W30,CHFL,all,male,positive,10,0.22,4560553.0,NA
 2026-W30,CHFL,all,unknown,positive,0,,,NA
-2026-W30,CHFL,all,female,positive,8,0.17,4586802.0,NA
-2026-W31,CHFL,all,male,positive,8,0.18,4540323.0,NA
+2026-W30,CHFL,all,female,positive,8,0.17,4607458.0,NA
+2026-W31,CHFL,all,male,positive,8,0.18,4560553.0,NA
 2026-W31,CHFL,all,unknown,positive,0,,,NA
-2026-W31,CHFL,all,female,positive,8,0.17,4586802.0,NA
-2026-W32,CHFL,all,male,positive,11,0.24,4540323.0,NA
+2026-W31,CHFL,all,female,positive,8,0.17,4607458.0,NA
+2026-W32,CHFL,all,male,positive,11,0.24,4560553.0,NA
 2026-W32,CHFL,all,unknown,positive,0,,,NA
-2026-W32,CHFL,all,female,positive,20,0.44,4586802.0,NA
-2026-W33,CHFL,all,male,positive,17,0.37,4540323.0,NA
+2026-W32,CHFL,all,female,positive,20,0.43,4607458.0,NA
+2026-W33,CHFL,all,male,positive,17,0.37,4560553.0,NA
 2026-W33,CHFL,all,unknown,positive,0,,,NA
-2026-W33,CHFL,all,female,positive,9,0.2,4586802.0,NA
-2026-W34,CHFL,all,male,positive,9,0.2,4540323.0,NA
+2026-W33,CHFL,all,female,positive,9,0.2,4607458.0,NA
+2026-W34,CHFL,all,male,positive,9,0.2,4560553.0,NA
 2026-W34,CHFL,all,unknown,positive,0,,,NA
-2026-W34,CHFL,all,female,positive,19,0.41,4586802.0,NA
-2026-W35,CHFL,all,male,positive,12,0.26,4540323.0,NA
+2026-W34,CHFL,all,female,positive,19,0.41,4607458.0,NA
+2026-W35,CHFL,all,male,positive,12,0.26,4560553.0,NA
 2026-W35,CHFL,all,unknown,positive,0,,,NA
-2026-W35,CHFL,all,female,positive,11,0.24,4586802.0,NA
-2026-W36,CHFL,all,male,positive,20,0.44,4540323.0,NA
+2026-W35,CHFL,all,female,positive,11,0.24,4607458.0,NA
+2026-W36,CHFL,all,male,positive,20,0.44,4560553.0,NA
 2026-W36,CHFL,all,unknown,positive,0,,,NA
-2026-W36,CHFL,all,female,positive,16,0.35,4586802.0,NA
-2026-W37,CHFL,all,male,positive,16,0.35,4540323.0,NA
+2026-W36,CHFL,all,female,positive,16,0.35,4607458.0,NA
+2026-W37,CHFL,all,male,positive,16,0.35,4560553.0,NA
 2026-W37,CHFL,all,unknown,positive,0,,,NA
-2026-W37,CHFL,all,female,positive,22,0.48,4586802.0,NA
-2026-W38,CHFL,all,male,positive,40,0.88,4540323.0,NA
+2026-W37,CHFL,all,female,positive,22,0.48,4607458.0,NA
+2026-W38,CHFL,all,male,positive,40,0.88,4560553.0,NA
 2026-W38,CHFL,all,unknown,positive,0,,,NA
-2026-W38,CHFL,all,female,positive,39,0.85,4586802.0,NA
-2026-W39,CHFL,all,male,positive,62,1.37,4540323.0,NA
+2026-W38,CHFL,all,female,positive,39,0.85,4607458.0,NA
+2026-W39,CHFL,all,male,positive,62,1.36,4560553.0,NA
 2026-W39,CHFL,all,unknown,positive,0,,,NA
-2026-W39,CHFL,all,female,positive,62,1.35,4586802.0,NA
-2026-W40,CHFL,all,male,positive,64,1.41,4540323.0,NA
+2026-W39,CHFL,all,female,positive,62,1.35,4607458.0,NA
+2026-W40,CHFL,all,male,positive,64,1.4,4560553.0,NA
 2026-W40,CHFL,all,unknown,positive,0,,,NA
-2026-W40,CHFL,all,female,positive,76,1.66,4586802.0,NA
-2026-W41,CHFL,all,male,positive,54,1.19,4540323.0,NA
+2026-W40,CHFL,all,female,positive,76,1.65,4607458.0,NA
+2026-W41,CHFL,all,male,positive,56,1.23,4560553.0,NA
 2026-W41,CHFL,all,unknown,positive,0,,,NA
-2026-W41,CHFL,all,female,positive,76,1.66,4586802.0,NA
+2026-W41,CHFL,all,female,positive,81,1.76,4607458.0,NA
+2026-W42,CHFL,all,male,positive,84,1.84,4560553.0,NA
+2026-W42,CHFL,all,unknown,positive,0,,,NA
+2026-W42,CHFL,all,female,positive,98,2.13,4607458.0,NA
+2026-W43,CHFL,all,male,positive,97,2.13,4560553.0,NA
+2026-W43,CHFL,all,unknown,positive,0,,,NA
+2026-W43,CHFL,all,female,positive,120,2.6,4607458.0,NA
+2026-W44,CHFL,all,male,positive,154,3.38,4560553.0,NA
+2026-W44,CHFL,all,unknown,positive,0,,,NA
+2026-W44,CHFL,all,female,positive,131,2.84,4607458.0,NA
+2026-W45,CHFL,all,male,positive,205,4.5,4560553.0,NA
+2026-W45,CHFL,all,unknown,positive,1,,,NA
+2026-W45,CHFL,all,female,positive,211,4.58,4607458.0,NA
+2026-W46,CHFL,all,male,positive,289,6.34,4560553.0,NA
+2026-W46,CHFL,all,unknown,positive,1,,,NA
+2026-W46,CHFL,all,female,positive,291,6.32,4607458.0,NA
+2026-W47,CHFL,all,male,positive,274,6.01,4560553.0,NA
+2026-W47,CHFL,all,unknown,positive,0,,,NA
+2026-W47,CHFL,all,female,positive,339,7.36,4607458.0,NA
 2020-M02,CHFL,all,all,positive,45,0.52,8709355.0,NA
 2020-M03,CHFL,all,all,positive,19069,218.95,8709355.0,NA
 2020-M04,CHFL,all,all,positive,10747,123.4,8709355.0,NA
@@ -13552,30 +13786,31 @@ temporal,georegion,agegroup,sex,testResult,value,incValue,pop,trend
 2024-M10,CHFL,all,all,positive,5211,57.31,9091915.0,rising
 2024-M11,CHFL,all,all,positive,3810,41.91,9091915.0,rising
 2024-M12,CHFL,all,all,positive,2918,32.09,9091915.0,stagnant
-2025-M01,CHFL,all,all,positive,1442,15.8,9127125.0,falling
-2025-M02,CHFL,all,all,positive,553,6.06,9127125.0,falling
-2025-M03,CHFL,all,all,positive,418,4.58,9127125.0,falling
-2025-M04,CHFL,all,all,positive,341,3.74,9127125.0,falling
-2025-M05,CHFL,all,all,positive,375,4.11,9127125.0,falling
-2025-M06,CHFL,all,all,positive,444,4.86,9127125.0,stagnant
-2025-M07,CHFL,all,all,positive,377,4.13,9127125.0,stagnant
-2025-M08,CHFL,all,all,positive,955,10.46,9127125.0,rising
-2025-M09,CHFL,all,all,positive,1524,16.7,9127125.0,rising
-2025-M10,CHFL,all,all,positive,2573,28.19,9127125.0,rising
-2025-M11,CHFL,all,all,positive,2143,23.48,9127125.0,rising
-2025-M12,CHFL,all,all,positive,2595,28.43,9127125.0,stagnant
-2026-M01,CHFL,all,all,positive,1388,15.21,9127125.0,stagnant
-2026-M02,CHFL,all,all,positive,575,6.3,9127125.0,falling
-2026-M03,CHFL,all,all,positive,236,2.59,9127125.0,falling
-2026-M04,CHFL,all,all,positive,97,1.06,9127125.0,stagnant
-2026-M05,CHFL,all,all,positive,56,0.61,9127125.0,falling
-2026-M06,CHFL,all,all,positive,46,0.5,9127125.0,falling
-2026-M07,CHFL,all,all,positive,57,0.62,9127125.0,falling
-2026-M08,CHFL,all,all,positive,114,1.25,9127125.0,rising
-2026-M09,CHFL,all,all,positive,348,3.81,9127125.0,rising
+2025-M01,CHFL,all,all,positive,1442,15.73,9168011.0,falling
+2025-M02,CHFL,all,all,positive,553,6.03,9168011.0,falling
+2025-M03,CHFL,all,all,positive,418,4.56,9168011.0,falling
+2025-M04,CHFL,all,all,positive,341,3.72,9168011.0,falling
+2025-M05,CHFL,all,all,positive,375,4.09,9168011.0,falling
+2025-M06,CHFL,all,all,positive,444,4.84,9168011.0,stagnant
+2025-M07,CHFL,all,all,positive,377,4.11,9168011.0,stagnant
+2025-M08,CHFL,all,all,positive,955,10.42,9168011.0,rising
+2025-M09,CHFL,all,all,positive,1524,16.62,9168011.0,rising
+2025-M10,CHFL,all,all,positive,2573,28.06,9168011.0,rising
+2025-M11,CHFL,all,all,positive,2140,23.34,9168011.0,rising
+2025-M12,CHFL,all,all,positive,2595,28.3,9168011.0,stagnant
+2026-M01,CHFL,all,all,positive,1388,15.14,9168011.0,stagnant
+2026-M02,CHFL,all,all,positive,575,6.27,9168011.0,falling
+2026-M03,CHFL,all,all,positive,235,2.56,9168011.0,falling
+2026-M04,CHFL,all,all,positive,97,1.06,9168011.0,falling
+2026-M05,CHFL,all,all,positive,56,0.61,9168011.0,falling
+2026-M06,CHFL,all,all,positive,46,0.5,9168011.0,falling
+2026-M07,CHFL,all,all,positive,57,0.62,9168011.0,falling
+2026-M08,CHFL,all,all,positive,114,1.24,9168011.0,rising
+2026-M09,CHFL,all,all,positive,348,3.8,9168011.0,rising
+2026-M10,CHFL,all,all,positive,858,9.36,9168011.0,rising
 2020,CHFL,all,all,positive,456443,5240.84,8709355.0,NA
 2021,CHFL,all,all,positive,900839,10262.35,8778099.0,NA
 2022,CHFL,all,all,positive,3045024,34387.38,8855062.0,rising
 2023,CHFL,all,all,positive,67951,754.82,9002273.0,falling
 2024,CHFL,all,all,positive,28389,312.24,9091915.0,falling
-2025,CHFL,all,all,positive,13740,150.54,9127125.0,falling
+2025,CHFL,all,all,positive,13737,149.84,9168011.0,falling
